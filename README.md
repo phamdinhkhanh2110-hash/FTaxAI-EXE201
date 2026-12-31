@@ -11,7 +11,7 @@ Yêu cầu: Python 3.12+, PostgreSQL (16 trở lên), Git.
 ```powershell
 git clone <link-repo>
 cd ftaxai\backend
-python -m venv .venv
+py -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 ```
@@ -20,12 +20,12 @@ pip install -r requirements.txt
 2. Copy `.env.example` thành `.env`, điền `DATABASE_URL` theo mật khẩu Postgres của bạn và tạo `JWT_SECRET`:
    ```powershell
    copy .env.example .env
-   python -c "import secrets; print(secrets.token_urlsafe(48))"
+   py -c "import secrets; print(secrets.token_urlsafe(48))"
    ```
 3. Tạo bảng và nạp dữ liệu luật:
    ```powershell
    alembic upgrade head
-   python -m scripts.ingest_laws
+   py -m scripts.ingest_laws
    ```
    Kết quả đúng: `Văn bản: 7 | Điều luật: 96 | Active & không skip: 54`.
 4. Chạy server:
