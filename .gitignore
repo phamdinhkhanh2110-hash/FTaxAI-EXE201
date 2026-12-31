@@ -1,0 +1,28 @@
+# Bí mật
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Frontend
+node_modules/
+dist/
+
+# Editor / hệ điều hành
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Log, file backup DB
+*.log
+*.dump
+backups/

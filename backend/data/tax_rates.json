@@ -1,0 +1,124 @@
+{
+  "rule_set": "Quy định thuế hộ kinh doanh, cá nhân kinh doanh từ 2026",
+  "effective_from": "2026-01-01",
+  "revenue_threshold": 1000000000,
+  "threshold_basis": "Điều 3, Điều 4 NĐ 68/2026/NĐ-CP sửa bởi Điều 1 khoản 1 NĐ 141/2026/NĐ-CP; thẩm quyền theo Điều 1, 2 Luật 09/2026/QH16",
+  "threshold_history": [
+    {
+      "value": 200000000,
+      "basis": "Luật 48/2024 Điều 5 khoản 25 (GTGT, bản gốc)"
+    },
+    {
+      "value": 500000000,
+      "basis": "Luật 149/2025 (GTGT); Luật 109/2025 Điều 7 khoản 1 (TNCN); NĐ 68/2026 bản gốc"
+    },
+    {
+      "value": 1000000000,
+      "basis": "NĐ 141/2026, áp dụng từ 01/01/2026"
+    }
+  ],
+  "industries": [
+    {
+      "code": "phan_phoi_hang_hoa",
+      "name": "Phân phối, cung cấp hàng hóa",
+      "examples": "tạp hóa, bán lẻ, bán buôn, shop quần áo",
+      "vat_rate": 0.01,
+      "pit_rate": 0.005,
+      "vat_basis": "Luật 48/2024 Điều 12 khoản 2 điểm b1",
+      "pit_basis": "Luật 109/2025 Điều 7 khoản 3 điểm b"
+    },
+    {
+      "code": "dich_vu",
+      "name": "Dịch vụ, xây dựng không bao thầu nguyên vật liệu",
+      "examples": "cắt tóc, sửa chữa, tư vấn, spa",
+      "vat_rate": 0.05,
+      "pit_rate": 0.02,
+      "vat_basis": "Luật 48/2024 Điều 12 khoản 2 điểm b2",
+      "pit_basis": "Luật 109/2025 Điều 7 khoản 3 điểm c"
+    },
+    {
+      "code": "cho_thue_tai_san",
+      "name": "Cho thuê tài sản trừ bất động sản",
+      "examples": "cho thuê xe, thiết bị",
+      "vat_rate": 0.05,
+      "pit_rate": 0.05,
+      "vat_basis": "Luật 48/2024 Điều 12 khoản 2 điểm b2 (cho thuê tài sản là dịch vụ: 5%); thống nhất với tỷ lệ cũ tại TT 40/2021 và Mẫu 01/BĐS VBHN 24/2026 (cho thuê BĐS GTGT 5%)",
+      "pit_basis": "Luật 109/2025 Điều 7 khoản 3 điểm c (riêng cho thuê tài sản 5%)",
+      "need_verify": false
+    },
+    {
+      "code": "san_xuat_van_tai",
+      "name": "Sản xuất, vận tải, dịch vụ có gắn với hàng hóa, xây dựng có bao thầu nguyên vật liệu",
+      "examples": "quán ăn, làm bánh, vận tải, xưởng may",
+      "vat_rate": 0.03,
+      "pit_rate": 0.015,
+      "vat_basis": "Luật 48/2024 Điều 12 khoản 2 điểm b3",
+      "pit_basis": "Luật 109/2025 Điều 7 khoản 3 điểm d"
+    },
+    {
+      "code": "noi_dung_so",
+      "name": "Cung cấp sản phẩm, dịch vụ nội dung thông tin số (giải trí, game, phim, ảnh, nhạc, quảng cáo số)",
+      "examples": "YouTuber, streamer, bán nhạc số",
+      "vat_rate": 0.05,
+      "pit_rate": 0.05,
+      "vat_basis": "Luật 48/2024 Điều 12 khoản 2 điểm b2 (dịch vụ: 5%); thống nhất với tỷ lệ 5% áp dụng trước đây cho nhóm này",
+      "pit_basis": "Luật 109/2025 Điều 7 khoản 3 điểm đ",
+      "need_verify": false,
+      "note": "Chưa có văn bản hướng dẫn mới quy định riêng; cập nhật nếu Bộ Tài chính ban hành danh mục nhóm ngành theo Điều 12 khoản 4 Luật 48"
+    },
+    {
+      "code": "khac",
+      "name": "Hoạt động kinh doanh khác",
+      "examples": "",
+      "vat_rate": 0.02,
+      "pit_rate": 0.01,
+      "vat_basis": "Luật 48/2024 Điều 12 khoản 2 điểm b4",
+      "pit_basis": "Luật 109/2025 Điều 7 khoản 3 điểm e"
+    }
+  ],
+  "special_pit_rates": [
+    {
+      "code": "dai_ly_bh_xs_dacap",
+      "name": "Đại lý bảo hiểm, đại lý xổ số, đại lý bán hàng đa cấp",
+      "pit_rate": 0.05,
+      "basis": "Luật 109/2025 Điều 7 khoản 3 điểm c",
+      "note": "Thường do tổ chức khấu trừ, khai thay; ngoài phạm vi tool MVP"
+    }
+  ],
+  "income_method_rates": [
+    {
+      "revenue_from_exclusive": 1000000000,
+      "revenue_to_inclusive": 3000000000,
+      "rate": 0.15
+    },
+    {
+      "revenue_from_exclusive": 3000000000,
+      "revenue_to_inclusive": 50000000000,
+      "rate": 0.17
+    },
+    {
+      "revenue_from_exclusive": 50000000000,
+      "revenue_to_inclusive": null,
+      "rate": 0.2
+    }
+  ],
+  "income_method_basis": "Luật 109/2025 Điều 7 khoản 2; NĐ 68/2026 Điều 4 khoản 5",
+  "revenue_method_max": 3000000000,
+  "real_estate_rental": {
+    "vat_rate": 0.05,
+    "pit_rate": 0.05,
+    "rule": "GTGT = doanh thu × 5%; TNCN = (doanh thu − 01 tỷ) × 5%",
+    "basis": "Luật 109/2025 Điều 7 khoản 4; Mẫu 01/BĐS VBHN 24/2026; tỷ lệ GTGT 5% lấy theo mẫu tờ khai"
+  },
+  "exempt_small_amount": {
+    "value": 50000,
+    "rule": "Số thuế TNCN phải nộp từ 50.000 đồng trở xuống được miễn",
+    "basis": "Mẫu 01/TKN-CNKD, 02/CNKD-TNCN-QTT (VBHN 24/2026)"
+  },
+  "notes": [
+    "GTGT tính trên TOÀN BỘ doanh thu khi doanh thu năm vượt ngưỡng (Luật 48 Điều 12 khoản 2 điểm c; NĐ 68 Điều 3 khoản 2).",
+    "TNCN theo doanh thu: chỉ tính trên PHẦN VƯỢT 01 tỷ (Luật 109 Điều 7 khoản 3 điểm a).",
+    "Nhiều ngành nghề: được trừ 01 tỷ vào ngành có lợi nhất, trừ tiếp đến đủ 01 tỷ (NĐ 68 Điều 4 khoản 3).",
+    "Trên 03 tỷ bắt buộc tính TNCN theo thu nhập (doanh thu − chi phí) × thuế suất; chọn phương pháp này thì giữ ổn định 02 năm (NĐ 68 Điều 4 khoản 5)."
+  ]
+}

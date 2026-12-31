@@ -1,0 +1,74 @@
+{
+  "document": {
+    "doc_number": "149/2025/QH15",
+    "doc_type": "luat",
+    "title": "Luật sửa đổi, bổ sung một số điều của Luật Thuế giá trị gia tăng",
+    "issuing_body": "Quốc hội",
+    "issued_date": "2025-12-11",
+    "effective_from": "2026-01-01",
+    "status": "con_hieu_luc",
+    "relations": [
+      {
+        "target": "48/2024/QH15",
+        "relation_type": "sua_doi"
+      }
+    ],
+    "note": "Nội dung đã được áp vào Luat_48_2024_GTGT.json"
+  },
+  "articles": [
+    {
+      "article_number": "Điều 1",
+      "article_title": "Sửa đổi, bổ sung một số điều của Luật Thuế giá trị gia tăng",
+      "chapter": null,
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Sửa đổi, bổ sung một số khoản của Điều 5 như sau:\na) Sửa đổi, bổ sung khoản 1 như sau:\n“1. Sản phẩm cây trồng, rừng trồng, chăn nuôi, thủy sản nuôi trồng, đánh bắt chưa chế biến thành các sản phẩm khác hoặc chỉ qua sơ chế thông thường của tổ chức, cá nhân tự sản xuất, đánh bắt bán ra và ở khâu nhập khẩu.\nDoanh nghiệp, hợp tác xã, liên hiệp hợp tác xã mua sản phẩm cây trồng, rừng trồng, chăn nuôi, thủy sản nuôi trồng, đánh bắt chưa chế biến thành các sản phẩm khác hoặc chỉ qua sơ chế thông thường bán cho doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã khác thì không phải kê khai, tính nộp thuế giá trị gia tăng nhưng được khấu trừ thuế giá trị gia tăng đầu vào.”;\nb) Sửa đổi, bổ sung khoản 25 như sau:\n“25. Hàng hóa, dịch vụ của hộ, cá nhân sản xuất, kinh doanh có mức doanh thu năm từ 500 triệu đồng trở xuống; tài sản của tổ chức, cá nhân không kinh doanh, không phải là người nộp thuế giá trị gia tăng bán ra; hàng dự trữ quốc gia do cơ quan dự trữ quốc gia bán ra; các khoản thu phí, lệ phí theo quy định của pháp luật về phí và lệ phí.”.",
+          "is_active": true
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Sửa đổi, bổ sung khoản 5 Điều 9 như sau:\n“5. Phế phẩm, phụ phẩm, phế liệu được thu hồi trong quá trình sản xuất thì áp dụng mức thuế suất của mặt hàng phế phẩm, phụ phẩm, phế liệu đó.”.",
+          "is_active": true
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Bãi bỏ khoản 3 Điều 12 và điểm c khoản 9 Điều 15.",
+          "is_active": true
+        }
+      ],
+      "content": "Điều 1. Sửa đổi, bổ sung một số điều của Luật Thuế giá trị gia tăng\n1. Sửa đổi, bổ sung một số khoản của Điều 5 như sau:\na) Sửa đổi, bổ sung khoản 1 như sau:\n“1. Sản phẩm cây trồng, rừng trồng, chăn nuôi, thủy sản nuôi trồng, đánh bắt chưa chế biến thành các sản phẩm khác hoặc chỉ qua sơ chế thông thường của tổ chức, cá nhân tự sản xuất, đánh bắt bán ra và ở khâu nhập khẩu.\nDoanh nghiệp, hợp tác xã, liên hiệp hợp tác xã mua sản phẩm cây trồng, rừng trồng, chăn nuôi, thủy sản nuôi trồng, đánh bắt chưa chế biến thành các sản phẩm khác hoặc chỉ qua sơ chế thông thường bán cho doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã khác thì không phải kê khai, tính nộp thuế giá trị gia tăng nhưng được khấu trừ thuế giá trị gia tăng đầu vào.”;\nb) Sửa đổi, bổ sung khoản 25 như sau:\n“25. Hàng hóa, dịch vụ của hộ, cá nhân sản xuất, kinh doanh có mức doanh thu năm từ 500 triệu đồng trở xuống; tài sản của tổ chức, cá nhân không kinh doanh, không phải là người nộp thuế giá trị gia tăng bán ra; hàng dự trữ quốc gia do cơ quan dự trữ quốc gia bán ra; các khoản thu phí, lệ phí theo quy định của pháp luật về phí và lệ phí.”.\n2. Sửa đổi, bổ sung khoản 5 Điều 9 như sau:\n“5. Phế phẩm, phụ phẩm, phế liệu được thu hồi trong quá trình sản xuất thì áp dụng mức thuế suất của mặt hàng phế phẩm, phụ phẩm, phế liệu đó.”.\n3. Bãi bỏ khoản 3 Điều 12 và điểm c khoản 9 Điều 15.",
+      "priority": "support",
+      "topics": [
+        "sua_doi",
+        "nguong_doanh_thu",
+        "thue_gtgt"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "char_count": 1360
+    },
+    {
+      "article_number": "Điều 2",
+      "article_title": "Hiệu lực thi hành",
+      "chapter": null,
+      "clauses": [
+        {
+          "clause_number": null,
+          "text": "Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.",
+          "is_active": true
+        }
+      ],
+      "content": "Điều 2. Hiệu lực thi hành\nLuật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.",
+      "priority": "support",
+      "topics": [
+        "hieu_luc"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "char_count": 85
+    }
+  ]
+}
