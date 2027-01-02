@@ -23,6 +23,7 @@ import {
   X,
 } from 'lucide-react';
 import logo from '../../../assets/logoData.js';
+import LogoutButton from '../../auth/components/LogoutButton';
 
 // Map icon name thành Lucide icon component
 const ICON_MAP = {
@@ -272,29 +273,36 @@ export function ChatSidebar({
           )}
 
           {/* User Profile Card */}
-          <div className="sidebar-user-card">
-            <div className="user-avatar" title={currentUser?.name}>
-              {currentUser?.initials || 'U'}
-            </div>
+        <div className="sidebar-user-card">
+          <div className="user-avatar" title={currentUser?.name}>
+            {currentUser?.initials || 'U'}
+          </div>
 
-            {!collapsed && (
-              <div className="user-info truncate">
-                <span className="user-name truncate">{currentUser?.name}</span>
-                <span className="user-plan">{currentUser?.plan}</span>
-              </div>
-            )}
+          {!collapsed && (
+          <div className="user-info truncate">
+            <span className="user-name truncate">
+                {currentUser?.name}
+            </span>
+            <span className="user-plan">
+                {currentUser?.plan}
+            </span>
+          </div>
+          )}
 
-            {!collapsed && (
-              <button
-                type="button"
-                className="theme-toggle-btn"
-                onClick={onToggleDarkMode}
-                title={darkMode ? 'Giao diện sáng' : 'Giao diện tối'}
-                aria-label="Chuyển đổi giao diện sáng/tối"
-              >
-                {darkMode ? <Sun size={16} /> : <Moon size={16} />}
-              </button>
-            )}
+          {/* Logout Button */}
+          {!collapsed && <LogoutButton />}
+
+          {!collapsed && (
+          <button
+            type="button"
+            className="theme-toggle-btn"
+            onClick={onToggleDarkMode}
+            title={darkMode ? 'Giao diện sáng' : 'Giao diện tối'}
+            aria-label="Chuyển đổi giao diện sáng/tối"
+          >
+            {darkMode ? <Sun size={16} /> : <Moon size={16} />}
+          </button>
+          )}
           </div>
         </div>
       </aside>
