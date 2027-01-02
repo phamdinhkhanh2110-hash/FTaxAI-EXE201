@@ -26,3 +26,5 @@ Thumbs.db
 *.log
 *.dump
 backups/
+backend/scripts/try_chat.py
+backend/scripts/try_search.py
