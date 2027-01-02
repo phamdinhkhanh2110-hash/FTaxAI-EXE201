@@ -11,7 +11,7 @@ class Settings(BaseSettings):
 
     ANTHROPIC_API_KEY: str = ""
     MODEL_NAME: str = "claude-haiku-5-5"
-    MAX_TOKENS: int = 1500
+    MAX_TOKENS: int = 2500
 
     GOOGLE_CLIENT_ID: str = ""
 

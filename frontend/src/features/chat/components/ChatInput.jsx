@@ -16,6 +16,7 @@ import {
   AlertTriangle,
   Check,
 } from 'lucide-react';
+import FEATURES from '../../../config/features';
 
 export function ChatInput({
   inputText,
@@ -30,6 +31,7 @@ export function ChatInput({
   onStopVoice,
   disclaimer,
   uploadError,
+  disabled = false,
 }) {
   const textareaRef = useRef(null);
 
@@ -46,9 +48,9 @@ export function ChatInput({
 
   // Xử lý sự kiện nhấn phím Enter (Enter: gửi, Shift+Enter: xuống dòng)
   const handleKeyDown = (e) => {
-    if (e.key === 'Enter' && !e.shiftKey) {
+    if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
       e.preventDefault();
-      if (inputText.trim() || attachments.length > 0) {
+      if (!disabled && (inputText.trim() || attachments.length > 0)) {
         onSendMessage();
       }
     }
@@ -136,8 +138,9 @@ export function ChatInput({
             <textarea
               ref={textareaRef}
               className="chat-textarea"
-              placeholder="Hỏi bất kỳ điều gì về thuế..."
+              placeholder="Hỏi về thuế hộ kinh doanh, cá nhân kinh doanh..."
               value={inputText}
+              maxLength={2000}
               onChange={(e) => onInputChange(e.target.value)}
               onKeyDown={handleKeyDown}
               rows={1}
@@ -150,6 +153,7 @@ export function ChatInput({
           <div className="input-toolbar-row">
             <div className="toolbar-left-group">
               {/* Nút thêm tệp đính kèm */}
+              {FEATURES.attachments && (
               <button
                 type="button"
                 className="toolbar-btn add-attachment-btn"
@@ -158,8 +162,10 @@ export function ChatInput({
               >
                 <Plus size={18} />
               </button>
+              )}
 
               {/* Nút Tra cứu văn bản */}
+              {FEATURES.textLookupButton && (
               <button
                 type="button"
                 className="toolbar-btn text-lookup-btn"
@@ -169,10 +175,12 @@ export function ChatInput({
                 <FileSearch size={16} />
                 <span>Tra cứu văn bản</span>
               </button>
+              )}
             </div>
 
             <div className="toolbar-right-group">
               {/* Nút Ghi âm giọng nói */}
+              {FEATURES.voice && (
               <button
                 type="button"
                 className="toolbar-btn voice-btn"
@@ -181,13 +189,14 @@ export function ChatInput({
               >
                 <Mic size={18} />
               </button>
+              )}
 
               {/* Nút Gửi */}
               <button
                 type="button"
-                className={`toolbar-btn send-btn ${hasContent ? 'is-active' : ''}`}
+                className={`toolbar-btn send-btn ${hasContent && !disabled ? 'is-active' : ''}`}
                 onClick={() => onSendMessage()}
-                disabled={!hasContent}
+                disabled={!hasContent || disabled}
                 title="Gửi câu hỏi"
               >
                 <ArrowUp size={18} />

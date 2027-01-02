@@ -33,8 +33,12 @@ def _msg_out(m: Message, db: Session) -> MessageOut:
     for c in sorted(m.citations, key=lambda x: x.rank):
         a = db.get(LawArticle, c.article_id)
         if a:
+            excerpt = " ".join(a.content.split())
+            if len(excerpt) > 280:
+                excerpt = excerpt[:280].rsplit(" ", 1)[0] + "…"
             cites.append(Citation(doc_number=a.document.doc_number, article_number=a.article_number,
-                                  article_title=a.article_title))
+                                  article_title=a.article_title, excerpt=excerpt,
+                                  source_url=a.document.source_url))
     return MessageOut(id=m.id, role=m.role, content=m.content, created_at=m.created_at,
                       citations=cites, tool_results=m.tool_results)
 

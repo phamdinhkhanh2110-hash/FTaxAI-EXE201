@@ -4,7 +4,7 @@
  * Không hardcode câu hỏi hay bảng thuế vào JSX.
  */
 
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import {
   FileSpreadsheet,
   FileText,
@@ -25,9 +25,23 @@ import {
   Sparkles,
   Info,
 } from 'lucide-react';
+import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
+import FEATURES from '../../../config/features';
+import '../styles/chat-api.css';
+
+// Link trong câu trả lời của bot mở ở tab mới
+const markdownComponents = {
+  a: ({ href, children }) => (
+    <a href={href} target="_blank" rel="noopener noreferrer">
+      {children}
+    </a>
+  ),
+};
 
 export function ChatMessageList({
   messages,
+  isLoading = false,
   currentUser,
   taxProfileNotice,
   quickPrompts,
@@ -47,9 +61,17 @@ export function ChatMessageList({
   onSelectPrompt,
   onOpenCitations,
   networkErrorVisible,
+  networkErrorMessage,
   onRetryNetwork,
+  onDismissNetworkError,
 }) {
   const [feedbackState, setFeedbackState] = useState({}); // { [msgId]: 'up' | 'down' }
+  const endRef = useRef(null);
+
+  // Tự cuộn xuống tin nhắn mới nhất
+  useEffect(() => {
+    endRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' });
+  }, [messages]);
 
   const handleFeedback = (msgId, type) => {
     setFeedbackState((prev) => ({
@@ -57,6 +79,15 @@ export function ChatMessageList({
       [msgId]: prev[msgId] === type ? null : type,
     }));
   };
+
+  // 0. Đang tải tin nhắn của hội thoại
+  if (isLoading) {
+    return (
+      <div className="chat-empty-container">
+        <p className="empty-subtext">Đang tải cuộc trò chuyện...</p>
+      </div>
+    );
+  }
 
   // 1. Trạng thái Chat trống / Màn hình chào mừng
   if (!messages || messages.length === 0) {
@@ -90,6 +121,19 @@ export function ChatMessageList({
           </div>
         )}
 
+        {networkErrorVisible && (
+          <div className="network-error-banner">
+            <AlertCircle size={20} className="error-icon" />
+            <div className="error-content">
+              <strong>Có lỗi xảy ra</strong>
+              <p>{networkErrorMessage}</p>
+            </div>
+            <button type="button" className="retry-btn" onClick={onDismissNetworkError}>
+              <span>Đóng</span>
+            </button>
+          </div>
+        )}
+
         {/* Danh sách gợi ý câu hỏi mẫu */}
         {quickPrompts && quickPrompts.length > 0 && (
           <div className="quick-prompts-wrap">
@@ -120,9 +164,9 @@ export function ChatMessageList({
         <div className="network-error-banner">
           <AlertCircle size={20} className="error-icon" />
           <div className="error-content">
-            <strong>Không thể kết nối tới máy chủ</strong>
+            <strong>Chưa nhận được câu trả lời</strong>
             <p>
-              Câu trả lời bị gián đoạn. Vui lòng kiểm tra kết nối mạng rồi thử lại – câu hỏi của bạn vẫn được giữ nguyên.
+              {(networkErrorMessage || 'Vui lòng kiểm tra kết nối mạng rồi thử lại').replace(/\.$/, '')}. Câu hỏi của bạn vẫn được giữ nguyên trong ô nhập.
             </p>
           </div>
           <button
@@ -139,11 +183,28 @@ export function ChatMessageList({
       {messages.map((msg) => {
         const isUser = msg.sender === 'user';
 
+        // Bot đang trả lời
+        if (msg.isTyping) {
+          return (
+            <div key={msg.id} className="message-row assistant-row">
+              <div className="assistant-avatar" title="FTaxAI">
+                <span>%</span>
+              </div>
+              <div className="assistant-message-content">
+                <div className="search-steps-card typing-card">
+                  <span className="typing-dots"><span /><span /><span /></span>
+                  <span className="search-steps-title">Đang tra cứu văn bản pháp luật và soạn câu trả lời...</span>
+                </div>
+              </div>
+            </div>
+          );
+        }
+
         if (isUser) {
           const isEditing = editingMessageId === msg.id;
 
           return (
-            <div key={msg.id} className="message-row user-row">
+            <div key={msg.id} className={`message-row user-row ${msg.pending ? 'is-pending' : ''}`}>
               <div className="user-message-bubble">
                 {/* Tệp đính kèm nếu có */}
                 {msg.attachments && msg.attachments.length > 0 && (
@@ -194,8 +255,11 @@ export function ChatMessageList({
                   <>
                     <p className="message-text">{msg.content}</p>
 
+                    {msg.failed && <p className="message-failed-text">Chưa gửi được câu hỏi này.</p>}
+
                     {/* Action buttons cho User message */}
                     <div className="user-message-actions">
+                      {FEATURES.editMessage && (
                       <button
                         type="button"
                         className="icon-action-btn"
@@ -204,6 +268,7 @@ export function ChatMessageList({
                       >
                         <Pencil size={14} />
                       </button>
+                      )}
                       <button
                         type="button"
                         className="icon-action-btn"
@@ -260,6 +325,15 @@ export function ChatMessageList({
                       ))}
                     </ul>
                   )}
+                </div>
+              )}
+
+              {/* Câu trả lời từ backend (markdown) */}
+              {msg.isMarkdown && msg.content && (
+                <div className="assistant-summary-text assistant-markdown">
+                  <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>
+                    {msg.content}
+                  </ReactMarkdown>
                 </div>
               )}
 
@@ -350,7 +424,7 @@ export function ChatMessageList({
                         key={src.id}
                         type="button"
                         className="source-tag-btn"
-                        onClick={onOpenCitations}
+                        onClick={() => onOpenCitations(msg)}
                         title="Xem trích dẫn pháp lý chi tiết"
                       >
                         <FileText size={13} />
@@ -391,6 +465,8 @@ export function ChatMessageList({
                 )}
 
                 <div className="action-buttons-group">
+                  {FEATURES.feedback && (
+                  <>
                   <button
                     type="button"
                     className={`action-btn ${feedbackState[msg.id] === 'up' ? 'active-up' : ''
@@ -410,6 +486,8 @@ export function ChatMessageList({
                   >
                     <ThumbsDown size={15} />
                   </button>
+                  </>
+                  )}
 
                   <div className="copy-btn-wrap">
                     <button
@@ -417,7 +495,7 @@ export function ChatMessageList({
                       className="action-btn"
                       onClick={() =>
                         onCopyMessage(
-                          msg.summary || msg.resultHighlight || '',
+                          msg.content || msg.summary || msg.resultHighlight || '',
                           msg.id
                         )
                       }
@@ -436,6 +514,7 @@ export function ChatMessageList({
                     )}
                   </div>
 
+                  {FEATURES.regenerate && (
                   <button
                     type="button"
                     className="action-btn"
@@ -443,7 +522,9 @@ export function ChatMessageList({
                   >
                     <RotateCcw size={15} />
                   </button>
+                  )}
 
+                  {FEATURES.share && (
                   <button
                     type="button"
                     className="action-btn"
@@ -451,6 +532,7 @@ export function ChatMessageList({
                   >
                     <Share2 size={15} />
                   </button>
+                  )}
                 </div>
               </div>
 
@@ -477,6 +559,7 @@ export function ChatMessageList({
           </div>
         );
       })}
+      <div ref={endRef} />
     </div>
   );
 }

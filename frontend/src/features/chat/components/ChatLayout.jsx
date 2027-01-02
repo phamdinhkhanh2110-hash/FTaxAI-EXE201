@@ -26,6 +26,7 @@ import {
 import ChatSidebar from './ChatSidebar';
 import ChatMessageList from './ChatMessageList';
 import ChatInput from './ChatInput';
+import FEATURES from '../../../config/features';
 
 export function ChatLayout({ controller }) {
   const {
@@ -62,6 +63,9 @@ export function ChatLayout({ controller }) {
     // Chat data states
     activeChatId,
     messages,
+    isLoadingConversation,
+    isSending,
+    networkErrorMessage,
     activeAnswerVersion,
     setActiveAnswerVersion,
     searchStepsCollapsed,
@@ -99,6 +103,9 @@ export function ChatLayout({ controller }) {
     handleSelectChat,
     handleNewChat,
     handleSendMessage,
+    handleRetry,
+    handleDeleteChat,
+    openCitationsFor,
   } = controller;
 
   const currentMode = chatModes.find((m) => m.id === activeModeId) || chatModes[0];
@@ -116,6 +123,7 @@ export function ChatLayout({ controller }) {
         isMobileOpen={mobileSidebarOpen}
         onCloseMobile={closeMobileSidebar}
         onSelectChat={handleSelectChat}
+        onDeleteChat={handleDeleteChat}
         onNewChat={handleNewChat}
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
@@ -140,6 +148,7 @@ export function ChatLayout({ controller }) {
             </button>
 
             {/* Dropdown chọn Model/Chế độ (Chuyên sâu / Nhanh) */}
+            {FEATURES.chatModes && (
             <div className="mode-selector-wrap">
               <div className="mode-dropdown-btn">
                 <span className="mode-name">{currentMode.name}</span>
@@ -158,8 +167,10 @@ export function ChatLayout({ controller }) {
                 ))}
               </select>
             </div>
+            )}
 
             {/* Nút Chat Tạm Thời (Incognito) */}
+            {FEATURES.temporaryChat && (
             <button
               type="button"
               className={`header-pill-btn temp-chat-toggle ${
@@ -175,6 +186,9 @@ export function ChatLayout({ controller }) {
               {isTemporaryChat ? <ShieldAlert size={15} /> : <Shield size={15} />}
               <span>{isTemporaryChat ? 'Chat tạm thời: Bật' : 'Chat tạm thời'}</span>
             </button>
+            )}
+
+            {!FEATURES.chatModes && <span className="header-page-title">Hỏi đáp thuế</span>}
           </div>
 
           <div className="header-right-section">
@@ -190,6 +204,7 @@ export function ChatLayout({ controller }) {
             </button>
 
             {/* Nút Nâng cấp lên Plus */}
+            {FEATURES.upgrade && (
             <button
               type="button"
               className="header-upgrade-btn"
@@ -199,6 +214,7 @@ export function ChatLayout({ controller }) {
               <Sparkles size={16} />
               <span>Nâng cấp lên Plus</span>
             </button>
+            )}
 
             {/* Nút Mở Drawer Nguồn trích dẫn */}
             <button
@@ -211,6 +227,7 @@ export function ChatLayout({ controller }) {
             </button>
 
             {/* Nút Chia sẻ */}
+            {FEATURES.share && (
             <button
               type="button"
               className="header-icon-btn"
@@ -219,6 +236,7 @@ export function ChatLayout({ controller }) {
             >
               <Share2 size={18} />
             </button>
+            )}
           </div>
         </header>
 
@@ -233,6 +251,7 @@ export function ChatLayout({ controller }) {
               <p>{quotaWarning.description}</p>
             </div>
             <div className="quota-banner-actions">
+              {FEATURES.upgrade && (
               <button
                 type="button"
                 className="quota-action-btn"
@@ -240,6 +259,7 @@ export function ChatLayout({ controller }) {
                 <Sparkles size={14} />
                 <span>{quotaWarning.actionLabel}</span>
               </button>
+              )}
               <button
                 type="button"
                 className="quota-close-btn"
@@ -256,6 +276,7 @@ export function ChatLayout({ controller }) {
         <main className="chat-messages-viewport">
           <ChatMessageList
             messages={messages}
+            isLoading={isLoadingConversation}
             currentUser={currentUser}
             taxProfileNotice={taxProfileNotice}
             quickPrompts={quickPrompts}
@@ -273,9 +294,11 @@ export function ChatLayout({ controller }) {
             activeAnswerVersion={activeAnswerVersion}
             onVersionChange={setActiveAnswerVersion}
             onSelectPrompt={handleSendMessage}
-            onOpenCitations={() => toggleCitations()}
+            onOpenCitations={openCitationsFor}
             networkErrorVisible={networkErrorVisible}
-            onRetryNetwork={() => setNetworkErrorVisible(false)}
+            networkErrorMessage={networkErrorMessage}
+            onRetryNetwork={handleRetry}
+            onDismissNetworkError={() => setNetworkErrorVisible(false)}
           />
         </main>
 
@@ -294,6 +317,7 @@ export function ChatLayout({ controller }) {
             onStopVoice={stopVoiceInput}
             disclaimer={disclaimer}
             uploadError={uploadError}
+            disabled={isSending}
           />
         </footer>
       </div>
@@ -317,26 +341,35 @@ export function ChatLayout({ controller }) {
           </div>
 
           <div className="citations-drawer-body">
+            {citations.length === 0 && (
+              <p className="citations-empty">Chưa có điều luật nào được tra cứu trong cuộc trò chuyện này.</p>
+            )}
             {citations.map((cite) => (
               <div key={cite.id} className="citation-card">
                 <h4 className="citation-law-title">{cite.law}</h4>
                 <p className="citation-article-name">{cite.article}</p>
-                <blockquote className="citation-excerpt">
-                  "{cite.excerpt}"
-                </blockquote>
-                <a
-                  href={cite.link}
-                  className="citation-link"
-                >
-                  <span>Mở trong Thư viện</span>
-                  <ExternalLink size={14} />
-                </a>
+                {cite.excerpt && (
+                  <blockquote className="citation-excerpt">
+                    "{cite.excerpt}"
+                  </blockquote>
+                )}
+                {cite.link && (
+                  <a
+                    href={cite.link}
+                    className="citation-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>Xem văn bản gốc</span>
+                    <ExternalLink size={14} />
+                  </a>
+                )}
               </div>
             ))}
 
             <div className="citations-footer-note">
               <p>
-                Các văn bản pháp luật được đối chiếu và cập nhật liên tục từ cơ sở dữ liệu pháp luật Quốc hội và Tổng cục Thuế.
+                Các điều luật trên được FTaxAI tra cứu từ kho văn bản pháp luật về thuế hộ kinh doanh đang có hiệu lực.
               </p>
             </div>
           </div>

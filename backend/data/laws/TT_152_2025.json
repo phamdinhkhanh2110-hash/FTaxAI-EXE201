@@ -1,0 +1,275 @@
+{
+  "document": {
+    "doc_number": "152/2025/TT-BTC",
+    "doc_type": "thong_tu",
+    "title": "Hướng dẫn kế toán cho các hộ kinh doanh, cá nhân kinh doanh",
+    "issuing_body": "Bộ Tài chính",
+    "issued_date": "2025-12-31",
+    "effective_from": "2026-01-01",
+    "status": "con_hieu_luc",
+    "source_url": "https://vbpl.vn/van-ban/chi-tiet/thong-tu-152-2025-tt-btc-huong-dan-ke-toan-cho-cac-ho-kinh-doanh-ca-nhan-kinh-doanh--130794f0-5e73-11f1-9f61-df0d854978d6",
+    "relations": [
+      {
+        "target": "88/2021/TT-BTC",
+        "relation_type": "thay_the"
+      }
+    ],
+    "note": "Điều 4 xác định sổ S1a-HKD theo tiêu chí 'không chịu thuế GTGT, không phải nộp thuế TNCN' (không ghi con số). Từ 01/01/2026 theo NĐ 68/2026 sửa bởi NĐ 141/2026 là doanh thu năm từ 01 tỷ đồng trở xuống.",
+    "scope_note": "Đã bỏ phần khung bảng của các mẫu sổ (S1a, S2a–S2e, S3a), giữ nội dung và phương pháp ghi sổ.",
+    "need_verify": [
+      "source_url",
+      "Bản copy bị thiếu chữ ở 2 chỗ, đã đánh dấu […]: công thức Cột 8 mẫu S3a (Điều 7) và câu cuối phương pháp ghi sổ S2e (Điều 6). Cần copy lại từ văn bản gốc"
+    ]
+  },
+  "copy_fixes_applied": [
+    "'kê toán' → 'kế toán'",
+    "'Thuê GTGT' → 'Thuế GTGT'",
+    "'THUÊ' → 'THUẾ'",
+    "'nêu có' → 'nếu có'",
+    "'CHỤC CÁC LOẠI' → 'CHỊU CÁC LOẠI'",
+    "'Chúm từ' → 'Chứng từ'",
+    "'Chi phí hơn lý' → 'Chi phí hợp lý'",
+    "'HỌ, CÁ NHÂN' → 'HỘ, CÁ NHÂN'",
+    "'DOẠNH' → 'DOANH'",
+    "'Dụ trữ' → 'Dự trữ'",
+    "'SỞ' → 'SỔ'",
+    "'Phương pháp ghi số' → 'Phương pháp ghi sổ'",
+    "'Số doanh thu bán hàng' → 'Sổ doanh thu bán hàng'",
+    "'Ghi ngày, tháng ghi số' → 'Ghi ngày, tháng ghi sổ'",
+    "'chịu thuê.' → 'chịu thuế.'",
+    "'KINH DOANHTHUỘC' → 'KINH DOANH THUỘC'",
+    "'KINH DOANHCÓ' → 'KINH DOANH CÓ'",
+    "'GIA TĂNG,KHÔNG' → 'GIA TĂNG, KHÔNG'",
+    "'PHẢI NỘPTHUẾ' → 'PHẢI NỘP THUẾ'",
+    "'không phải nộp thuế thu nhập cá' → 'không phải nộp thuế thu nhập cá nhân'",
+    "'t D: Đơn vị tính của vật liệu, dụng cụ, sản phẩm, hàng hó' → 'Cột D: Đơn vị tính của vật liệu, dụng cụ, sản phẩm, hàng hóa.'",
+    "'ột 8: Tính thuế bảo vệ môi trường phải nộp (Cột 8 = Cột' → 'Cột 8: Tính thuế bảo vệ môi trường phải nộp (Cột 8 = Cột …) [bản copy bị thiếu phần công thức, xem văn bản gốc].'",
+    "'rué sử dụng đất phải nộp (Cột 10=Cột 1x Cột 3x Cột 4).' → 'Cột 10: Tính thuế sử dụng đất phải nộp (Cột 10 = Cột 1 x Cột 3 x Cột 4).'",
+    "'đề nghị phản ánh về Bộ' → 'đề nghị phản ánh về Bộ Tài chính.'",
+    "'tính ra số tiền mặt thu, chi,' → 'tính ra số tiền mặt thu, chi, … [bản copy bị thiếu phần cuối câu, xem văn bản gốc]'",
+    "'Đơn giá xuất kho\n\n(Giá trị hàng tồn đầu kỳ + Giá trị hàng nhập trong kỳ)\n\n(Số lượng hàng tồn đầu kỳ + Số lượng hàng nhập trong kỳ)' → 'Đơn giá xuất kho = (Giá trị hàng tồn đầu kỳ + Giá trị hàng nhập trong kỳ) / (Số lượng hàng tồn đầu kỳ + Số lượng hàng nhập trong kỳ)'"
+  ],
+  "articles": [
+    {
+      "article_number": "Điều 1",
+      "article_title": "Phạm vi điều chỉnh và đối tượng áp dụng",
+      "chapter": "Chương I",
+      "chapter_title": "QUY ĐỊNH CHUNG",
+      "priority": "support",
+      "topics": [
+        "pham_vi",
+        "so_ke_toan"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng\n1. Thông tư này hướng dẫn việc ghi sổ kế toán của các hộ kinh doanh, cá nhân kinh doanh.\n2. Đối tượng áp dụng Thông tư này là hộ kinh doanh, cá nhân kinh doanh.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Thông tư này hướng dẫn việc ghi sổ kế toán của các hộ kinh doanh, cá nhân kinh doanh."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Đối tượng áp dụng Thông tư này là hộ kinh doanh, cá nhân kinh doanh."
+        }
+      ],
+      "char_count": 208
+    },
+    {
+      "article_number": "Điều 2",
+      "article_title": "Tổ chức công tác kế toán",
+      "chapter": "Chương I",
+      "chapter_title": "QUY ĐỊNH CHUNG",
+      "priority": "core",
+      "topics": [
+        "to_chuc_ke_toan",
+        "nguoi_lam_ke_toan"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 2. Tổ chức công tác kế toán\nNgười đại diện hộ kinh doanh, cá nhân kinh doanh tự ghi chép sổ sách kế toán hoặc bố trí người làm kế toán hoặc thuê dịch vụ làm kế toán cho hộ kinh doanh, cá nhân kinh doanh theo quy định của pháp luật. Người đại diện hộ kinh doanh, cá nhân kinh doanh có thể bố trí cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, vợ, chồng, con đẻ, con nuôi, anh, chị, em ruột của mình làm kế toán cho hộ kinh doanh, cá nhân kinh doanh hoặc bố trí người làm quản lý, điều hành, thủ kho, thủ quỹ, người được giao nhiệm vụ thường xuyên mua, bán tài sản kiêm nhiệm làm kế toán cho hộ kinh doanh, cá nhân kinh doanh.",
+      "clauses": [],
+      "char_count": 616
+    },
+    {
+      "article_number": "Điều 3",
+      "article_title": "Về sổ kế toán và lưu trữ tài liệu kế toán",
+      "chapter": "Chương I",
+      "chapter_title": "QUY ĐỊNH CHUNG",
+      "priority": "core",
+      "topics": [
+        "so_ke_toan",
+        "luu_tru_chung_tu",
+        "thoi_han"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 3. Về sổ kế toán và lưu trữ tài liệu kế toán\n1. Hộ kinh doanh, cá nhân kinh doanh được lựa chọn lưu trữ các tài liệu kế toán (hóa đơn, chứng từ kế toán, sổ kế toán,...) trên phương tiện điện tử hoặc bằng bản giấy.\n2. Thời hạn lưu trữ tài liệu kế toán của hộ kinh doanh, cá nhân kinh doanh tối thiểu là 05 năm, đối với thời hạn lưu trữ hóa đơn thì thực hiện theo quy định của pháp luật về thuế.\n3. Ngoài các sổ kế toán hướng dẫn tại Thông tư này, hộ kinh doanh, cá nhân kinh doanh có thể bổ sung thêm các sổ kế toán hoặc sửa đổi lại biểu mẫu các sổ kế toán cho phù hợp với nhu cầu của đơn vị. Sổ kế toán được mở thêm hoặc sửa đổi lại biểu mẫu vẫn phải ghi rõ tên sổ; ngày, tháng, năm lập sổ; họ tên và chữ ký, đóng dấu (nếu có) của người đại diện hộ kinh doanh, cá nhân kinh doanh.\n4. Trường hợp hộ kinh doanh, cá nhân kinh doanh sử dụng hóa đơn điện tử mà được hệ thống thông tin quản lý thuế của cơ quan thuế hỗ trợ xác định số thuế giá trị gia tăng (GTGT), thuế thu nhập cá nhân (TNCN), các loại thuế khác phải nộp (nếu có) và thông báo cho người nộp thuế thì hộ kinh doanh, cá nhân kinh doanh sử dụng các mẫu sổ kế toán hướng dẫn tại Thông tư này để theo dõi, đối chiếu với số thuế phải nộp theo thông báo của cơ quan thuế.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Hộ kinh doanh, cá nhân kinh doanh được lựa chọn lưu trữ các tài liệu kế toán (hóa đơn, chứng từ kế toán, sổ kế toán,...) trên phương tiện điện tử hoặc bằng bản giấy."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Thời hạn lưu trữ tài liệu kế toán của hộ kinh doanh, cá nhân kinh doanh tối thiểu là 05 năm, đối với thời hạn lưu trữ hóa đơn thì thực hiện theo quy định của pháp luật về thuế."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Ngoài các sổ kế toán hướng dẫn tại Thông tư này, hộ kinh doanh, cá nhân kinh doanh có thể bổ sung thêm các sổ kế toán hoặc sửa đổi lại biểu mẫu các sổ kế toán cho phù hợp với nhu cầu của đơn vị. Sổ kế toán được mở thêm hoặc sửa đổi lại biểu mẫu vẫn phải ghi rõ tên sổ; ngày, tháng, năm lập sổ; họ tên và chữ ký, đóng dấu (nếu có) của người đại diện hộ kinh doanh, cá nhân kinh doanh."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Trường hợp hộ kinh doanh, cá nhân kinh doanh sử dụng hóa đơn điện tử mà được hệ thống thông tin quản lý thuế của cơ quan thuế hỗ trợ xác định số thuế giá trị gia tăng (GTGT), thuế thu nhập cá nhân (TNCN), các loại thuế khác phải nộp (nếu có) và thông báo cho người nộp thuế thì hộ kinh doanh, cá nhân kinh doanh sử dụng các mẫu sổ kế toán hướng dẫn tại Thông tư này để theo dõi, đối chiếu với số thuế phải nộp theo thông báo của cơ quan thuế."
+        }
+      ],
+      "char_count": 1231
+    },
+    {
+      "article_number": "Điều 4",
+      "article_title": "Trường hợp hộ kinh doanh, cá nhân kinh doanh thuộc đối tượng không chịu thuế giá trị gia tăng, không phải nộp thuế thu nhập cá nhân",
+      "chapter": "Chương II",
+      "chapter_title": "QUY ĐỊNH CỤ THỂ",
+      "section": "Mục 1",
+      "section_title": "KẾ TOÁN TẠI HỘ KINH DOANH, CÁ NHÂN KINH DOANH THUỘC ĐỐI TƯỢNG KHÔNG CHỊU THUẾ GIÁ TRỊ GIA TĂNG, KHÔNG PHẢI NỘP THUẾ THU NHẬP CÁ NHÂN",
+      "priority": "core",
+      "topics": [
+        "so_ke_toan",
+        "nguong_doanh_thu",
+        "mau_S1a"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 4. Trường hợp hộ kinh doanh, cá nhân kinh doanh thuộc đối tượng không chịu thuế giá trị gia tăng, không phải nộp thuế thu nhập cá nhân\n1. Trường hợp hộ kinh doanh, cá nhân kinh doanh thuộc đối tượng không chịu thuế giá trị gia tăng, không phải nộp thuế thu nhập cá nhân thì sử dụng sổ doanh thu bán hàng hóa, dịch vụ (mẫu số S1a-HKD) sau đây để ghi chép doanh thu bán hàng hóa, dịch vụ, cụ thể:\n2. Phương pháp ghi sổ\na) Sổ này được mở để ghi doanh thu bán hàng hóa, dịch vụ làm căn cứ kê khai, xác định hộ kinh doanh, cá nhân kinh doanh có thuộc đối tượng chịu thuế GTGT, nộp thuế TNCN theo quy định của pháp luật về thuế hay không. Trường hợp hộ kinh doanh, cá nhân kinh doanh thực hiện kê khai doanh thu theo quy định của pháp luật về thuế thì hộ kinh doanh, cá nhân kinh doanh có thể dùng sổ này để theo dõi, đối chiếu số liệu với cơ quan thuế.\nb) Phương pháp ghi sổ\nCột A: Ghi ngày, tháng ghi sổ.\nCột B: Ghi diễn giải doanh thu từ việc bán hàng hóa, dịch vụ. Hộ kinh doanh, cá nhân kinh doanh có thể ghi theo từng nghiệp vụ phát sinh hoặc theo định kỳ.\nCột 1: Ghi số tiền bán hàng hóa, dịch vụ.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Trường hợp hộ kinh doanh, cá nhân kinh doanh thuộc đối tượng không chịu thuế giá trị gia tăng, không phải nộp thuế thu nhập cá nhân thì sử dụng sổ doanh thu bán hàng hóa, dịch vụ (mẫu số S1a-HKD) sau đây để ghi chép doanh thu bán hàng hóa, dịch vụ, cụ thể:"
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Phương pháp ghi sổ\na) Sổ này được mở để ghi doanh thu bán hàng hóa, dịch vụ làm căn cứ kê khai, xác định hộ kinh doanh, cá nhân kinh doanh có thuộc đối tượng chịu thuế GTGT, nộp thuế TNCN theo quy định của pháp luật về thuế hay không. Trường hợp hộ kinh doanh, cá nhân kinh doanh thực hiện kê khai doanh thu theo quy định của pháp luật về thuế thì hộ kinh doanh, cá nhân kinh doanh có thể dùng sổ này để theo dõi, đối chiếu số liệu với cơ quan thuế.\nb) Phương pháp ghi sổ\nCột A: Ghi ngày, tháng ghi sổ.\nCột B: Ghi diễn giải doanh thu từ việc bán hàng hóa, dịch vụ. Hộ kinh doanh, cá nhân kinh doanh có thể ghi theo từng nghiệp vụ phát sinh hoặc theo định kỳ.\nCột 1: Ghi số tiền bán hàng hóa, dịch vụ."
+        }
+      ],
+      "char_count": 1103
+    },
+    {
+      "article_number": "Điều 5",
+      "article_title": "Trường hợp hộ kinh doanh, cá nhân kinh doanh nộp thuế GTGT và thuế TNCN theo tỷ lệ phần trăm (%) trên doanh thu",
+      "chapter": "Chương II",
+      "chapter_title": "QUY ĐỊNH CỤ THỂ",
+      "section": "Mục 2",
+      "section_title": "KẾ TOÁN TẠI HỘ KINH DOANH, CÁ NHÂN KINH DOANH THUỘC ĐỐI TƯỢNG CHỊU THUẾ GIÁ TRỊ GIA TĂNG, PHẢI NỘP THUẾ THU NHẬP CÁ NHÂN",
+      "priority": "core",
+      "topics": [
+        "so_ke_toan",
+        "phuong_phap_tinh",
+        "mau_S2a",
+        "chung_tu"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 5. Trường hợp hộ kinh doanh, cá nhân kinh doanh nộp thuế GTGT và thuế TNCN theo tỷ lệ phần trăm (%) trên doanh thu\n(Mục 2: Hộ kinh doanh, cá nhân kinh doanh căn cứ vào phương pháp nộp thuế GTGT, thuế TNCN để thực hiện kế toán theo một trong các trường hợp quy định tại Điều 5 hoặc Điều 6 Thông tư này, cụ thể như sau:)\n1. Chứng từ kế toán sử dụng là Hóa đơn và các chứng từ khác làm căn cứ để xác định và kê khai doanh thu theo quy định của pháp luật về thuế.\n2. Sổ kế toán\n2.1. Sổ doanh thu bán hàng hóa, dịch vụ (Mẫu số S2a-HKD)\nHộ kinh doanh, cá nhân kinh doanh sử dụng sổ doanh thu bán hàng hóa, dịch vụ theo mẫu sau đây để ghi chép doanh thu bán hàng hóa, dịch vụ:\n2.2. Phương pháp ghi sổ\na) Sổ này được mở để ghi doanh thu bán hàng hóa, dịch vụ theo từng nhóm danh mục ngành nghề kinh doanh có cùng tỷ lệ % để tính thuế GTGT hoặc cùng mức thuế suất để tính thuế TNCN. Trường hợp hộ kinh doanh, cá nhân kinh doanh có nhiều nhóm ngành nghề khác nhau thì sổ này có thể mở cho từng ngành nghề có cùng tỷ lệ % để tính thuế GTGT hoặc cùng mức thuế suất để tính thuế TNCN. Trường hợp cơ quan thuế cung cấp dữ liệu nộp thuế GTGT, thuế TNCN thì hộ kinh doanh, cá nhân kinh doanh sử dụng sổ này để theo dõi, đối chiếu số thuế GTGT, thuế TNCN phải nộp với cơ quan thuế.\nb) Phương pháp ghi sổ\nCột A, B: Ghi số hiệu, ngày, tháng của chứng từ.\nCột C: Ghi diễn giải nội dung doanh thu bán hàng hóa, dịch vụ theo từng ngành nghề có cùng tỷ lệ % để tính thuế GTGT hoặc cùng mức thuế suất để tính thuế TNCN.\nCột 1: Ghi số tiền bán hàng hóa, dịch vụ có thể theo từng ngành nghề để làm căn cứ xác định doanh thu bán hàng hóa, dịch vụ có cùng tỷ lệ % để tính thuế GTGT hoặc cùng mức thuế suất để tính thuế TNCN. Trên cơ sở doanh thu được xác định, hộ kinh doanh, cá nhân kinh doanh tính ra số tiền thuế GTGT, thuế TNCN phải nộp theo từng ngành nghề có cùng tỷ lệ % hoặc cùng mức thuế suất. Dòng cuối cùng ghi tổng số thuế GTGT, thuế TNCN phải nộp.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Chứng từ kế toán sử dụng là Hóa đơn và các chứng từ khác làm căn cứ để xác định và kê khai doanh thu theo quy định của pháp luật về thuế."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Sổ kế toán\n2.1. Sổ doanh thu bán hàng hóa, dịch vụ (Mẫu số S2a-HKD)\nHộ kinh doanh, cá nhân kinh doanh sử dụng sổ doanh thu bán hàng hóa, dịch vụ theo mẫu sau đây để ghi chép doanh thu bán hàng hóa, dịch vụ:\n2.2. Phương pháp ghi sổ\na) Sổ này được mở để ghi doanh thu bán hàng hóa, dịch vụ theo từng nhóm danh mục ngành nghề kinh doanh có cùng tỷ lệ % để tính thuế GTGT hoặc cùng mức thuế suất để tính thuế TNCN. Trường hợp hộ kinh doanh, cá nhân kinh doanh có nhiều nhóm ngành nghề khác nhau thì sổ này có thể mở cho từng ngành nghề có cùng tỷ lệ % để tính thuế GTGT hoặc cùng mức thuế suất để tính thuế TNCN. Trường hợp cơ quan thuế cung cấp dữ liệu nộp thuế GTGT, thuế TNCN thì hộ kinh doanh, cá nhân kinh doanh sử dụng sổ này để theo dõi, đối chiếu số thuế GTGT, thuế TNCN phải nộp với cơ quan thuế.\nb) Phương pháp ghi sổ\nCột A, B: Ghi số hiệu, ngày, tháng của chứng từ.\nCột C: Ghi diễn giải nội dung doanh thu bán hàng hóa, dịch vụ theo từng ngành nghề có cùng tỷ lệ % để tính thuế GTGT hoặc cùng mức thuế suất để tính thuế TNCN.\nCột 1: Ghi số tiền bán hàng hóa, dịch vụ có thể theo từng ngành nghề để làm căn cứ xác định doanh thu bán hàng hóa, dịch vụ có cùng tỷ lệ % để tính thuế GTGT hoặc cùng mức thuế suất để tính thuế TNCN. Trên cơ sở doanh thu được xác định, hộ kinh doanh, cá nhân kinh doanh tính ra số tiền thuế GTGT, thuế TNCN phải nộp theo từng ngành nghề có cùng tỷ lệ % hoặc cùng mức thuế suất. Dòng cuối cùng ghi tổng số thuế GTGT, thuế TNCN phải nộp."
+        }
+      ],
+      "char_count": 1937
+    },
+    {
+      "article_number": "Điều 6",
+      "article_title": "Trường hợp hộ kinh doanh, cá nhân kinh doanh nộp thuế GTGT theo tỷ lệ % trên doanh thu và thuế TNCN trên thu nhập tính thuế",
+      "chapter": "Chương II",
+      "chapter_title": "QUY ĐỊNH CỤ THỂ",
+      "section": "Mục 2",
+      "section_title": "KẾ TOÁN TẠI HỘ KINH DOANH, CÁ NHÂN KINH DOANH THUỘC ĐỐI TƯỢNG CHỊU THUẾ GIÁ TRỊ GIA TĂNG, PHẢI NỘP THUẾ THU NHẬP CÁ NHÂN",
+      "priority": "core",
+      "topics": [
+        "so_ke_toan",
+        "phuong_phap_tinh",
+        "chi_phi_duoc_tru",
+        "mau_S2b_S2e",
+        "chung_tu"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 6. Trường hợp hộ kinh doanh, cá nhân kinh doanh nộp thuế GTGT theo tỷ lệ % trên doanh thu và thuế TNCN trên thu nhập tính thuế\n1. Chứng từ kế toán\nHóa đơn, Bảng kê mua hàng hóa, dịch vụ (đối với trường hợp hộ kinh doanh, cá nhân kinh doanh mua hàng hóa, dịch vụ của người bán hàng không có hóa đơn GTGT hoặc hóa đơn bán hàng) và các chứng từ kế toán khác làm căn cứ để xác định doanh thu, thu nhập tính thuế theo quy định của pháp luật về thuế.\n2. Sổ kế toán\n2.1. Hộ kinh doanh, cá nhân kinh doanh sử dụng các sổ kế toán theo danh mục sau đây\n- Sổ doanh thu bán hàng hóa, dịch vụ (Mẫu số S2b-HKD)\n- Sổ chi tiết doanh thu, chi phí (Mẫu số S2c-HKD)\n- Sổ chi tiết vật liệu, dụng cụ, sản phẩm, hàng hóa (Mẫu số S2d-HKD)\n- Sổ chi tiết tiền (Mẫu số S2e-HKD)\n2.2. Biểu mẫu và phương pháp ghi sổ kế toán\n2.2.1. Sổ doanh thu bán hàng hóa, dịch vụ (Mẫu số S2b-HKD)\nPhương pháp ghi sổ:\na) Sổ này được mở để ghi doanh thu bán hàng hóa, dịch vụ theo từng nhóm danh mục ngành nghề kinh doanh có cùng tỷ lệ % để tính thuế GTGT. Trường hợp hộ kinh doanh, cá nhân kinh doanh có nhiều nhóm ngành nghề khác nhau thì sổ này có thể mở cho từng ngành nghề có cùng tỷ lệ % để tính thuế GTGT. Trường hợp cơ quan thuế cung cấp dữ liệu nộp thuế GTGT thì hộ kinh doanh, cá nhân kinh doanh sử dụng sổ này để theo dõi, đối chiếu số thuế GTGT phải nộp với cơ quan thuế.\nb) Phương pháp ghi sổ\nCột A, B: Ghi số hiệu, ngày, tháng của chứng từ.\nCột C: Ghi diễn giải nội dung doanh thu bán hàng hóa, dịch vụ theo từng ngành nghề có cùng tỷ lệ % để tính thuế GTGT.\nCột 1: Ghi số tiền bán hàng hóa, dịch vụ có thể theo từng ngành nghề để làm căn cứ xác định doanh thu bán hàng hóa, dịch vụ theo từng ngành nghề có cùng tỷ lệ % để tính thuế GTGT. Trên cơ sở doanh thu được xác định, hộ kinh doanh, cá nhân kinh doanh tính ra số tiền thuế GTGT phải nộp theo từng ngành nghề có cùng tỷ lệ % để tính thuế GTGT. Dòng cuối cùng ghi tổng số thuế GTGT phải nộp.\n2.2.2. Sổ chi tiết doanh thu, chi phí (Mẫu số S2c-HKD)\n- 1. Doanh thu bán hàng hóa, dịch vụ\n- 2. Chi phí hợp lý\n- a) Chi phí nguyên liệu, vật liệu, nhiên liệu, năng lượng, hàng hóa sử dụng vào sản xuất, kinh doanh.\n- b) Chi phí tiền lương, tiền công, các khoản phụ cấp, bảo hiểm bắt buộc và các khoản chi trả cho người lao động có đóng bảo hiểm bắt buộc theo quy định; chi phí tiền lương, tiền công, các khoản phụ cấp và các khoản chi trả cho người lao động dưới 01 tháng.\n- c) Chi phí khấu hao tài sản cố định phục vụ cho hoạt động sản xuất, kinh doanh theo chế độ quản lý, sử dụng và trích khấu hao tài sản cố định (nếu có).\n- d) Chi phí dịch vụ mua ngoài như điện, nước, điện thoại, internet, vận chuyển, thuê tài sản, sửa chữa, bảo dưỡng.\n- đ) Chi phí trả lãi tiền vay vốn sản xuất, kinh doanh của tổ chức tín dụng theo lãi suất thực tế. Chi phí trả lãi tiền vay vốn sản xuất, kinh doanh của đối tượng không phải là tổ chức tín dụng không vượt quá mức quy định tai Bộ luật Dân sự.\n- e) Các khoản chi khác phục vụ trực tiếp hoạt động sản xuất, kinh doanh...\n- 3. Chênh lệch {(3) = (1) - (2)}\n- 4. Tổng số thuế TNCN phải nộp {(4) = (3) x thuế suất}\nPhương pháp ghi sổ:\na) Hộ kinh doanh, cá nhân kinh doanh mở sổ này để xác định nghĩa vụ thuế TNCN theo quy định của pháp luật về thuế. Trường hợp cơ quan thuế cung cấp dữ liệu nộp thuế TNCN thì hộ kinh doanh, cá nhân kinh doanh sử dụng sổ này để đối chiếu số thuế TNCN phải nộp với cơ quan thuế.\nb) Phương pháp ghi sổ\nCột A, B: Ghi số hiệu, ngày, tháng của chứng từ.\nCột C: Ghi diễn giải nội dung nghiệp vụ phát sinh.\nCột 1: Ghi số tiền phù hợp với từng nội dung nêu tại cột C.\nDòng 1: Hộ kinh doanh, cá nhân kinh doanh căn cứ vào chứng từ kế toán để ghi tổng doanh thu bán hàng hóa, dịch vụ hoặc có thể ghi theo từng nghiệp vụ phát sinh tùy theo nhu cầu của hộ kinh doanh, cá nhân kinh doanh.\nDòng 2: Ghi tổng chi phí hợp lý trên cơ sở các chi phí thực tế phát sinh tại hộ kinh doanh, cá nhân kinh doanh hoặc có thể ghi theo từng nghiệp vụ phát sinh tùy theo nhu cầu của hộ kinh doanh, cá nhân kinh doanh.\nHộ kinh doanh, cá nhân kinh doanh tính chênh lệch giữa tổng doanh thu và tổng chi phí hợp lý để làm căn cứ tính thuế TNCN phải nộp.\nViệc xác định doanh thu, chi phí hợp lý để xác định nghĩa vụ thuế TNCN được thực hiện theo quy định của pháp luật về thuế.\n2.2.3. Sổ chi tiết vật liệu, dụng cụ, sản phẩm, hàng hóa (Mẫu số S2d-HKD)\nPhương pháp ghi sổ:\na) Hộ kinh doanh, cá nhân kinh doanh mở sổ chi tiết vật liệu, dụng cụ, sản phẩm, hàng hóa để theo dõi, quản lý về tình hình nhập, xuất, tồn cho từng vật liệu, dụng cụ, sản phẩm, hàng hóa.\nb) Phương pháp ghi sổ\nCột A, B: Ghi số hiệu, ngày tháng của chứng từ.\nCột C: Ghi diễn giải nội dung nghiệp vụ phát sinh.\nCột D: Đơn vị tính của vật liệu, dụng cụ, sản phẩm, hàng hóa.\nCột 1: Ghi đơn giá nhập, xuất, tồn của từng vật liệu, dụng cụ, sản phẩm, hàng hóa. Trong đó, đơn giá nhập kho của từng vật liệu, dụng cụ, sản phẩm, hàng hóa căn cứ vào chứng từ mua vật liệu, dụng cụ, sản phẩm, hàng hóa.\nĐơn giá xuất kho được tính riêng cho từng loại vật liệu, dụng cụ, sản phẩm, hàng hóa theo công thức sau:\nĐơn giá xuất kho = (Giá trị hàng tồn đầu kỳ + Giá trị hàng nhập trong kỳ) / (Số lượng hàng tồn đầu kỳ + Số lượng hàng nhập trong kỳ)\nCột 2: Ghi số lượng vật liệu, dụng cụ, sản phẩm, hàng hóa nhập kho.\nCột 3: Ghi giá trị (thành tiền) vật liệu, dụng cụ, sản phẩm, hàng hóa nhập kho (Cột 3 = Cột 1 x Cột 2).\nCột 4: Ghi số lượng vật liệu, dụng cụ, sản phẩm, hàng hóa xuất kho.\nCột 5: Ghi giá trị (thành tiền) vật liệu, dụng cụ, sản phẩm, hàng hóa xuất kho (Cột 5 = Cột 1 x Cột 4).\nCột 6: Ghi số lượng vật liệu, dụng cụ, sản phẩm, hàng hóa tồn kho.\nCột 7: Ghi giá trị (thành tiền) vật liệu, dụng cụ, sản phẩm, hàng hóa tồn kho (Cột 7 = Cột 1 x Cột 6).\n2.2.4. Sổ chi tiết tiền (Mẫu số S2e-HKD)\nPhương pháp ghi sổ:\na) Hộ kinh doanh, cá nhân kinh doanh phải mở sổ chi tiết tiền để theo dõi tình hình thu, chi bằng tiền mặt hoặc tiền gửi không kỳ hạn (tiền gửi để thanh toán) trong tài khoản của hộ kinh doanh, cá nhân kinh doanh tại các ngân hàng và tổ chức cung ứng dịch vụ thanh toán theo quy định của pháp luật. Hộ kinh doanh, cá nhân kinh doanh có thể mở sổ này chi tiết theo từng loại tiền (tiền mặt, tiền gửi không kỳ hạn). Đối với tiền gửi không kỳ hạn, hộ kinh doanh, cá nhân kinh doanh có thể theo dõi riêng số tiền gửi tại từng ngân hàng hoặc từng tổ chức cung ứng dịch vụ thanh toán.\nb) Phương pháp ghi sổ\nCột A, B: Ghi số hiệu và ngày, tháng của chứng từ.\nCột C: Ghi diễn giải nội dung nghiệp vụ phát sinh.\nCột 1, 2: Ghi số tiền thu, chi tiền mặt hoặc số tiền gửi không kỳ hạn gửi vào, rút ra.\nCuối kỳ, hộ kinh doanh, cá nhân kinh doanh tính ra số tiền mặt thu, chi, … [bản copy bị thiếu phần cuối câu, xem văn bản gốc]",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Chứng từ kế toán\nHóa đơn, Bảng kê mua hàng hóa, dịch vụ (đối với trường hợp hộ kinh doanh, cá nhân kinh doanh mua hàng hóa, dịch vụ của người bán hàng không có hóa đơn GTGT hoặc hóa đơn bán hàng) và các chứng từ kế toán khác làm căn cứ để xác định doanh thu, thu nhập tính thuế theo quy định của pháp luật về thuế."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Sổ kế toán\n2.1. Hộ kinh doanh, cá nhân kinh doanh sử dụng các sổ kế toán theo danh mục sau đây\n- Sổ doanh thu bán hàng hóa, dịch vụ (Mẫu số S2b-HKD)\n- Sổ chi tiết doanh thu, chi phí (Mẫu số S2c-HKD)\n- Sổ chi tiết vật liệu, dụng cụ, sản phẩm, hàng hóa (Mẫu số S2d-HKD)\n- Sổ chi tiết tiền (Mẫu số S2e-HKD)\n2.2. Biểu mẫu và phương pháp ghi sổ kế toán\n2.2.1. Sổ doanh thu bán hàng hóa, dịch vụ (Mẫu số S2b-HKD)\nPhương pháp ghi sổ:\na) Sổ này được mở để ghi doanh thu bán hàng hóa, dịch vụ theo từng nhóm danh mục ngành nghề kinh doanh có cùng tỷ lệ % để tính thuế GTGT. Trường hợp hộ kinh doanh, cá nhân kinh doanh có nhiều nhóm ngành nghề khác nhau thì sổ này có thể mở cho từng ngành nghề có cùng tỷ lệ % để tính thuế GTGT. Trường hợp cơ quan thuế cung cấp dữ liệu nộp thuế GTGT thì hộ kinh doanh, cá nhân kinh doanh sử dụng sổ này để theo dõi, đối chiếu số thuế GTGT phải nộp với cơ quan thuế.\nb) Phương pháp ghi sổ\nCột A, B: Ghi số hiệu, ngày, tháng của chứng từ.\nCột C: Ghi diễn giải nội dung doanh thu bán hàng hóa, dịch vụ theo từng ngành nghề có cùng tỷ lệ % để tính thuế GTGT.\nCột 1: Ghi số tiền bán hàng hóa, dịch vụ có thể theo từng ngành nghề để làm căn cứ xác định doanh thu bán hàng hóa, dịch vụ theo từng ngành nghề có cùng tỷ lệ % để tính thuế GTGT. Trên cơ sở doanh thu được xác định, hộ kinh doanh, cá nhân kinh doanh tính ra số tiền thuế GTGT phải nộp theo từng ngành nghề có cùng tỷ lệ % để tính thuế GTGT. Dòng cuối cùng ghi tổng số thuế GTGT phải nộp.\n2.2.2. Sổ chi tiết doanh thu, chi phí (Mẫu số S2c-HKD)\n- 1. Doanh thu bán hàng hóa, dịch vụ\n- 2. Chi phí hợp lý\n- a) Chi phí nguyên liệu, vật liệu, nhiên liệu, năng lượng, hàng hóa sử dụng vào sản xuất, kinh doanh.\n- b) Chi phí tiền lương, tiền công, các khoản phụ cấp, bảo hiểm bắt buộc và các khoản chi trả cho người lao động có đóng bảo hiểm bắt buộc theo quy định; chi phí tiền lương, tiền công, các khoản phụ cấp và các khoản chi trả cho người lao động dưới 01 tháng.\n- c) Chi phí khấu hao tài sản cố định phục vụ cho hoạt động sản xuất, kinh doanh theo chế độ quản lý, sử dụng và trích khấu hao tài sản cố định (nếu có).\n- d) Chi phí dịch vụ mua ngoài như điện, nước, điện thoại, internet, vận chuyển, thuê tài sản, sửa chữa, bảo dưỡng.\n- đ) Chi phí trả lãi tiền vay vốn sản xuất, kinh doanh của tổ chức tín dụng theo lãi suất thực tế. Chi phí trả lãi tiền vay vốn sản xuất, kinh doanh của đối tượng không phải là tổ chức tín dụng không vượt quá mức quy định tai Bộ luật Dân sự.\n- e) Các khoản chi khác phục vụ trực tiếp hoạt động sản xuất, kinh doanh...\n- 3. Chênh lệch {(3) = (1) - (2)}\n- 4. Tổng số thuế TNCN phải nộp {(4) = (3) x thuế suất}\nPhương pháp ghi sổ:\na) Hộ kinh doanh, cá nhân kinh doanh mở sổ này để xác định nghĩa vụ thuế TNCN theo quy định của pháp luật về thuế. Trường hợp cơ quan thuế cung cấp dữ liệu nộp thuế TNCN thì hộ kinh doanh, cá nhân kinh doanh sử dụng sổ này để đối chiếu số thuế TNCN phải nộp với cơ quan thuế.\nb) Phương pháp ghi sổ\nCột A, B: Ghi số hiệu, ngày, tháng của chứng từ.\nCột C: Ghi diễn giải nội dung nghiệp vụ phát sinh.\nCột 1: Ghi số tiền phù hợp với từng nội dung nêu tại cột C.\nDòng 1: Hộ kinh doanh, cá nhân kinh doanh căn cứ vào chứng từ kế toán để ghi tổng doanh thu bán hàng hóa, dịch vụ hoặc có thể ghi theo từng nghiệp vụ phát sinh tùy theo nhu cầu của hộ kinh doanh, cá nhân kinh doanh.\nDòng 2: Ghi tổng chi phí hợp lý trên cơ sở các chi phí thực tế phát sinh tại hộ kinh doanh, cá nhân kinh doanh hoặc có thể ghi theo từng nghiệp vụ phát sinh tùy theo nhu cầu của hộ kinh doanh, cá nhân kinh doanh.\nHộ kinh doanh, cá nhân kinh doanh tính chênh lệch giữa tổng doanh thu và tổng chi phí hợp lý để làm căn cứ tính thuế TNCN phải nộp.\nViệc xác định doanh thu, chi phí hợp lý để xác định nghĩa vụ thuế TNCN được thực hiện theo quy định của pháp luật về thuế.\n2.2.3. Sổ chi tiết vật liệu, dụng cụ, sản phẩm, hàng hóa (Mẫu số S2d-HKD)\nPhương pháp ghi sổ:\na) Hộ kinh doanh, cá nhân kinh doanh mở sổ chi tiết vật liệu, dụng cụ, sản phẩm, hàng hóa để theo dõi, quản lý về tình hình nhập, xuất, tồn cho từng vật liệu, dụng cụ, sản phẩm, hàng hóa.\nb) Phương pháp ghi sổ\nCột A, B: Ghi số hiệu, ngày tháng của chứng từ.\nCột C: Ghi diễn giải nội dung nghiệp vụ phát sinh.\nCột D: Đơn vị tính của vật liệu, dụng cụ, sản phẩm, hàng hóa.\nCột 1: Ghi đơn giá nhập, xuất, tồn của từng vật liệu, dụng cụ, sản phẩm, hàng hóa. Trong đó, đơn giá nhập kho của từng vật liệu, dụng cụ, sản phẩm, hàng hóa căn cứ vào chứng từ mua vật liệu, dụng cụ, sản phẩm, hàng hóa.\nĐơn giá xuất kho được tính riêng cho từng loại vật liệu, dụng cụ, sản phẩm, hàng hóa theo công thức sau:\nĐơn giá xuất kho = (Giá trị hàng tồn đầu kỳ + Giá trị hàng nhập trong kỳ) / (Số lượng hàng tồn đầu kỳ + Số lượng hàng nhập trong kỳ)\nCột 2: Ghi số lượng vật liệu, dụng cụ, sản phẩm, hàng hóa nhập kho.\nCột 3: Ghi giá trị (thành tiền) vật liệu, dụng cụ, sản phẩm, hàng hóa nhập kho (Cột 3 = Cột 1 x Cột 2).\nCột 4: Ghi số lượng vật liệu, dụng cụ, sản phẩm, hàng hóa xuất kho.\nCột 5: Ghi giá trị (thành tiền) vật liệu, dụng cụ, sản phẩm, hàng hóa xuất kho (Cột 5 = Cột 1 x Cột 4).\nCột 6: Ghi số lượng vật liệu, dụng cụ, sản phẩm, hàng hóa tồn kho.\nCột 7: Ghi giá trị (thành tiền) vật liệu, dụng cụ, sản phẩm, hàng hóa tồn kho (Cột 7 = Cột 1 x Cột 6).\n2.2.4. Sổ chi tiết tiền (Mẫu số S2e-HKD)\nPhương pháp ghi sổ:\na) Hộ kinh doanh, cá nhân kinh doanh phải mở sổ chi tiết tiền để theo dõi tình hình thu, chi bằng tiền mặt hoặc tiền gửi không kỳ hạn (tiền gửi để thanh toán) trong tài khoản của hộ kinh doanh, cá nhân kinh doanh tại các ngân hàng và tổ chức cung ứng dịch vụ thanh toán theo quy định của pháp luật. Hộ kinh doanh, cá nhân kinh doanh có thể mở sổ này chi tiết theo từng loại tiền (tiền mặt, tiền gửi không kỳ hạn). Đối với tiền gửi không kỳ hạn, hộ kinh doanh, cá nhân kinh doanh có thể theo dõi riêng số tiền gửi tại từng ngân hàng hoặc từng tổ chức cung ứng dịch vụ thanh toán.\nb) Phương pháp ghi sổ\nCột A, B: Ghi số hiệu và ngày, tháng của chứng từ.\nCột C: Ghi diễn giải nội dung nghiệp vụ phát sinh.\nCột 1, 2: Ghi số tiền thu, chi tiền mặt hoặc số tiền gửi không kỳ hạn gửi vào, rút ra.\nCuối kỳ, hộ kinh doanh, cá nhân kinh doanh tính ra số tiền mặt thu, chi, … [bản copy bị thiếu phần cuối câu, xem văn bản gốc]"
+        }
+      ],
+      "char_count": 6648
+    },
+    {
+      "article_number": "Điều 7",
+      "article_title": "Trường hợp hộ kinh doanh, cá nhân kinh doanh có hoạt động thuộc diện chịu các loại thuế khác",
+      "chapter": "Chương II",
+      "chapter_title": "QUY ĐỊNH CỤ THỂ",
+      "section": "Mục 3",
+      "section_title": "KẾ TOÁN TẠI HỘ KINH DOANH, CÁ NHÂN KINH DOANH CÓ HOẠT ĐỘNG THUỘC DIỆN CHỊU CÁC LOẠI THUẾ KHÁC",
+      "priority": "support",
+      "topics": [
+        "so_ke_toan",
+        "thue_khac"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 7. Trường hợp hộ kinh doanh, cá nhân kinh doanh có hoạt động thuộc diện chịu các loại thuế khác\nTrường hợp hộ kinh doanh, cá nhân kinh doanh có hoạt động thuộc diện chịu các loại thuế khác (thuế xuất khẩu, thuế nhập khẩu, thuế tiêu thụ đặc biệt, thuế tài nguyên, thuế bảo vệ môi trường, thuế sử dụng đất) thì sử dụng thêm Sổ theo dõi nghĩa vụ thuế khác (Mẫu số S3a-HKD) như sau:\nPhương pháp ghi sổ:\nCột A: Ghi ngày, tháng ghi sổ.\nCột B: Ghi diễn giải nội dung nghiệp vụ phát sinh.\nCột 1: Ghi lượng hàng hóa, dịch vụ chịu thuế.\nCột 2: Ghi mức thuế tuyệt đối theo quy định của pháp luật về thuế xuất khẩu, thuế nhập khẩu, thuế tiêu thụ đặc biệt, thuế bảo vệ môi trường.\nCột 3: Giá tính thuế/01 đơn vị hàng hóa, dịch vụ thực hiện theo quy định của pháp luật về thuế.\nCột 4: Ghi mức thuế suất theo quy định của pháp luật về thuế xuất khẩu, thuế nhập khẩu, thuế tiêu thụ đặc biệt, thuế tài nguyên, thuế sử dụng đất.\nCột 5: Thuế xuất khẩu, thuế nhập khẩu, thuế tiêu thụ đặc biệt áp dụng phương pháp tính thuế theo tỷ lệ % (Cột 5 = Cột 1 x Cột 3 x Cột 4).\nCột 6: Tính thuế xuất khẩu, thuế nhập khẩu, thuế tiêu thụ đặc biệt áp dụng phương pháp tính thuế tuyệt đối (Cột 6 = Cột 1 x Cột 2).\nCột 7: Tính thuế xuất khẩu, thuế nhập khẩu, thuế tiêu thụ đặc biệt phải nộp (Cột 7=Cột 5+ Cột 6).\nCột 8: Tính thuế bảo vệ môi trường phải nộp (Cột 8 = Cột …) [bản copy bị thiếu phần công thức, xem văn bản gốc].\nCột 9: Tính thuế tài nguyên phải nộp (Cột 9 = Cột 1 x Cột 3 x Cột 4).\nCột 10: Tính thuế sử dụng đất phải nộp (Cột 10 = Cột 1 x Cột 3 x Cột 4).",
+      "clauses": [],
+      "char_count": 1539
+    },
+    {
+      "article_number": "Điều 8",
+      "article_title": "Hiệu lực thi hành",
+      "chapter": "Chương III",
+      "chapter_title": "TỔ CHỨC THỰC HIỆN",
+      "priority": "support",
+      "topics": [
+        "hieu_luc",
+        "van_ban_thay_the"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 8. Hiệu lực thi hành\n1. Thông tư này có hiệu lực thi hành kể từ ngày 01/01/2026.\n2. Thông tư số 88/2021/TT-BTC ngày 11/10/2021 của Bộ trưởng Bộ Tài chính hướng dẫn chế độ kế toán cho các hộ kinh doanh, cá nhân kinh doanh hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành.\n3. Uỷ ban nhân dân, Sở Tài chính, Thuế các Tỉnh, Thành phố trực thuộc Trung ương có trách nhiệm triển khai hướng dẫn các hộ kinh doanh, cá nhân kinh doanh thực hiện Thông tư này.\n4. Trong quá trình thực hiện nếu có vướng mắc, đề nghị phản ánh về Bộ Tài chính.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Thông tư này có hiệu lực thi hành kể từ ngày 01/01/2026."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Thông tư số 88/2021/TT-BTC ngày 11/10/2021 của Bộ trưởng Bộ Tài chính hướng dẫn chế độ kế toán cho các hộ kinh doanh, cá nhân kinh doanh hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Uỷ ban nhân dân, Sở Tài chính, Thuế các Tỉnh, Thành phố trực thuộc Trung ương có trách nhiệm triển khai hướng dẫn các hộ kinh doanh, cá nhân kinh doanh thực hiện Thông tư này."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Trong quá trình thực hiện nếu có vướng mắc, đề nghị phản ánh về Bộ Tài chính."
+        }
+      ],
+      "char_count": 544
+    }
+  ]
+}

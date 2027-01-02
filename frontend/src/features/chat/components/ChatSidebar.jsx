@@ -21,7 +21,9 @@ import {
   Sun,
   Moon,
   X,
+  Trash2,
 } from 'lucide-react';
+import FEATURES from '../../../config/features';
 import logo from '../../../assets/logoData.js';
 
 // Map icon name thành Lucide icon component
@@ -47,6 +49,7 @@ export function ChatSidebar({
   isMobileOpen,
   onCloseMobile,
   onSelectChat,
+  onDeleteChat,
   onNewChat,
   searchQuery,
   onSearchChange,
@@ -148,6 +151,7 @@ export function ChatSidebar({
         {/* Nội dung cuộn của Sidebar */}
         <div className="sidebar-scroll-content">
           {/* Menu chính */}
+          {FEATURES.library && (
           <div className="sidebar-section">
             <ul className="sidebar-menu-list">
               {sidebarNav?.mainActions?.slice(2).map((item) => (
@@ -164,8 +168,10 @@ export function ChatSidebar({
               ))}
             </ul>
           </div>
+          )}
 
           {/* Công cụ ghim */}
+          {FEATURES.pinnedTools && (
           <div className="sidebar-section">
             {!collapsed && <div className="sidebar-section-title">Công cụ</div>}
             <ul className="sidebar-menu-list">
@@ -183,8 +189,10 @@ export function ChatSidebar({
               ))}
             </ul>
           </div>
+          )}
 
           {/* Danh mục Dự án */}
+          {FEATURES.projects && (
           <div className="sidebar-section">
             {!collapsed && (
               <div className="sidebar-section-header">
@@ -213,6 +221,7 @@ export function ChatSidebar({
               ))}
             </ul>
           </div>
+          )}
 
           {/* Lịch sử trò chuyện theo nhóm thời gian */}
           <div className="sidebar-section history-section">
@@ -233,7 +242,7 @@ export function ChatSidebar({
                   )}
                   <ul className="sidebar-menu-list">
                     {group.items?.map((item) => (
-                      <li key={item.id}>
+                      <li key={item.id} className="history-item-row">
                         <button
                           type="button"
                           className={`sidebar-menu-link history-item ${
@@ -247,6 +256,17 @@ export function ChatSidebar({
                             <span className="truncate">{item.title}</span>
                           )}
                         </button>
+                        {!collapsed && onDeleteChat && (
+                          <button
+                            type="button"
+                            className="history-delete-btn"
+                            onClick={() => onDeleteChat(item.id)}
+                            title="Xóa cuộc trò chuyện"
+                            aria-label="Xóa cuộc trò chuyện"
+                          >
+                            <Trash2 size={14} />
+                          </button>
+                        )}
                       </li>
                     ))}
                   </ul>
@@ -259,7 +279,7 @@ export function ChatSidebar({
         {/* Footer Sidebar: Banner & User Profile */}
         <div className="sidebar-footer">
           {/* Banner Nâng cấp (chỉ hiển thị khi mở rộng) */}
-          {!collapsed && (
+          {FEATURES.upgrade && !collapsed && (
             <div className="sidebar-upgrade-banner">
               <div className="banner-icon-wrap">
                 <Sparkles size={16} />

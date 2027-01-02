@@ -1,0 +1,905 @@
+{
+  "document": {
+    "doc_number": "108/2025/QH15",
+    "doc_type": "luat",
+    "title": "Luật Quản lý thuế",
+    "issuing_body": "Quốc hội",
+    "issued_date": "2025-12-10",
+    "effective_from": "2026-07-01",
+    "effective_note": "Điều 52: hiệu lực 01/7/2026; riêng Điều 13 và việc sử dụng hóa đơn điện tử của hộ kinh doanh tại Điều 26 có hiệu lực từ 01/01/2026",
+    "status": "con_hieu_luc",
+    "source_url": "https://vbpl.vn/van-ban/chi-tiet/luat-quan-ly-thue-so-108-2025-qh15--187043",
+    "relations": [
+      {
+        "target": "38/2019/QH14",
+        "relation_type": "thay_the"
+      }
+    ],
+    "scope_note": "Chỉ nạp các điều liên quan hộ kinh doanh: Điều 1, Điều 2, Điều 4, Điều 6, Điều 10, Điều 11, Điều 12, Điều 13, Điều 14, Điều 15, Điều 16, Điều 17, Điều 18, Điều 19, Điều 26, Điều 27, Điều 37, Điều 45, Điều 52, Điều 53",
+    "need_verify": [
+      "source_url"
+    ]
+  },
+  "articles": [
+    {
+      "article_number": "Điều 1",
+      "article_title": "Phạm vi điều chỉnh",
+      "chapter": "Chương I",
+      "chapter_title": "QUY ĐỊNH CHUNG",
+      "priority": "support",
+      "topics": [
+        "pham_vi"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 1. Phạm vi điều chỉnh\nLuật này quy định việc quản lý các loại thuế, các khoản thu khác thuộc ngân sách nhà nước.",
+      "clauses": [],
+      "char_count": 117
+    },
+    {
+      "article_number": "Điều 2",
+      "article_title": "Đối tượng áp dụng",
+      "chapter": "Chương I",
+      "chapter_title": "QUY ĐỊNH CHUNG",
+      "priority": "support",
+      "topics": [
+        "doi_tuong",
+        "nguoi_nop_thue"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 2. Đối tượng áp dụng\n1. Người nộp thuế bao gồm:\na) Tổ chức, hộ gia đình, hộ kinh doanh, cá nhân, cá nhân kinh doanh là người nộp thuế theo quy định của pháp luật về thuế;\nb) Tổ chức nước ngoài, cá nhân nước ngoài có hoạt động kinh doanh tại Việt Nam hoặc có thu nhập phát sinh tại Việt Nam là người nộp thuế theo quy định của pháp luật về thuế;\nc) Tổ chức nước ngoài, cá nhân nước ngoài có hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác là người nộp thuế theo quy định của pháp luật về thuế;\nd) Tổ chức, hộ gia đình, hộ kinh doanh, cá nhân, cá nhân kinh doanh nộp các khoản thu khác thuộc ngân sách nhà nước theo quy định của pháp luật;\nđ) Tổ chức, cá nhân thực hiện khấu trừ, nộp thay số thuế đã khấu trừ theo quy định của pháp luật về thuế, pháp luật về quản lý thuế và quy định khác của pháp luật có liên quan.\n2. Cơ quan quản lý thuế bao gồm cơ quan thuế và cơ quan hải quan.\n3. Công chức quản lý thuế bao gồm công chức thuế và công chức hải quan.\n4. Cơ quan nhà nước, tổ chức, cá nhân khác có liên quan.\n5. Chính phủ quy định chi tiết khoản 1 và khoản 2 Điều này.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Người nộp thuế bao gồm:\na) Tổ chức, hộ gia đình, hộ kinh doanh, cá nhân, cá nhân kinh doanh là người nộp thuế theo quy định của pháp luật về thuế;\nb) Tổ chức nước ngoài, cá nhân nước ngoài có hoạt động kinh doanh tại Việt Nam hoặc có thu nhập phát sinh tại Việt Nam là người nộp thuế theo quy định của pháp luật về thuế;\nc) Tổ chức nước ngoài, cá nhân nước ngoài có hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác là người nộp thuế theo quy định của pháp luật về thuế;\nd) Tổ chức, hộ gia đình, hộ kinh doanh, cá nhân, cá nhân kinh doanh nộp các khoản thu khác thuộc ngân sách nhà nước theo quy định của pháp luật;\nđ) Tổ chức, cá nhân thực hiện khấu trừ, nộp thay số thuế đã khấu trừ theo quy định của pháp luật về thuế, pháp luật về quản lý thuế và quy định khác của pháp luật có liên quan."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Cơ quan quản lý thuế bao gồm cơ quan thuế và cơ quan hải quan."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Công chức quản lý thuế bao gồm công chức thuế và công chức hải quan."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Cơ quan nhà nước, tổ chức, cá nhân khác có liên quan."
+        },
+        {
+          "clause_number": "Khoản 5",
+          "text": "5. Chính phủ quy định chi tiết khoản 1 và khoản 2 Điều này."
+        }
+      ],
+      "char_count": 1106
+    },
+    {
+      "article_number": "Điều 4",
+      "article_title": "Giải thích từ ngữ",
+      "chapter": "Chương I",
+      "chapter_title": "QUY ĐỊNH CHUNG",
+      "priority": "support",
+      "topics": [
+        "giai_thich_tu_ngu"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 4. Giải thích từ ngữ\nTrong Luật này, các từ ngữ dưới đây được hiểu như sau:\n1. Thuế là một khoản phải nộp ngân sách nhà nước bắt buộc của tổ chức, hộ gia đình, hộ kinh doanh, cá nhân, cá nhân kinh doanh theo quy định của các luật thuế.\n2. Các khoản thu khác thuộc ngân sách nhà nước do cơ quan quản lý thuế quản lý thu (sau đây gọi là khoản thu khác) là các khoản thu được quy định tại điểm b khoản 1 Điều 38 của Luật này.\n3. Các khoản thu khác thuộc ngân sách nhà nước không do cơ quan quản lý thuế quản lý thu là các khoản thu được quy định tại khoản 6 Điều 39 của Luật này.\n4. Tiền thuế nợ là tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt do cơ quan quản lý thuế quản lý thu mà người nộp thuế chưa nộp ngân sách nhà nước khi hết thời hạn nộp theo quy định.\n5. Hệ thống thông tin quản lý thuế là hệ thống xử lý tập trung, tích hợp trên nền tảng dữ liệu số, có chức năng thu thập, xử lý, lưu trữ, cập nhật và quản lý thông tin, dữ liệu về thuế nhằm cung cấp các dịch vụ số cho người nộp thuế; hỗ trợ quản lý thuế bằng phương thức điện tử; áp dụng công nghệ để hỗ trợ tối đa tự động hoá các quy trình nghiệp vụ.\n6. Trụ sở của người nộp thuế là địa điểm người nộp thuế tiến hành một phần hoặc toàn bộ hoạt động kinh doanh, bao gồm trụ sở chính, chi nhánh, cửa hàng, nơi sản xuất, nơi để hàng hóa, nơi để tài sản dùng cho sản xuất, kinh doanh; nơi cư trú hoặc nơi phát sinh nghĩa vụ thuế.\n7. Mã số thuế là dãy số hoặc dãy số kèm ký tự được cơ quan thuế xác định cho từng người nộp thuế dùng để quản lý thuế.\n8. Kỳ tính thuế, kỳ tính khoản thu khác (sau đây gọi là kỳ tính thuế) là khoảng thời gian để xác định số tiền thuế, khoản thu khác phải nộp ngân sách nhà nước theo quy định của pháp luật về thuế, pháp luật về quản lý thuế và các quy định khác của pháp luật có liên quan bao gồm kỳ theo từng lần phát sinh, tháng, quý, năm hoặc kỳ quyết toán.\n9. Hồ sơ thuế, hồ sơ khoản thu khác (sau đây gọi là hồ sơ thuế) là hồ sơ đăng ký thuế, hồ sơ khai thuế, hồ sơ khai khoản thu khác, hồ sơ nộp thuế, hồ sơ nộp khoản thu khác, hồ sơ gia hạn nộp hồ sơ khai thuế, hồ sơ gia hạn nộp hồ sơ khai khoản thu khác, hồ sơ hoàn thuế, hồ sơ hoàn khoản thu khác, hồ sơ miễn thuế, hồ sơ miễn khoản thu khác, hồ sơ giảm thuế, hồ sơ giảm khoản thu khác, hồ sơ không chịu thuế, hồ sơ không thu thuế, hồ sơ khoanh tiền thuế nợ, hồ sơ xóa tiền thuế nợ, hồ sơ miễn tiền chậm nộp, hồ sơ miễn tiền phạt, hồ sơ không tính tiền chậm nộp, hồ sơ gia hạn nộp thuế, hồ sơ gia hạn nộp khoản thu khác, hồ sơ gia hạn nộp tiền thuế nợ, hồ sơ nộp dần tiền thuế nợ, hồ sơ hải quan.\n10. Cưỡng chế thi hành quyết định hành chính về quản lý thuế là việc áp dụng các biện pháp theo quy định của Luật này và quy định khác của pháp luật có liên quan buộc người nộp thuế phải thực hiện nghĩa vụ thuế.\n11. Rủi ro về thuế là nguy cơ người nộp thuế không tuân thủ pháp luật dẫn đến thất thu ngân sách nhà nước.\n12. Quản lý rủi ro trong quản lý thuế là việc cơ quan quản lý thuế áp dụng hệ thống các biện pháp, quy trình nghiệp vụ và công cụ phân tích dữ liệu để xác định, đánh giá, phân loại mức độ rủi ro về thuế theo tiêu chí do cơ quan quản lý thuế quy định, nhằm phân bổ nguồn lực, áp dụng các biện pháp quản lý phù hợp, tập trung xử lý các trường hợp rủi ro cao và kiểm soát kịp thời nguy cơ vi phạm pháp luật trong quản lý thuế.\n13. Quản lý tuân thủ trong quản lý thuế là việc cơ quan quản lý thuế sử dụng hồ sơ, thông tin, tài liệu, dữ liệu về người nộp thuế để theo dõi, đánh giá mức độ chấp hành pháp luật về thuế và áp dụng biện pháp quản lý phù hợp nhằm khuyến khích, hỗ trợ tuân thủ tự nguyện, áp dụng chế độ ưu tiên đối với trường hợp tuân thủ tốt, tăng cường giám sát và xử lý kịp thời đối với trường hợp không tuân thủ.\n14. Hoàn thành nghĩa vụ nộp thuế là việc nộp đủ tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt vi phạm hành chính về quản lý thuế.\n15. Cơ sở dữ liệu thương mại là tập hợp thông tin, số liệu kinh tế, tài chính và thương mại do các tổ chức kinh doanh dữ liệu thu thập, xử lý, chuẩn hóa và cung cấp trên thị trường.\n16. Thông tin người nộp thuế là thông tin, dữ liệu về người nộp thuế và thông tin liên quan đến nghĩa vụ thuế của người nộp thuế do người nộp thuế cung cấp, do cơ quan nhà nước, tổ chức, cá nhân liên quan có trách nhiệm cung cấp, do cơ quan quản lý thuế thu thập được trong quá trình quản lý thuế.\n17. Các bên có quan hệ liên kết là các bên tham gia trực tiếp hoặc gián tiếp vào việc điều hành, kiểm soát, góp vốn vào doanh nghiệp; các bên cùng chịu sự điều hành, kiểm soát trực tiếp hoặc gián tiếp bởi một tổ chức hoặc cá nhân; các bên cùng có một tổ chức hoặc cá nhân tham gia góp vốn; các doanh nghiệp được điều hành, kiểm soát bởi các cá nhân là thành viên trong cùng một gia đình.\n18. Giao dịch liên kết là giao dịch phát sinh giữa các bên có quan hệ liên kết.\n19. Giao dịch độc lập là giao dịch phát sinh giữa các bên không có quan hệ liên kết.\n20. Nguyên tắc giao dịch độc lập là nguyên tắc được áp dụng trong kê khai, xác định giá giao dịch liên kết của người nộp thuế có phát sinh giao dịch liên kết, theo đó các điều kiện trong giao dịch liên kết được xác định tương đương với các điều kiện trong giao dịch độc lập tương đồng trên thị trường.\n21. Trường hợp bất khả kháng là trường hợp người nộp thuế bị thiệt hại vật chất do gặp thiên tai, thảm họa, dịch bệnh, hỏa hoạn, tai nạn bất ngờ và các trường hợp bất khả kháng khác theo quy định của Chính phủ.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Thuế là một khoản phải nộp ngân sách nhà nước bắt buộc của tổ chức, hộ gia đình, hộ kinh doanh, cá nhân, cá nhân kinh doanh theo quy định của các luật thuế."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Các khoản thu khác thuộc ngân sách nhà nước do cơ quan quản lý thuế quản lý thu (sau đây gọi là khoản thu khác) là các khoản thu được quy định tại điểm b khoản 1 Điều 38 của Luật này."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Các khoản thu khác thuộc ngân sách nhà nước không do cơ quan quản lý thuế quản lý thu là các khoản thu được quy định tại khoản 6 Điều 39 của Luật này."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Tiền thuế nợ là tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt do cơ quan quản lý thuế quản lý thu mà người nộp thuế chưa nộp ngân sách nhà nước khi hết thời hạn nộp theo quy định."
+        },
+        {
+          "clause_number": "Khoản 5",
+          "text": "5. Hệ thống thông tin quản lý thuế là hệ thống xử lý tập trung, tích hợp trên nền tảng dữ liệu số, có chức năng thu thập, xử lý, lưu trữ, cập nhật và quản lý thông tin, dữ liệu về thuế nhằm cung cấp các dịch vụ số cho người nộp thuế; hỗ trợ quản lý thuế bằng phương thức điện tử; áp dụng công nghệ để hỗ trợ tối đa tự động hoá các quy trình nghiệp vụ."
+        },
+        {
+          "clause_number": "Khoản 6",
+          "text": "6. Trụ sở của người nộp thuế là địa điểm người nộp thuế tiến hành một phần hoặc toàn bộ hoạt động kinh doanh, bao gồm trụ sở chính, chi nhánh, cửa hàng, nơi sản xuất, nơi để hàng hóa, nơi để tài sản dùng cho sản xuất, kinh doanh; nơi cư trú hoặc nơi phát sinh nghĩa vụ thuế."
+        },
+        {
+          "clause_number": "Khoản 7",
+          "text": "7. Mã số thuế là dãy số hoặc dãy số kèm ký tự được cơ quan thuế xác định cho từng người nộp thuế dùng để quản lý thuế."
+        },
+        {
+          "clause_number": "Khoản 8",
+          "text": "8. Kỳ tính thuế, kỳ tính khoản thu khác (sau đây gọi là kỳ tính thuế) là khoảng thời gian để xác định số tiền thuế, khoản thu khác phải nộp ngân sách nhà nước theo quy định của pháp luật về thuế, pháp luật về quản lý thuế và các quy định khác của pháp luật có liên quan bao gồm kỳ theo từng lần phát sinh, tháng, quý, năm hoặc kỳ quyết toán."
+        },
+        {
+          "clause_number": "Khoản 9",
+          "text": "9. Hồ sơ thuế, hồ sơ khoản thu khác (sau đây gọi là hồ sơ thuế) là hồ sơ đăng ký thuế, hồ sơ khai thuế, hồ sơ khai khoản thu khác, hồ sơ nộp thuế, hồ sơ nộp khoản thu khác, hồ sơ gia hạn nộp hồ sơ khai thuế, hồ sơ gia hạn nộp hồ sơ khai khoản thu khác, hồ sơ hoàn thuế, hồ sơ hoàn khoản thu khác, hồ sơ miễn thuế, hồ sơ miễn khoản thu khác, hồ sơ giảm thuế, hồ sơ giảm khoản thu khác, hồ sơ không chịu thuế, hồ sơ không thu thuế, hồ sơ khoanh tiền thuế nợ, hồ sơ xóa tiền thuế nợ, hồ sơ miễn tiền chậm nộp, hồ sơ miễn tiền phạt, hồ sơ không tính tiền chậm nộp, hồ sơ gia hạn nộp thuế, hồ sơ gia hạn nộp khoản thu khác, hồ sơ gia hạn nộp tiền thuế nợ, hồ sơ nộp dần tiền thuế nợ, hồ sơ hải quan."
+        },
+        {
+          "clause_number": "Khoản 10",
+          "text": "10. Cưỡng chế thi hành quyết định hành chính về quản lý thuế là việc áp dụng các biện pháp theo quy định của Luật này và quy định khác của pháp luật có liên quan buộc người nộp thuế phải thực hiện nghĩa vụ thuế."
+        },
+        {
+          "clause_number": "Khoản 11",
+          "text": "11. Rủi ro về thuế là nguy cơ người nộp thuế không tuân thủ pháp luật dẫn đến thất thu ngân sách nhà nước."
+        },
+        {
+          "clause_number": "Khoản 12",
+          "text": "12. Quản lý rủi ro trong quản lý thuế là việc cơ quan quản lý thuế áp dụng hệ thống các biện pháp, quy trình nghiệp vụ và công cụ phân tích dữ liệu để xác định, đánh giá, phân loại mức độ rủi ro về thuế theo tiêu chí do cơ quan quản lý thuế quy định, nhằm phân bổ nguồn lực, áp dụng các biện pháp quản lý phù hợp, tập trung xử lý các trường hợp rủi ro cao và kiểm soát kịp thời nguy cơ vi phạm pháp luật trong quản lý thuế."
+        },
+        {
+          "clause_number": "Khoản 13",
+          "text": "13. Quản lý tuân thủ trong quản lý thuế là việc cơ quan quản lý thuế sử dụng hồ sơ, thông tin, tài liệu, dữ liệu về người nộp thuế để theo dõi, đánh giá mức độ chấp hành pháp luật về thuế và áp dụng biện pháp quản lý phù hợp nhằm khuyến khích, hỗ trợ tuân thủ tự nguyện, áp dụng chế độ ưu tiên đối với trường hợp tuân thủ tốt, tăng cường giám sát và xử lý kịp thời đối với trường hợp không tuân thủ."
+        },
+        {
+          "clause_number": "Khoản 14",
+          "text": "14. Hoàn thành nghĩa vụ nộp thuế là việc nộp đủ tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt vi phạm hành chính về quản lý thuế."
+        },
+        {
+          "clause_number": "Khoản 15",
+          "text": "15. Cơ sở dữ liệu thương mại là tập hợp thông tin, số liệu kinh tế, tài chính và thương mại do các tổ chức kinh doanh dữ liệu thu thập, xử lý, chuẩn hóa và cung cấp trên thị trường."
+        },
+        {
+          "clause_number": "Khoản 16",
+          "text": "16. Thông tin người nộp thuế là thông tin, dữ liệu về người nộp thuế và thông tin liên quan đến nghĩa vụ thuế của người nộp thuế do người nộp thuế cung cấp, do cơ quan nhà nước, tổ chức, cá nhân liên quan có trách nhiệm cung cấp, do cơ quan quản lý thuế thu thập được trong quá trình quản lý thuế."
+        },
+        {
+          "clause_number": "Khoản 17",
+          "text": "17. Các bên có quan hệ liên kết là các bên tham gia trực tiếp hoặc gián tiếp vào việc điều hành, kiểm soát, góp vốn vào doanh nghiệp; các bên cùng chịu sự điều hành, kiểm soát trực tiếp hoặc gián tiếp bởi một tổ chức hoặc cá nhân; các bên cùng có một tổ chức hoặc cá nhân tham gia góp vốn; các doanh nghiệp được điều hành, kiểm soát bởi các cá nhân là thành viên trong cùng một gia đình."
+        },
+        {
+          "clause_number": "Khoản 18",
+          "text": "18. Giao dịch liên kết là giao dịch phát sinh giữa các bên có quan hệ liên kết."
+        },
+        {
+          "clause_number": "Khoản 19",
+          "text": "19. Giao dịch độc lập là giao dịch phát sinh giữa các bên không có quan hệ liên kết."
+        },
+        {
+          "clause_number": "Khoản 20",
+          "text": "20. Nguyên tắc giao dịch độc lập là nguyên tắc được áp dụng trong kê khai, xác định giá giao dịch liên kết của người nộp thuế có phát sinh giao dịch liên kết, theo đó các điều kiện trong giao dịch liên kết được xác định tương đương với các điều kiện trong giao dịch độc lập tương đồng trên thị trường."
+        },
+        {
+          "clause_number": "Khoản 21",
+          "text": "21. Trường hợp bất khả kháng là trường hợp người nộp thuế bị thiệt hại vật chất do gặp thiên tai, thảm họa, dịch bệnh, hỏa hoạn, tai nạn bất ngờ và các trường hợp bất khả kháng khác theo quy định của Chính phủ."
+        }
+      ],
+      "char_count": 5380
+    },
+    {
+      "article_number": "Điều 6",
+      "article_title": "Nguyên tắc quản lý thuế",
+      "chapter": "Chương I",
+      "chapter_title": "QUY ĐỊNH CHUNG",
+      "priority": "support",
+      "topics": [
+        "nguyen_tac"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 6. Nguyên tắc quản lý thuế\n1. Quản lý thuế phải bảo đảm nguyên tắc công khai, minh bạch, bình đẳng, lấy người nộp thuế làm trung tâm phục vụ, bảo đảm quyền và lợi ích hợp pháp của người nộp thuế, nâng cao hiệu lực, hiệu quả quản lý thu ngân sách nhà nước.\n2. Người nộp thuế có nghĩa vụ nộp thuế, các khoản thu khác thuộc ngân sách nhà nước theo quy định của luật thuế và quy định của pháp luật. Người nộp thuế tự xác định nghĩa vụ thuế, các khoản thu khác thuộc ngân sách nhà nước phải nộp, tự kê khai thuế, các khoản thu khác thuộc ngân sách nhà nước và tự nộp thuế, các khoản thu khác thuộc ngân sách nhà nước vào ngân sách nhà nước theo quy định của pháp luật về thuế, pháp luật về quản lý thuế và các quy định khác của pháp luật có liên quan, trừ trường hợp do cơ quan quản lý thuế tính thuế, khoản thu khác, thông báo thuế, khoản thu khác theo quy định của pháp luật.\n3. Cơ quan quản lý thuế, cơ quan nhà nước, tổ chức khác của nhà nước được giao nhiệm vụ quản lý thu ngân sách nhà nước thực hiện việc quản lý thuế, các khoản thu khác thuộc ngân sách nhà nước theo quy định của Luật này và quy định khác của pháp luật có liên quan.\n4. Các nguyên tắc áp dụng trong quản lý thuế:\na) Nguyên tắc bản chất hoạt động, giao dịch quyết định nghĩa vụ thuế trong quản lý thuế để xác định bản chất của các giao dịch, hoạt động sản xuất, kinh doanh của người nộp thuế làm cơ sở xác định nghĩa vụ thuế, khoản thu khác, đảm bảo các giao dịch của người nộp thuế thể hiện đúng bản chất thương mại, kinh tế, tài chính, không phụ thuộc hình thức của giao dịch được thể hiện trong hợp đồng, văn bản giữa người nộp thuế với bên liên quan;\nb) Nguyên tắc giao dịch độc lập;\nc) Nguyên tắc quản lý rủi ro dựa trên mức độ rủi ro để sử dụng hiệu quả nguồn lực và nâng cao hiệu quả quản lý;\nd) Nguyên tắc quản lý tuân thủ theo mức độ tuân thủ của người nộp thuế để có biện pháp khuyến khích tự giác, tự nguyện thực hiện nghĩa vụ nộp thuế;\nđ) Nguyên tắc quản lý thuế theo thông lệ quốc tế phù hợp với điều kiện của Việt Nam.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Quản lý thuế phải bảo đảm nguyên tắc công khai, minh bạch, bình đẳng, lấy người nộp thuế làm trung tâm phục vụ, bảo đảm quyền và lợi ích hợp pháp của người nộp thuế, nâng cao hiệu lực, hiệu quả quản lý thu ngân sách nhà nước."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Người nộp thuế có nghĩa vụ nộp thuế, các khoản thu khác thuộc ngân sách nhà nước theo quy định của luật thuế và quy định của pháp luật. Người nộp thuế tự xác định nghĩa vụ thuế, các khoản thu khác thuộc ngân sách nhà nước phải nộp, tự kê khai thuế, các khoản thu khác thuộc ngân sách nhà nước và tự nộp thuế, các khoản thu khác thuộc ngân sách nhà nước vào ngân sách nhà nước theo quy định của pháp luật về thuế, pháp luật về quản lý thuế và các quy định khác của pháp luật có liên quan, trừ trường hợp do cơ quan quản lý thuế tính thuế, khoản thu khác, thông báo thuế, khoản thu khác theo quy định của pháp luật."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Cơ quan quản lý thuế, cơ quan nhà nước, tổ chức khác của nhà nước được giao nhiệm vụ quản lý thu ngân sách nhà nước thực hiện việc quản lý thuế, các khoản thu khác thuộc ngân sách nhà nước theo quy định của Luật này và quy định khác của pháp luật có liên quan."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Các nguyên tắc áp dụng trong quản lý thuế:\na) Nguyên tắc bản chất hoạt động, giao dịch quyết định nghĩa vụ thuế trong quản lý thuế để xác định bản chất của các giao dịch, hoạt động sản xuất, kinh doanh của người nộp thuế làm cơ sở xác định nghĩa vụ thuế, khoản thu khác, đảm bảo các giao dịch của người nộp thuế thể hiện đúng bản chất thương mại, kinh tế, tài chính, không phụ thuộc hình thức của giao dịch được thể hiện trong hợp đồng, văn bản giữa người nộp thuế với bên liên quan;\nb) Nguyên tắc giao dịch độc lập;\nc) Nguyên tắc quản lý rủi ro dựa trên mức độ rủi ro để sử dụng hiệu quả nguồn lực và nâng cao hiệu quả quản lý;\nd) Nguyên tắc quản lý tuân thủ theo mức độ tuân thủ của người nộp thuế để có biện pháp khuyến khích tự giác, tự nguyện thực hiện nghĩa vụ nộp thuế;\nđ) Nguyên tắc quản lý thuế theo thông lệ quốc tế phù hợp với điều kiện của Việt Nam."
+        }
+      ],
+      "char_count": 2023
+    },
+    {
+      "article_number": "Điều 10",
+      "article_title": "Đăng ký thuế",
+      "chapter": "Chương II",
+      "chapter_title": "CÁC CHỨC NĂNG QUẢN LÝ THUẾ",
+      "section": "Mục 1",
+      "section_title": "ĐĂNG KÝ THUẾ",
+      "priority": "core",
+      "topics": [
+        "dang_ky_thue",
+        "doi_tuong",
+        "thoi_han"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 10. Đăng ký thuế\n1. Phạm vi đăng ký thuế bao gồm đăng ký thuế lần đầu; thông báo thay đổi thông tin đăng ký thuế; thông báo khi tạm ngừng hoạt động, kinh doanh; chấm dứt hiệu lực mã số thuế; khôi phục mã số thuế.\n2. Doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã, tổ hợp tác, đơn vị phụ thuộc, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh thực hiện đăng ký thuế cùng với việc đăng ký doanh nghiệp, đăng ký hợp tác xã, đăng ký liên hiệp hợp tác xã, đăng ký tổ hợp tác, đăng ký hộ kinh doanh, đăng ký hoạt động, kinh doanh theo cơ chế một cửa liên thông.\n3. Các trường hợp khác không thuộc quy định tại khoản 2 Điều này thực hiện đăng ký thuế trực tiếp với cơ quan thuế.\n4. Thời hạn đăng ký thuế; trách nhiệm của người nộp thuế, cơ quan quản lý thuế, cơ quan nhà nước, tổ chức, cá nhân có liên quan đến đăng ký thuế thực hiện theo quy định của Chính phủ.\n5. Bộ trưởng Bộ Tài chính quy định chi tiết khoản 1 và khoản 3 Điều này.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Phạm vi đăng ký thuế bao gồm đăng ký thuế lần đầu; thông báo thay đổi thông tin đăng ký thuế; thông báo khi tạm ngừng hoạt động, kinh doanh; chấm dứt hiệu lực mã số thuế; khôi phục mã số thuế."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã, tổ hợp tác, đơn vị phụ thuộc, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh thực hiện đăng ký thuế cùng với việc đăng ký doanh nghiệp, đăng ký hợp tác xã, đăng ký liên hiệp hợp tác xã, đăng ký tổ hợp tác, đăng ký hộ kinh doanh, đăng ký hoạt động, kinh doanh theo cơ chế một cửa liên thông."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Các trường hợp khác không thuộc quy định tại khoản 2 Điều này thực hiện đăng ký thuế trực tiếp với cơ quan thuế."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Thời hạn đăng ký thuế; trách nhiệm của người nộp thuế, cơ quan quản lý thuế, cơ quan nhà nước, tổ chức, cá nhân có liên quan đến đăng ký thuế thực hiện theo quy định của Chính phủ."
+        },
+        {
+          "clause_number": "Khoản 5",
+          "text": "5. Bộ trưởng Bộ Tài chính quy định chi tiết khoản 1 và khoản 3 Điều này."
+        }
+      ],
+      "char_count": 933
+    },
+    {
+      "article_number": "Điều 11",
+      "article_title": "Mã số thuế",
+      "chapter": "Chương II",
+      "chapter_title": "CÁC CHỨC NĂNG QUẢN LÝ THUẾ",
+      "section": "Mục 1",
+      "section_title": "ĐĂNG KÝ THUẾ",
+      "priority": "core",
+      "topics": [
+        "ma_so_thue",
+        "so_dinh_danh"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 11. Mã số thuế\n1. Mã số thuế của cá nhân, hộ gia đình, hộ kinh doanh, cá nhân kinh doanh là số định danh cá nhân của cá nhân, chủ hộ gia đình, chủ hộ kinh doanh, cá nhân kinh doanh được cấp theo quy định của pháp luật về căn cước.\n2. Mã số thuế của doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã, tổ hợp tác, đơn vị phụ thuộc, tổ chức khác quy định tại khoản 2 Điều 10 của Luật này là mã số của doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã, tổ hợp tác, đơn vị phụ thuộc, tổ chức khác được cấp theo quy định của pháp luật.\n3. Mã số thuế của người nộp thuế không thuộc quy định tại khoản 1 và khoản 2 Điều này là mã số do cơ quan thuế cấp để sử dụng trong suốt quá trình hoạt động từ khi đăng ký thuế lần đầu cho đến khi chấm dứt hiệu lực mã số thuế.\n4. Mã số thuế của tổ chức, cá nhân có trách nhiệm khấu trừ, nộp thay số thuế đã khấu trừ của người nộp thuế khác thực hiện theo quy định của Bộ trưởng Bộ Tài chính.\n5. Mã số thuế được sử dụng như sau:\na) Được ghi trên hóa đơn, chứng từ, hồ sơ, tài liệu trong thực hiện các giao dịch kinh doanh, thực hiện thủ tục hành chính về thuế và mở tài khoản tại tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán;\nb) Được sử dụng trong quản lý thuế; trao đổi, chia sẻ, cung cấp thông tin về người nộp thuế với cơ quan quản lý thuế.\n6. Chính phủ quy định chi tiết khoản 5 Điều này.\n7. Bộ trưởng Bộ Tài chính quy định chi tiết các khoản 1, 2, 3 và 4 Điều này.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Mã số thuế của cá nhân, hộ gia đình, hộ kinh doanh, cá nhân kinh doanh là số định danh cá nhân của cá nhân, chủ hộ gia đình, chủ hộ kinh doanh, cá nhân kinh doanh được cấp theo quy định của pháp luật về căn cước."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Mã số thuế của doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã, tổ hợp tác, đơn vị phụ thuộc, tổ chức khác quy định tại khoản 2 Điều 10 của Luật này là mã số của doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã, tổ hợp tác, đơn vị phụ thuộc, tổ chức khác được cấp theo quy định của pháp luật."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Mã số thuế của người nộp thuế không thuộc quy định tại khoản 1 và khoản 2 Điều này là mã số do cơ quan thuế cấp để sử dụng trong suốt quá trình hoạt động từ khi đăng ký thuế lần đầu cho đến khi chấm dứt hiệu lực mã số thuế."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Mã số thuế của tổ chức, cá nhân có trách nhiệm khấu trừ, nộp thay số thuế đã khấu trừ của người nộp thuế khác thực hiện theo quy định của Bộ trưởng Bộ Tài chính."
+        },
+        {
+          "clause_number": "Khoản 5",
+          "text": "5. Mã số thuế được sử dụng như sau:\na) Được ghi trên hóa đơn, chứng từ, hồ sơ, tài liệu trong thực hiện các giao dịch kinh doanh, thực hiện thủ tục hành chính về thuế và mở tài khoản tại tổ chức tín dụng, chi nhánh ngân hàng nước ngoài, tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán;\nb) Được sử dụng trong quản lý thuế; trao đổi, chia sẻ, cung cấp thông tin về người nộp thuế với cơ quan quản lý thuế."
+        },
+        {
+          "clause_number": "Khoản 6",
+          "text": "6. Chính phủ quy định chi tiết khoản 5 Điều này."
+        },
+        {
+          "clause_number": "Khoản 7",
+          "text": "7. Bộ trưởng Bộ Tài chính quy định chi tiết các khoản 1, 2, 3 và 4 Điều này."
+        }
+      ],
+      "char_count": 1491
+    },
+    {
+      "article_number": "Điều 12",
+      "article_title": "Khai thuế, khoản thu khác; tính thuế, khoản thu khác; khấu trừ thuế",
+      "chapter": "Chương II",
+      "chapter_title": "CÁC CHỨC NĂNG QUẢN LÝ THUẾ",
+      "section": "Mục 2",
+      "section_title": "KHAI THUẾ, KHOẢN THU KHÁC; TÍNH THUẾ, KHOẢN THU KHÁC; KHẤU TRỪ THUẾ",
+      "priority": "support",
+      "topics": [
+        "khai_thue",
+        "ky_khai",
+        "thoi_han"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 12. Khai thuế, khoản thu khác; tính thuế, khoản thu khác; khấu trừ thuế\n1. Người nộp thuế phải khai chính xác, trung thực, đầy đủ các nội dung trong hồ sơ khai thuế, khoản thu khác đối với từng loại thuế, khoản thu khác và tự tính số tiền thuế, khoản thu khác phải nộp, trừ trường hợp việc tính thuế, khoản thu khác, thông báo thuế, khoản thu khác do cơ quan quản lý thuế thực hiện theo quy định của Chính phủ.\n2. Tổ chức nước ngoài, cá nhân nước ngoài có hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác và các dịch vụ khác thì trực tiếp hoặc ủy quyền thực hiện việc khai, nộp thuế, khoản thu khác tại Việt Nam, trừ trường hợp quy định tại khoản 3 Điều này.\n3. Khấu trừ, khai thay, nộp thay:\na) Tổ chức, cá nhân thuộc trường hợp khấu trừ, nộp thay số thuế đã khấu trừ theo quy định của pháp luật về thuế phải thực hiện khấu trừ thuế của người nộp thuế và khai, nộp số thuế đã khấu trừ;\nb) Tổ chức, cá nhân thuộc trường hợp khai thay, nộp thay thuế, khoản thu khác theo quy định của pháp luật về thuế và quy định khác của pháp luật có liên quan phải thực hiện khai thay, nộp thay thuế, khoản thu khác cho người nộp thuế;\nc) Người nộp thuế không phải nộp số tiền thuế, khoản thu khác đã được khấu trừ, khai thay, nộp thay.\n4. Người nộp thuế không có khả năng nộp hồ sơ khai thuế, khoản thu khác đúng thời hạn trong trường hợp bất khả kháng quy định tại khoản 21 Điều 4 của Luật này được gia hạn như sau:\na) Đối với trường hợp khai thuế, khoản thu khác theo tháng, quý, năm, từng lần phát sinh nghĩa vụ thuế, khoản thu khác, thời gian gia hạn không quá 30 ngày kể từ ngày hết thời hạn nộp hồ sơ khai thuế, khoản thu khác.\nĐối với trường hợp khai quyết toán thuế, khoản thu khác, thời gian gia hạn không quá 60 ngày kể từ ngày hết thời hạn nộp hồ sơ khai quyết toán thuế, khoản thu khác;\nb) Trường hợp phải kéo dài thời gian gia hạn nộp hồ sơ khai thuế, khoản thu khác quy định tại điểm a khoản này, Chính phủ quy định phù hợp với tình hình thực tế.\n5. Người nộp thuế phát hiện hồ sơ khai thuế, khoản thu khác đã nộp cho cơ quan thuế có sai, sót thì được khai bổ sung hồ sơ khai thuế, khoản thu khác trong thời hạn 05 năm kể từ ngày hết thời hạn nộp hồ sơ khai thuế, khoản thu khác của kỳ tính thuế có sai, sót đối với các trường hợp sau:\na) Trước khi cơ quan thuế, cơ quan có thẩm quyền công bố quyết định thanh tra, kiểm tra;\nb) Hồ sơ không thuộc phạm vi, thời kỳ thanh tra, kiểm tra thuế, khoản thu khác nêu tại quyết định thanh tra, kiểm tra;\nc) Hồ sơ không thuộc trường hợp cơ quan điều tra yêu cầu không được khai bổ sung hồ sơ khai thuế, khoản thu khác để phục vụ điều tra vụ án;\nd) Người nộp thuế phát hiện hồ sơ khai thuế đã nộp còn sai, sót liên quan đến phạm vi, thời kỳ đã thanh tra, kiểm tra dẫn đến phát sinh tăng số thuế phải nộp, giảm số thuế đã được miễn, giảm, hoàn, giảm số thuế được khấu trừ, giảm số thuế đã nộp thừa thì người nộp thuế được bổ sung hồ sơ giải trình với cơ quan thuế. Cơ quan thuế có trách nhiệm rà soát hồ sơ giải trình liên quan đến phạm vi, thời kỳ đã thanh tra, kiểm tra của người nộp thuế, trường hợp chấp thuận hồ sơ giải trình của người nộp thuế thì cơ quan thuế ban hành thông báo chấp thuận cho người nộp thuế điều chỉnh hồ sơ khai thuế.\nNgười nộp thuế bị xử lý theo quy định như đối với trường hợp cơ quan thuế, cơ quan có thẩm quyền thanh tra, kiểm tra phát hiện. Công chức thanh tra, kiểm tra thuế liên quan đến hồ sơ giải trình chịu trách nhiệm về sai, sót chưa được phát hiện đầy đủ qua kiểm tra trong trường hợp tuân thủ chưa đúng quy định tại điểm n khoản 1 Điều 38 của Luật này;\nđ) Các trường hợp thực hiện theo kết luận, quyết định của cơ quan nhà nước có thẩm quyền liên quan đến nội dung xác định nghĩa vụ thuế của người nộp thuế. Trường hợp người nộp thuế khai bổ sung làm tăng số thuế phải nộp, giảm số thuế được khấu trừ, miễn, giảm, hoàn thì bị xử lý theo quy định như đối với trường hợp cơ quan thuế, cơ quan có thẩm quyền thanh tra, kiểm tra phát hiện;\ne) Chính phủ quy định các trường hợp cơ quan điều tra đề nghị không được khai bổ sung hồ sơ khai thuế, khoản thu khác để phục vụ điều tra vụ án và trách nhiệm thông báo của cơ quan điều tra cho cơ quan thuế khi kết thúc yêu cầu liên quan đến vụ án quy định tại điểm c khoản này và các trường hợp khai bổ sung theo kết luận, quyết định của cơ quan nhà nước có thẩm quyền liên quan đến nội dung xác định nghĩa vụ thuế của người nộp thuế quy định tại điểm đ khoản này.\n6. Đối với hàng hóa xuất khẩu, nhập khẩu thì hồ sơ hải quan theo quy định của Luật Hải quan được sử dụng làm hồ sơ khai thuế. Việc khai thuế, khai bổ sung, thời hạn nộp hồ sơ khai thuế, cơ quan hải quan tiếp nhận hồ sơ khai thuế, tỷ giá tính thuế đối với hàng hóa xuất khẩu, hàng hóa nhập khẩu thực hiện theo quy định của pháp luật về hải quan.\n7. Đồng tiền khai thuế, khoản thu khác là Đồng Việt Nam; đồng tiền tính thuế, khoản thu khác là Đồng Việt Nam. Chính phủ quy định các trường hợp được khai, tính bằng ngoại tệ.\n8. Chính phủ quy định chi tiết các khoản 1, 2, 3, 5, 6, 7 và điểm b khoản 4 Điều này và các nội dung sau: các trường hợp không phải nộp hồ sơ khai thuế, khoản thu khác; kỳ tính thuế; thời hạn nộp hồ sơ khai thuế, khoản thu khác, trừ trường hợp quy định tại khoản 9 Điều này; việc khai thuế, khoản thu khác, tính thuế, khoản thu khác, nộp thuế, khoản thu khác đối với hoạt động dầu khí và bán dầu khí; tỷ giá khai thuế, khoản thu khác quy đổi; việc kê khai, xác định giá tính thuế đối với giao dịch liên kết, báo cáo lợi nhuận liên quốc gia; phân bổ nghĩa vụ thuế, khoản thu khác phải nộp; trình tự, thủ tục tiếp nhận và xử lý hồ sơ đối với trường hợp cơ quan quản lý thuế tính thuế, khoản thu khác, thông báo thuế, khoản thu khác.\n9. Bộ trưởng Bộ Tài chính quy định chi tiết điểm a khoản 4 Điều này và các nội dung sau: thời hạn nộp hồ sơ khai đối với thuế sử dụng đất nông nghiệp, thuế sử dụng đất phi nông nghiệp và khoản thu khác; kỳ tính thuế đối với từng loại thuế, khoản thu khác; việc khai thuế, khoản thu khác; tính thuế, khoản thu khác; hồ sơ khai thuế, khoản thu khác; hình thức nộp hồ sơ khai thuế, khoản thu khác; cơ quan quản lý thuế tiếp nhận, xử lý hồ sơ khai thuế, khoản thu khác.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Người nộp thuế phải khai chính xác, trung thực, đầy đủ các nội dung trong hồ sơ khai thuế, khoản thu khác đối với từng loại thuế, khoản thu khác và tự tính số tiền thuế, khoản thu khác phải nộp, trừ trường hợp việc tính thuế, khoản thu khác, thông báo thuế, khoản thu khác do cơ quan quản lý thuế thực hiện theo quy định của Chính phủ."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Tổ chức nước ngoài, cá nhân nước ngoài có hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác và các dịch vụ khác thì trực tiếp hoặc ủy quyền thực hiện việc khai, nộp thuế, khoản thu khác tại Việt Nam, trừ trường hợp quy định tại khoản 3 Điều này."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Khấu trừ, khai thay, nộp thay:\na) Tổ chức, cá nhân thuộc trường hợp khấu trừ, nộp thay số thuế đã khấu trừ theo quy định của pháp luật về thuế phải thực hiện khấu trừ thuế của người nộp thuế và khai, nộp số thuế đã khấu trừ;\nb) Tổ chức, cá nhân thuộc trường hợp khai thay, nộp thay thuế, khoản thu khác theo quy định của pháp luật về thuế và quy định khác của pháp luật có liên quan phải thực hiện khai thay, nộp thay thuế, khoản thu khác cho người nộp thuế;\nc) Người nộp thuế không phải nộp số tiền thuế, khoản thu khác đã được khấu trừ, khai thay, nộp thay."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Người nộp thuế không có khả năng nộp hồ sơ khai thuế, khoản thu khác đúng thời hạn trong trường hợp bất khả kháng quy định tại khoản 21 Điều 4 của Luật này được gia hạn như sau:\na) Đối với trường hợp khai thuế, khoản thu khác theo tháng, quý, năm, từng lần phát sinh nghĩa vụ thuế, khoản thu khác, thời gian gia hạn không quá 30 ngày kể từ ngày hết thời hạn nộp hồ sơ khai thuế, khoản thu khác.\nĐối với trường hợp khai quyết toán thuế, khoản thu khác, thời gian gia hạn không quá 60 ngày kể từ ngày hết thời hạn nộp hồ sơ khai quyết toán thuế, khoản thu khác;\nb) Trường hợp phải kéo dài thời gian gia hạn nộp hồ sơ khai thuế, khoản thu khác quy định tại điểm a khoản này, Chính phủ quy định phù hợp với tình hình thực tế."
+        },
+        {
+          "clause_number": "Khoản 5",
+          "text": "5. Người nộp thuế phát hiện hồ sơ khai thuế, khoản thu khác đã nộp cho cơ quan thuế có sai, sót thì được khai bổ sung hồ sơ khai thuế, khoản thu khác trong thời hạn 05 năm kể từ ngày hết thời hạn nộp hồ sơ khai thuế, khoản thu khác của kỳ tính thuế có sai, sót đối với các trường hợp sau:\na) Trước khi cơ quan thuế, cơ quan có thẩm quyền công bố quyết định thanh tra, kiểm tra;\nb) Hồ sơ không thuộc phạm vi, thời kỳ thanh tra, kiểm tra thuế, khoản thu khác nêu tại quyết định thanh tra, kiểm tra;\nc) Hồ sơ không thuộc trường hợp cơ quan điều tra yêu cầu không được khai bổ sung hồ sơ khai thuế, khoản thu khác để phục vụ điều tra vụ án;\nd) Người nộp thuế phát hiện hồ sơ khai thuế đã nộp còn sai, sót liên quan đến phạm vi, thời kỳ đã thanh tra, kiểm tra dẫn đến phát sinh tăng số thuế phải nộp, giảm số thuế đã được miễn, giảm, hoàn, giảm số thuế được khấu trừ, giảm số thuế đã nộp thừa thì người nộp thuế được bổ sung hồ sơ giải trình với cơ quan thuế. Cơ quan thuế có trách nhiệm rà soát hồ sơ giải trình liên quan đến phạm vi, thời kỳ đã thanh tra, kiểm tra của người nộp thuế, trường hợp chấp thuận hồ sơ giải trình của người nộp thuế thì cơ quan thuế ban hành thông báo chấp thuận cho người nộp thuế điều chỉnh hồ sơ khai thuế.\nNgười nộp thuế bị xử lý theo quy định như đối với trường hợp cơ quan thuế, cơ quan có thẩm quyền thanh tra, kiểm tra phát hiện. Công chức thanh tra, kiểm tra thuế liên quan đến hồ sơ giải trình chịu trách nhiệm về sai, sót chưa được phát hiện đầy đủ qua kiểm tra trong trường hợp tuân thủ chưa đúng quy định tại điểm n khoản 1 Điều 38 của Luật này;\nđ) Các trường hợp thực hiện theo kết luận, quyết định của cơ quan nhà nước có thẩm quyền liên quan đến nội dung xác định nghĩa vụ thuế của người nộp thuế. Trường hợp người nộp thuế khai bổ sung làm tăng số thuế phải nộp, giảm số thuế được khấu trừ, miễn, giảm, hoàn thì bị xử lý theo quy định như đối với trường hợp cơ quan thuế, cơ quan có thẩm quyền thanh tra, kiểm tra phát hiện;\ne) Chính phủ quy định các trường hợp cơ quan điều tra đề nghị không được khai bổ sung hồ sơ khai thuế, khoản thu khác để phục vụ điều tra vụ án và trách nhiệm thông báo của cơ quan điều tra cho cơ quan thuế khi kết thúc yêu cầu liên quan đến vụ án quy định tại điểm c khoản này và các trường hợp khai bổ sung theo kết luận, quyết định của cơ quan nhà nước có thẩm quyền liên quan đến nội dung xác định nghĩa vụ thuế của người nộp thuế quy định tại điểm đ khoản này."
+        },
+        {
+          "clause_number": "Khoản 6",
+          "text": "6. Đối với hàng hóa xuất khẩu, nhập khẩu thì hồ sơ hải quan theo quy định của Luật Hải quan được sử dụng làm hồ sơ khai thuế. Việc khai thuế, khai bổ sung, thời hạn nộp hồ sơ khai thuế, cơ quan hải quan tiếp nhận hồ sơ khai thuế, tỷ giá tính thuế đối với hàng hóa xuất khẩu, hàng hóa nhập khẩu thực hiện theo quy định của pháp luật về hải quan."
+        },
+        {
+          "clause_number": "Khoản 7",
+          "text": "7. Đồng tiền khai thuế, khoản thu khác là Đồng Việt Nam; đồng tiền tính thuế, khoản thu khác là Đồng Việt Nam. Chính phủ quy định các trường hợp được khai, tính bằng ngoại tệ."
+        },
+        {
+          "clause_number": "Khoản 8",
+          "text": "8. Chính phủ quy định chi tiết các khoản 1, 2, 3, 5, 6, 7 và điểm b khoản 4 Điều này và các nội dung sau: các trường hợp không phải nộp hồ sơ khai thuế, khoản thu khác; kỳ tính thuế; thời hạn nộp hồ sơ khai thuế, khoản thu khác, trừ trường hợp quy định tại khoản 9 Điều này; việc khai thuế, khoản thu khác, tính thuế, khoản thu khác, nộp thuế, khoản thu khác đối với hoạt động dầu khí và bán dầu khí; tỷ giá khai thuế, khoản thu khác quy đổi; việc kê khai, xác định giá tính thuế đối với giao dịch liên kết, báo cáo lợi nhuận liên quốc gia; phân bổ nghĩa vụ thuế, khoản thu khác phải nộp; trình tự, thủ tục tiếp nhận và xử lý hồ sơ đối với trường hợp cơ quan quản lý thuế tính thuế, khoản thu khác, thông báo thuế, khoản thu khác."
+        },
+        {
+          "clause_number": "Khoản 9",
+          "text": "9. Bộ trưởng Bộ Tài chính quy định chi tiết điểm a khoản 4 Điều này và các nội dung sau: thời hạn nộp hồ sơ khai đối với thuế sử dụng đất nông nghiệp, thuế sử dụng đất phi nông nghiệp và khoản thu khác; kỳ tính thuế đối với từng loại thuế, khoản thu khác; việc khai thuế, khoản thu khác; tính thuế, khoản thu khác; hồ sơ khai thuế, khoản thu khác; hình thức nộp hồ sơ khai thuế, khoản thu khác; cơ quan quản lý thuế tiếp nhận, xử lý hồ sơ khai thuế, khoản thu khác."
+        }
+      ],
+      "char_count": 6164
+    },
+    {
+      "article_number": "Điều 13",
+      "article_title": "Khai thuế, khoản thu khác; tính thuế, khoản thu khác; khấu trừ thuế đối với hộ kinh doanh, cá nhân kinh doanh",
+      "chapter": "Chương II",
+      "chapter_title": "CÁC CHỨC NĂNG QUẢN LÝ THUẾ",
+      "section": "Mục 2",
+      "section_title": "KHAI THUẾ, KHOẢN THU KHÁC; TÍNH THUẾ, KHOẢN THU KHÁC; KHẤU TRỪ THUẾ",
+      "priority": "core",
+      "topics": [
+        "khai_thue",
+        "tinh_thue",
+        "khau_tru",
+        "thuong_mai_dien_tu"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 13. Khai thuế, khoản thu khác; tính thuế, khoản thu khác; khấu trừ thuế đối với hộ kinh doanh, cá nhân kinh doanh\n1. Đối với thuế giá trị gia tăng, thuế thu nhập cá nhân:\na) Trường hợp hộ kinh doanh, cá nhân kinh doanh tự xác định có mức doanh thu hằng năm từ hoạt động sản xuất, kinh doanh hàng hóa, dịch vụ thuộc đối tượng không chịu thuế, đối tượng không phải nộp thuế theo quy định của pháp luật về thuế giá trị gia tăng, thuế thu nhập cá nhân, hộ kinh doanh, cá nhân kinh doanh thông báo doanh thu thực tế phát sinh trong năm với cơ quan thuế;\nb) Trường hợp hộ kinh doanh, cá nhân kinh doanh xác định có mức doanh thu hằng năm từ hoạt động sản xuất, kinh doanh hàng hóa, dịch vụ thuộc đối tượng chịu thuế, đối tượng phải nộp thuế theo quy định của pháp luật về thuế, hộ kinh doanh, cá nhân kinh doanh tự xác định số thuế giá trị gia tăng, thuế thu nhập cá nhân phải nộp theo quy định của pháp luật về thuế giá trị gia tăng, thuế thu nhập cá nhân.\nTrường hợp hộ kinh doanh, cá nhân kinh doanh sử dụng hóa đơn điện tử, hoá đơn điện tử khởi tạo từ máy tính tiền có kết nối dữ liệu với cơ quan thuế, Hệ thống thông tin quản lý thuế tự động tạo lập tờ khai thuế để hỗ trợ hộ kinh doanh, cá nhân kinh doanh trong việc khai thuế và tính thuế trên cơ sở dữ liệu hóa đơn điện tử, cơ sở dữ liệu quản lý thuế và các nguồn cơ sở dữ liệu khác mà cơ quan thuế có được từ cơ quan nhà nước khác, tổ chức, cá nhân cung cấp.\n2. Đối với các loại thuế khác và khoản thu khác:\nHộ kinh doanh, cá nhân kinh doanh tự xác định số thuế, khoản thu khác phải nộp theo quy định của pháp luật về thuế, quy định khác của pháp luật có liên quan.\n3. Hộ kinh doanh, cá nhân kinh doanh thực hiện khai thuế, tính thuế đối với từng loại thuế theo kỳ tính thuế. Cơ quan thuế căn cứ vào cơ sở dữ liệu quản lý thuế cung cấp thông tin để hỗ trợ hộ kinh doanh, cá nhân kinh doanh trong việc khai thuế và tính thuế.\n4. Đối với hộ kinh doanh, cá nhân kinh doanh có hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác:\na) Trường hợp có hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác có chức năng đặt hàng trực tuyến và chức năng thanh toán, chủ quản nền tảng thương mại điện tử, nền tảng số khác (trong nước hoặc nước ngoài) có trách nhiệm khấu trừ, khai thay và nộp thay số thuế đã khấu trừ của hộ kinh doanh, cá nhân kinh doanh;\nb) Trường hợp có hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác không có chức năng đặt hàng trực tuyến và chức năng thanh toán, hộ kinh doanh, cá nhân kinh doanh trực tiếp khai thuế, tính thuế và nộp thuế theo quy định.\n5. Chính phủ quy định chi tiết Điều này và các nội dung sau: việc quyết toán thuế và xử lý tiền thuế, khoản thu khác nộp thừa; phạm vi trách nhiệm, cách thức các chủ quản nền tảng thương mại điện tử, nền tảng số khác thực hiện khấu trừ, khai thay và nộp thay số thuế đã khấu trừ của hộ kinh doanh, cá nhân kinh doanh; trách nhiệm khai thay, nộp thuế thay của tổ chức trong trường hợp hợp tác kinh doanh với hộ kinh doanh, cá nhân kinh doanh, ký hợp đồng với hộ kinh doanh, cá nhân kinh doanh làm đại lý bán đúng giá đối với xổ số, bảo hiểm, bán hàng đa cấp.\n6. Bộ trưởng Bộ Tài chính quy định hồ sơ, thủ tục kê khai doanh thu, kê khai thuế, nộp thuế và hoàn thuế, chế độ kế toán áp dụng đối với hộ kinh doanh, cá nhân kinh doanh.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Đối với thuế giá trị gia tăng, thuế thu nhập cá nhân:\na) Trường hợp hộ kinh doanh, cá nhân kinh doanh tự xác định có mức doanh thu hằng năm từ hoạt động sản xuất, kinh doanh hàng hóa, dịch vụ thuộc đối tượng không chịu thuế, đối tượng không phải nộp thuế theo quy định của pháp luật về thuế giá trị gia tăng, thuế thu nhập cá nhân, hộ kinh doanh, cá nhân kinh doanh thông báo doanh thu thực tế phát sinh trong năm với cơ quan thuế;\nb) Trường hợp hộ kinh doanh, cá nhân kinh doanh xác định có mức doanh thu hằng năm từ hoạt động sản xuất, kinh doanh hàng hóa, dịch vụ thuộc đối tượng chịu thuế, đối tượng phải nộp thuế theo quy định của pháp luật về thuế, hộ kinh doanh, cá nhân kinh doanh tự xác định số thuế giá trị gia tăng, thuế thu nhập cá nhân phải nộp theo quy định của pháp luật về thuế giá trị gia tăng, thuế thu nhập cá nhân.\nTrường hợp hộ kinh doanh, cá nhân kinh doanh sử dụng hóa đơn điện tử, hoá đơn điện tử khởi tạo từ máy tính tiền có kết nối dữ liệu với cơ quan thuế, Hệ thống thông tin quản lý thuế tự động tạo lập tờ khai thuế để hỗ trợ hộ kinh doanh, cá nhân kinh doanh trong việc khai thuế và tính thuế trên cơ sở dữ liệu hóa đơn điện tử, cơ sở dữ liệu quản lý thuế và các nguồn cơ sở dữ liệu khác mà cơ quan thuế có được từ cơ quan nhà nước khác, tổ chức, cá nhân cung cấp."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Đối với các loại thuế khác và khoản thu khác:\nHộ kinh doanh, cá nhân kinh doanh tự xác định số thuế, khoản thu khác phải nộp theo quy định của pháp luật về thuế, quy định khác của pháp luật có liên quan."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Hộ kinh doanh, cá nhân kinh doanh thực hiện khai thuế, tính thuế đối với từng loại thuế theo kỳ tính thuế. Cơ quan thuế căn cứ vào cơ sở dữ liệu quản lý thuế cung cấp thông tin để hỗ trợ hộ kinh doanh, cá nhân kinh doanh trong việc khai thuế và tính thuế."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Đối với hộ kinh doanh, cá nhân kinh doanh có hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác:\na) Trường hợp có hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác có chức năng đặt hàng trực tuyến và chức năng thanh toán, chủ quản nền tảng thương mại điện tử, nền tảng số khác (trong nước hoặc nước ngoài) có trách nhiệm khấu trừ, khai thay và nộp thay số thuế đã khấu trừ của hộ kinh doanh, cá nhân kinh doanh;\nb) Trường hợp có hoạt động kinh doanh trên nền tảng thương mại điện tử, nền tảng số khác không có chức năng đặt hàng trực tuyến và chức năng thanh toán, hộ kinh doanh, cá nhân kinh doanh trực tiếp khai thuế, tính thuế và nộp thuế theo quy định."
+        },
+        {
+          "clause_number": "Khoản 5",
+          "text": "5. Chính phủ quy định chi tiết Điều này và các nội dung sau: việc quyết toán thuế và xử lý tiền thuế, khoản thu khác nộp thừa; phạm vi trách nhiệm, cách thức các chủ quản nền tảng thương mại điện tử, nền tảng số khác thực hiện khấu trừ, khai thay và nộp thay số thuế đã khấu trừ của hộ kinh doanh, cá nhân kinh doanh; trách nhiệm khai thay, nộp thuế thay của tổ chức trong trường hợp hợp tác kinh doanh với hộ kinh doanh, cá nhân kinh doanh, ký hợp đồng với hộ kinh doanh, cá nhân kinh doanh làm đại lý bán đúng giá đối với xổ số, bảo hiểm, bán hàng đa cấp."
+        },
+        {
+          "clause_number": "Khoản 6",
+          "text": "6. Bộ trưởng Bộ Tài chính quy định hồ sơ, thủ tục kê khai doanh thu, kê khai thuế, nộp thuế và hoàn thuế, chế độ kế toán áp dụng đối với hộ kinh doanh, cá nhân kinh doanh."
+        }
+      ],
+      "char_count": 3316,
+      "effective_from": "2026-01-01"
+    },
+    {
+      "article_number": "Điều 14",
+      "article_title": "Nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt; gia hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt",
+      "chapter": "Chương II",
+      "chapter_title": "CÁC CHỨC NĂNG QUẢN LÝ THUẾ",
+      "section": "Mục 3",
+      "section_title": "NỘP THUẾ, KHOẢN THU KHÁC, TIỀN CHẬM NỘP, TIỀN PHẠT; GIA HẠN NỘP THUẾ, KHOẢN THU KHÁC, TIỀN CHẬM NỘP, TIỀN PHẠT; XỬ LÝ TIỀN THUẾ, KHOẢN THU KHÁC, TIỀN CHẬM NỘP, TIỀN PHẠT NỘP THỪA; XỬ LÝ CHẬM NỘP TIỀN THUẾ, KHOẢN THU KHÁC",
+      "priority": "core",
+      "topics": [
+        "nop_thue",
+        "thoi_han",
+        "phuong_thuc_nop"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 14. Nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt; gia hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt\n1. Thời hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt:\na) Trường hợp người nộp thuế tự tính thuế, khoản thu khác thì thời hạn nộp thuế, khoản thu khác chậm nhất là ngày cuối cùng của thời hạn nộp hồ sơ khai thuế, khoản thu khác. Đối với trường hợp khai bổ sung hồ sơ khai thuế, khoản thu khác, thời hạn nộp thuế, khoản thu khác là thời hạn nộp hồ sơ khai thuế, khoản thu khác của kỳ tính thuế có sai, sót. Đối với trường hợp tạm nộp theo quý, thời hạn nộp thuế thực hiện theo quy định của Chính phủ;\nb) Đối với trường hợp cơ quan quản lý thuế tính thuế, khoản thu khác, thông báo nộp thuế, khoản thu khác, quyết định xử lý về thuế, khoản thu khác thì thời hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt là thời hạn ghi trên thông báo, quyết định của cơ quan quản lý thuế theo quy định của pháp luật. Trường hợp cơ quan nhà nước có thẩm quyền ban hành văn bản xử lý về thuế, khoản thu khác thì thời hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt là thời hạn ghi trên văn bản của cơ quan nhà nước có thẩm quyền.\nTrong thời gian giải quyết khiếu nại, khởi kiện của người nộp thuế về số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt phải nộp thì người nộp thuế vẫn phải nộp đủ số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt phải nộp, trừ trường hợp cơ quan nhà nước có thẩm quyền quyết định tạm đình chỉ việc thực hiện thông báo nộp thuế, khoản thu khác, quyết định, văn bản xử lý về thuế, khoản thu khác, tiền chậm nộp, tiền phạt của cơ quan quản lý thuế, cơ quan nhà nước có thẩm quyền;\nc) Đối với hàng hóa xuất khẩu, nhập khẩu thuộc đối tượng chịu thuế theo quy định của pháp luật về thuế, thời hạn nộp thuế thực hiện theo quy định của Luật Thuế xuất khẩu, thuế nhập khẩu; trường hợp phát sinh số tiền thuế phải nộp sau khi thông quan hoặc giải phóng hàng hóa thì thời hạn nộp thuế phát sinh thực hiện theo quy định của Bộ trưởng Bộ Tài chính.\n2. Người nộp thuế nộp tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt theo một trong các phương thức sau:\na) Nộp theo phương thức điện tử qua Hệ thống thông tin quản lý thuế; Hệ thống dịch vụ công trực tuyến của Kho bạc Nhà nước; dịch vụ thanh toán điện tử của tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán, tổ chức dịch vụ khác có kết nối trực tiếp hoặc gián tiếp với Hệ thống thông tin quản lý thuế của cơ quan quản lý thuế theo quy định của pháp luật;\nb) Nộp trực tiếp tại tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán, tổ chức dịch vụ khác có kết nối trực tiếp hoặc gián tiếp với Hệ thống thông tin quản lý thuế của cơ quan quản lý thuế; cơ quan nhà nước có thẩm quyền theo quy định của pháp luật; cơ quan quản lý thuế; tổ chức được cơ quan quản lý thuế ủy nhiệm thu thuế.\n3. Đồng tiền nộp thuế, khoản thu khác là đồng tiền khai thuế, khoản thu khác theo quy định tại khoản 7 Điều 12 của Luật này. Người nộp thuế khai thuế, khoản thu khác bằng đồng tiền nào thì nộp bằng đồng tiền đó.\n4. Người nộp thuế sau khi nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt được cấp chứng từ nộp tiền. Trường hợp số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt phải nộp đã được cơ quan quản lý thuế cung cấp mã định danh khoản phải nộp thì người nộp thuế nộp theo mã định danh khoản phải nộp.\nCơ quan, tổ chức thu tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt quy định tại khoản 2 Điều này khi cấp chứng từ nộp tiền cho người nộp thuế thì đồng thời chuyển thông tin cho cơ quan quản lý thuế để hạch toán, thanh toán nghĩa vụ nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt cho người nộp thuế.\nMã định danh khoản phải nộp là một dãy các ký tự được tạo trên Hệ thống thông tin quản lý thuế, có tính duy nhất cho từng khoản phải nộp của người nộp thuế.\n5. Việc xác định ngày nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt được quy định như sau:\na) Trường hợp nộp theo phương thức điện tử thì ngày nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt là ngày cơ quan, tổ chức quy định tại điểm a khoản 2 Điều này trích tiền từ tài khoản của người nộp thuế hoặc người nộp thay và được ghi trên chứng từ nộp tiền;\nb) Trường hợp nộp trực tiếp thì ngày nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt là ngày cơ quan, tổ chức quy định tại điểm b khoản 2 Điều này thu tiền của người nộp thuế và được ghi nhận trên chứng từ thu tiền.\n6. Việc nộp tiền phạt đối với hàng hóa xuất khẩu, nhập khẩu thực hiện theo quy định của pháp luật về xử lý vi phạm hành chính. Việc gia hạn nộp tiền phạt đối với hàng hóa xuất khẩu, nhập khẩu thực hiện theo quy định của Luật này.\n7. Người nộp thuế được gia hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt trong các trường hợp sau:\na) Bị thiệt hại vật chất, gây ảnh hưởng trực tiếp đến sản xuất, kinh doanh do gặp trường hợp bất khả kháng theo quy định của Luật này;\nb) Phải ngừng hoạt động do di dời cơ sở sản xuất, kinh doanh theo yêu cầu của cơ quan nhà nước có thẩm quyền làm ảnh hưởng đến kết quả sản xuất, kinh doanh;\nc) Gia hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt trong trường hợp đặc biệt do Chính phủ quy định. Việc gia hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt không dẫn đến điều chỉnh dự toán thu ngân sách nhà nước đã được Quốc hội quyết định.\nNgười nộp thuế được gia hạn theo quy định tại khoản này không phải nộp tiền chậm nộp tính trên số tiền thuế nợ được gia hạn trong thời gian gia hạn.\n8. Chính phủ quy định chi tiết khoản 1 Điều này và các nội dung sau: thời hạn cơ quan, tổ chức thu tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp tiền vào ngân sách nhà nước; thời gian gia hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt; hồ sơ, thủ tục gia hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt đối với trường hợp quy định tại điểm c khoản 7 Điều này.\n9. Bộ trưởng Bộ Tài chính quy định chi tiết các khoản 2, 3, 4, 5, 7 Điều này và các nội dung sau: việc tra soát và xử lý chứng từ nộp tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt, việc giải quyết hồ sơ gia hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt, trừ trường hợp quy định tại điểm c khoản 7 Điều này.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Thời hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt:\na) Trường hợp người nộp thuế tự tính thuế, khoản thu khác thì thời hạn nộp thuế, khoản thu khác chậm nhất là ngày cuối cùng của thời hạn nộp hồ sơ khai thuế, khoản thu khác. Đối với trường hợp khai bổ sung hồ sơ khai thuế, khoản thu khác, thời hạn nộp thuế, khoản thu khác là thời hạn nộp hồ sơ khai thuế, khoản thu khác của kỳ tính thuế có sai, sót. Đối với trường hợp tạm nộp theo quý, thời hạn nộp thuế thực hiện theo quy định của Chính phủ;\nb) Đối với trường hợp cơ quan quản lý thuế tính thuế, khoản thu khác, thông báo nộp thuế, khoản thu khác, quyết định xử lý về thuế, khoản thu khác thì thời hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt là thời hạn ghi trên thông báo, quyết định của cơ quan quản lý thuế theo quy định của pháp luật. Trường hợp cơ quan nhà nước có thẩm quyền ban hành văn bản xử lý về thuế, khoản thu khác thì thời hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt là thời hạn ghi trên văn bản của cơ quan nhà nước có thẩm quyền.\nTrong thời gian giải quyết khiếu nại, khởi kiện của người nộp thuế về số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt phải nộp thì người nộp thuế vẫn phải nộp đủ số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt phải nộp, trừ trường hợp cơ quan nhà nước có thẩm quyền quyết định tạm đình chỉ việc thực hiện thông báo nộp thuế, khoản thu khác, quyết định, văn bản xử lý về thuế, khoản thu khác, tiền chậm nộp, tiền phạt của cơ quan quản lý thuế, cơ quan nhà nước có thẩm quyền;\nc) Đối với hàng hóa xuất khẩu, nhập khẩu thuộc đối tượng chịu thuế theo quy định của pháp luật về thuế, thời hạn nộp thuế thực hiện theo quy định của Luật Thuế xuất khẩu, thuế nhập khẩu; trường hợp phát sinh số tiền thuế phải nộp sau khi thông quan hoặc giải phóng hàng hóa thì thời hạn nộp thuế phát sinh thực hiện theo quy định của Bộ trưởng Bộ Tài chính."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Người nộp thuế nộp tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt theo một trong các phương thức sau:\na) Nộp theo phương thức điện tử qua Hệ thống thông tin quản lý thuế; Hệ thống dịch vụ công trực tuyến của Kho bạc Nhà nước; dịch vụ thanh toán điện tử của tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán, tổ chức dịch vụ khác có kết nối trực tiếp hoặc gián tiếp với Hệ thống thông tin quản lý thuế của cơ quan quản lý thuế theo quy định của pháp luật;\nb) Nộp trực tiếp tại tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán, tổ chức dịch vụ khác có kết nối trực tiếp hoặc gián tiếp với Hệ thống thông tin quản lý thuế của cơ quan quản lý thuế; cơ quan nhà nước có thẩm quyền theo quy định của pháp luật; cơ quan quản lý thuế; tổ chức được cơ quan quản lý thuế ủy nhiệm thu thuế."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Đồng tiền nộp thuế, khoản thu khác là đồng tiền khai thuế, khoản thu khác theo quy định tại khoản 7 Điều 12 của Luật này. Người nộp thuế khai thuế, khoản thu khác bằng đồng tiền nào thì nộp bằng đồng tiền đó."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Người nộp thuế sau khi nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt được cấp chứng từ nộp tiền. Trường hợp số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt phải nộp đã được cơ quan quản lý thuế cung cấp mã định danh khoản phải nộp thì người nộp thuế nộp theo mã định danh khoản phải nộp.\nCơ quan, tổ chức thu tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt quy định tại khoản 2 Điều này khi cấp chứng từ nộp tiền cho người nộp thuế thì đồng thời chuyển thông tin cho cơ quan quản lý thuế để hạch toán, thanh toán nghĩa vụ nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt cho người nộp thuế.\nMã định danh khoản phải nộp là một dãy các ký tự được tạo trên Hệ thống thông tin quản lý thuế, có tính duy nhất cho từng khoản phải nộp của người nộp thuế."
+        },
+        {
+          "clause_number": "Khoản 5",
+          "text": "5. Việc xác định ngày nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt được quy định như sau:\na) Trường hợp nộp theo phương thức điện tử thì ngày nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt là ngày cơ quan, tổ chức quy định tại điểm a khoản 2 Điều này trích tiền từ tài khoản của người nộp thuế hoặc người nộp thay và được ghi trên chứng từ nộp tiền;\nb) Trường hợp nộp trực tiếp thì ngày nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt là ngày cơ quan, tổ chức quy định tại điểm b khoản 2 Điều này thu tiền của người nộp thuế và được ghi nhận trên chứng từ thu tiền."
+        },
+        {
+          "clause_number": "Khoản 6",
+          "text": "6. Việc nộp tiền phạt đối với hàng hóa xuất khẩu, nhập khẩu thực hiện theo quy định của pháp luật về xử lý vi phạm hành chính. Việc gia hạn nộp tiền phạt đối với hàng hóa xuất khẩu, nhập khẩu thực hiện theo quy định của Luật này."
+        },
+        {
+          "clause_number": "Khoản 7",
+          "text": "7. Người nộp thuế được gia hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt trong các trường hợp sau:\na) Bị thiệt hại vật chất, gây ảnh hưởng trực tiếp đến sản xuất, kinh doanh do gặp trường hợp bất khả kháng theo quy định của Luật này;\nb) Phải ngừng hoạt động do di dời cơ sở sản xuất, kinh doanh theo yêu cầu của cơ quan nhà nước có thẩm quyền làm ảnh hưởng đến kết quả sản xuất, kinh doanh;\nc) Gia hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt trong trường hợp đặc biệt do Chính phủ quy định. Việc gia hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt không dẫn đến điều chỉnh dự toán thu ngân sách nhà nước đã được Quốc hội quyết định.\nNgười nộp thuế được gia hạn theo quy định tại khoản này không phải nộp tiền chậm nộp tính trên số tiền thuế nợ được gia hạn trong thời gian gia hạn."
+        },
+        {
+          "clause_number": "Khoản 8",
+          "text": "8. Chính phủ quy định chi tiết khoản 1 Điều này và các nội dung sau: thời hạn cơ quan, tổ chức thu tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp tiền vào ngân sách nhà nước; thời gian gia hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt; hồ sơ, thủ tục gia hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt đối với trường hợp quy định tại điểm c khoản 7 Điều này."
+        },
+        {
+          "clause_number": "Khoản 9",
+          "text": "9. Bộ trưởng Bộ Tài chính quy định chi tiết các khoản 2, 3, 4, 5, 7 Điều này và các nội dung sau: việc tra soát và xử lý chứng từ nộp tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt, việc giải quyết hồ sơ gia hạn nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt, trừ trường hợp quy định tại điểm c khoản 7 Điều này."
+        }
+      ],
+      "char_count": 6165
+    },
+    {
+      "article_number": "Điều 15",
+      "article_title": "Xử lý số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa",
+      "chapter": "Chương II",
+      "chapter_title": "CÁC CHỨC NĂNG QUẢN LÝ THUẾ",
+      "section": "Mục 3",
+      "section_title": "NỘP THUẾ, KHOẢN THU KHÁC, TIỀN CHẬM NỘP, TIỀN PHẠT; GIA HẠN NỘP THUẾ, KHOẢN THU KHÁC, TIỀN CHẬM NỘP, TIỀN PHẠT; XỬ LÝ TIỀN THUẾ, KHOẢN THU KHÁC, TIỀN CHẬM NỘP, TIỀN PHẠT NỘP THỪA; XỬ LÝ CHẬM NỘP TIỀN THUẾ, KHOẢN THU KHÁC",
+      "priority": "support",
+      "topics": [
+        "nop_thua_hoan_thue"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 15. Xử lý số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa\n1. Số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa là số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt đã nộp lớn hơn số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt phải nộp.\n2. Người nộp thuế có số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa được bù trừ số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa với số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt phải nộp hoặc được hoàn trả số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa khi người nộp thuế không còn tiền thuế nợ. Việc bù trừ trong cùng hoặc giữa các loại thuế, khoản thu khác, tiền chậm nộp, tiền phạt do Hệ thống thông tin quản lý thuế thực hiện tự động hoặc theo đề nghị của người nộp thuế theo hướng dẫn của Bộ trưởng Bộ Tài chính.\nTrường hợp người nộp thuế có số tiền thuế giá trị gia tăng nộp thừa khi nhập khẩu hàng hóa và đã thực hiện kê khai khấu trừ số tiền thuế nộp thừa với cơ quan thuế thì việc xử lý số tiền thuế đã khấu trừ, nộp thừa thực hiện theo quy định của Bộ trưởng Bộ Tài chính.\n3. Trường hợp người nộp thuế đề nghị hoàn trả số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa thì thực hiện theo quy định tại Điều 18 của Luật này.\n4. Không hoàn trả số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa trong các trường hợp sau đây:\na) Người nộp thuế từ chối nhận lại số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa;\nb) Số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa quá thời hạn 10 năm kể từ ngày nộp tiền vào ngân sách nhà nước mà người nộp thuế không bù trừ nghĩa vụ nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt và không đề nghị hoàn thuế, khoản thu khác, tiền chậm nộp, tiền phạt.\n5. Bộ trưởng Bộ Tài chính quy định chi tiết Điều này và các nội dung sau: hồ sơ, thủ tục, thẩm quyền xử lý số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa; thời điểm xác định số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa; trường hợp bù trừ do Hệ thống thông tin quản lý thuế thực hiện tự động và trường hợp bù trừ theo đề nghị của người nộp thuế.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa là số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt đã nộp lớn hơn số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt phải nộp."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Người nộp thuế có số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa được bù trừ số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa với số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt phải nộp hoặc được hoàn trả số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa khi người nộp thuế không còn tiền thuế nợ. Việc bù trừ trong cùng hoặc giữa các loại thuế, khoản thu khác, tiền chậm nộp, tiền phạt do Hệ thống thông tin quản lý thuế thực hiện tự động hoặc theo đề nghị của người nộp thuế theo hướng dẫn của Bộ trưởng Bộ Tài chính.\nTrường hợp người nộp thuế có số tiền thuế giá trị gia tăng nộp thừa khi nhập khẩu hàng hóa và đã thực hiện kê khai khấu trừ số tiền thuế nộp thừa với cơ quan thuế thì việc xử lý số tiền thuế đã khấu trừ, nộp thừa thực hiện theo quy định của Bộ trưởng Bộ Tài chính."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Trường hợp người nộp thuế đề nghị hoàn trả số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa thì thực hiện theo quy định tại Điều 18 của Luật này."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Không hoàn trả số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa trong các trường hợp sau đây:\na) Người nộp thuế từ chối nhận lại số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa;\nb) Số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa quá thời hạn 10 năm kể từ ngày nộp tiền vào ngân sách nhà nước mà người nộp thuế không bù trừ nghĩa vụ nộp thuế, khoản thu khác, tiền chậm nộp, tiền phạt và không đề nghị hoàn thuế, khoản thu khác, tiền chậm nộp, tiền phạt."
+        },
+        {
+          "clause_number": "Khoản 5",
+          "text": "5. Bộ trưởng Bộ Tài chính quy định chi tiết Điều này và các nội dung sau: hồ sơ, thủ tục, thẩm quyền xử lý số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa; thời điểm xác định số tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa; trường hợp bù trừ do Hệ thống thông tin quản lý thuế thực hiện tự động và trường hợp bù trừ theo đề nghị của người nộp thuế."
+        }
+      ],
+      "char_count": 2173
+    },
+    {
+      "article_number": "Điều 16",
+      "article_title": "Xử lý đối với việc chậm nộp tiền thuế, khoản thu khác",
+      "chapter": "Chương II",
+      "chapter_title": "CÁC CHỨC NĂNG QUẢN LÝ THUẾ",
+      "section": "Mục 3",
+      "section_title": "NỘP THUẾ, KHOẢN THU KHÁC, TIỀN CHẬM NỘP, TIỀN PHẠT; GIA HẠN NỘP THUẾ, KHOẢN THU KHÁC, TIỀN CHẬM NỘP, TIỀN PHẠT; XỬ LÝ TIỀN THUẾ, KHOẢN THU KHÁC, TIỀN CHẬM NỘP, TIỀN PHẠT NỘP THỪA; XỬ LÝ CHẬM NỘP TIỀN THUẾ, KHOẢN THU KHÁC",
+      "priority": "support",
+      "topics": [
+        "cham_nop"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 16. Xử lý đối với việc chậm nộp tiền thuế, khoản thu khác\n1. Các trường hợp phải nộp tiền chậm nộp bao gồm:\na) Người nộp thuế chậm nộp tiền thuế, khoản thu khác so với thời hạn nộp, thời hạn gia hạn nộp quy định tại Điều 14 của Luật này;\nb) Người nộp thuế khai bổ sung hồ sơ khai thuế, khoản thu khác làm tăng số tiền thuế, khoản thu khác phải nộp hoặc giảm số tiền thuế, khoản thu khác đã được miễn, giảm, hoàn, không thu;\nc) Cơ quan quản lý thuế, cơ quan nhà nước có thẩm quyền kiểm tra, thanh tra phát hiện người nộp thuế khai thiếu số tiền thuế, khoản thu khác phải nộp hoặc phát hiện số tiền thuế, khoản thu khác đã hoàn, đã miễn, đã giảm, đã không thu lớn hơn số tiền thuế, khoản thu khác được hoàn, được miễn, được giảm, không thu;\nd) Trường hợp được nộp dần tiền thuế nợ quy định tại khoản 6 Điều 48 của Luật này;\nđ) Trường hợp quy định tại khoản 8 Điều 44 của Luật này;\ne) Trường hợp không bị xử phạt vi phạm hành chính về quản lý thuế theo quy định tại điểm a khoản 2 Điều 44 đối với hành vi quy định tại khoản 2 Điều 45 của Luật này và trường hợp quy định tại điểm b khoản 2 Điều 44 của Luật này;\ng) Cơ quan, tổ chức được cơ quan quản lý thuế ủy nhiệm thu thuế, khoản thu khác, cơ quan, tổ chức được giao quản lý các khoản thu thuộc ngân sách nhà nước chậm nộp vào ngân sách nhà nước đối với số tiền đã thu được thì phải nộp tiền chậm nộp đối với số tiền nộp chậm theo quy định;\nh) Cơ quan, tổ chức thuộc đối tượng khấu trừ thuế, nộp thuế, khoản thu khác thay cho người nộp thuế theo quy định của pháp luật về thuế và quy định khác của pháp luật có liên quan nộp tiền không đầy đủ, không đúng thời hạn theo quy định của pháp luật thì có trách nhiệm nộp tiền chậm nộp theo quy định thay cho người nộp thuế;\ni) Việc nộp tiền chậm nộp đối với hàng hóa xuất khẩu, nhập khẩu thuộc đối tượng chịu thuế được tổ chức tín dụng bảo lãnh số thuế phải nộp thực hiện theo quy định của pháp luật về thuế xuất khẩu, thuế nhập khẩu.\n2. Mức tính tiền chậm nộp và thời gian tính tiền chậm nộp được quy định như sau:\na) Mức tính tiền chậm nộp bằng 0,03%/ngày tính trên số tiền thuế, khoản thu khác chậm nộp do cơ quan thuế quản lý thu và 0,03%/ngày tính trên số tiền thuế chậm nộp do cơ quan hải quan quản lý thu;\nb) Thời gian tính tiền chậm nộp thực hiện theo quy định của Chính phủ.\n3. Người nộp thuế tự xác định số tiền chậm nộp theo quy định tại khoản 1, khoản 2 Điều này và nộp vào ngân sách nhà nước theo quy định. Sau 30 ngày kể từ ngày người nộp thuế nộp tiền thuế, khoản thu khác, tiền phạt nhưng người nộp thuế chưa xác định số tiền chậm nộp thì cơ quan quản lý thuế xác định số tiền chậm nộp và thông báo cho người nộp thuế.\n4. Trường hợp sau 30 ngày kể từ ngày hết thời hạn nộp thuế, khoản thu khác, người nộp thuế chưa nộp tiền thuế nợ thì cơ quan quản lý thuế thông báo cho người nộp thuế biết số tiền thuế nợ và số ngày chậm nộp.\n5. Người nộp thuế thuộc trường hợp phải nộp tiền chậm nộp quy định tại khoản 1 Điều này được miễn tiền chậm nộp nếu thuộc trường hợp bất khả kháng quy định tại khoản 21 Điều 4 của Luật này.\n6. Chính phủ quy định các nội dung sau: điều chỉnh mức tính tiền chậm nộp quy định tại điểm a khoản 2 Điều này phù hợp với tình hình kinh tế - xã hội trong từng thời kỳ, thời gian tính tiền chậm nộp, các trường hợp không tính tiền chậm nộp, chưa tính tiền chậm nộp và điều chỉnh tiền chậm nộp.\n7. Bộ trưởng Bộ Tài chính quy định các nội dung sau: hồ sơ, trình tự, thủ tục, thẩm quyền xử lý đối với việc chậm nộp tiền thuế, khoản thu khác, miễn tiền chậm nộp, không tính tiền chậm nộp quy định tại Điều này.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Các trường hợp phải nộp tiền chậm nộp bao gồm:\na) Người nộp thuế chậm nộp tiền thuế, khoản thu khác so với thời hạn nộp, thời hạn gia hạn nộp quy định tại Điều 14 của Luật này;\nb) Người nộp thuế khai bổ sung hồ sơ khai thuế, khoản thu khác làm tăng số tiền thuế, khoản thu khác phải nộp hoặc giảm số tiền thuế, khoản thu khác đã được miễn, giảm, hoàn, không thu;\nc) Cơ quan quản lý thuế, cơ quan nhà nước có thẩm quyền kiểm tra, thanh tra phát hiện người nộp thuế khai thiếu số tiền thuế, khoản thu khác phải nộp hoặc phát hiện số tiền thuế, khoản thu khác đã hoàn, đã miễn, đã giảm, đã không thu lớn hơn số tiền thuế, khoản thu khác được hoàn, được miễn, được giảm, không thu;\nd) Trường hợp được nộp dần tiền thuế nợ quy định tại khoản 6 Điều 48 của Luật này;\nđ) Trường hợp quy định tại khoản 8 Điều 44 của Luật này;\ne) Trường hợp không bị xử phạt vi phạm hành chính về quản lý thuế theo quy định tại điểm a khoản 2 Điều 44 đối với hành vi quy định tại khoản 2 Điều 45 của Luật này và trường hợp quy định tại điểm b khoản 2 Điều 44 của Luật này;\ng) Cơ quan, tổ chức được cơ quan quản lý thuế ủy nhiệm thu thuế, khoản thu khác, cơ quan, tổ chức được giao quản lý các khoản thu thuộc ngân sách nhà nước chậm nộp vào ngân sách nhà nước đối với số tiền đã thu được thì phải nộp tiền chậm nộp đối với số tiền nộp chậm theo quy định;\nh) Cơ quan, tổ chức thuộc đối tượng khấu trừ thuế, nộp thuế, khoản thu khác thay cho người nộp thuế theo quy định của pháp luật về thuế và quy định khác của pháp luật có liên quan nộp tiền không đầy đủ, không đúng thời hạn theo quy định của pháp luật thì có trách nhiệm nộp tiền chậm nộp theo quy định thay cho người nộp thuế;\ni) Việc nộp tiền chậm nộp đối với hàng hóa xuất khẩu, nhập khẩu thuộc đối tượng chịu thuế được tổ chức tín dụng bảo lãnh số thuế phải nộp thực hiện theo quy định của pháp luật về thuế xuất khẩu, thuế nhập khẩu."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Mức tính tiền chậm nộp và thời gian tính tiền chậm nộp được quy định như sau:\na) Mức tính tiền chậm nộp bằng 0,03%/ngày tính trên số tiền thuế, khoản thu khác chậm nộp do cơ quan thuế quản lý thu và 0,03%/ngày tính trên số tiền thuế chậm nộp do cơ quan hải quan quản lý thu;\nb) Thời gian tính tiền chậm nộp thực hiện theo quy định của Chính phủ."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Người nộp thuế tự xác định số tiền chậm nộp theo quy định tại khoản 1, khoản 2 Điều này và nộp vào ngân sách nhà nước theo quy định. Sau 30 ngày kể từ ngày người nộp thuế nộp tiền thuế, khoản thu khác, tiền phạt nhưng người nộp thuế chưa xác định số tiền chậm nộp thì cơ quan quản lý thuế xác định số tiền chậm nộp và thông báo cho người nộp thuế."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Trường hợp sau 30 ngày kể từ ngày hết thời hạn nộp thuế, khoản thu khác, người nộp thuế chưa nộp tiền thuế nợ thì cơ quan quản lý thuế thông báo cho người nộp thuế biết số tiền thuế nợ và số ngày chậm nộp."
+        },
+        {
+          "clause_number": "Khoản 5",
+          "text": "5. Người nộp thuế thuộc trường hợp phải nộp tiền chậm nộp quy định tại khoản 1 Điều này được miễn tiền chậm nộp nếu thuộc trường hợp bất khả kháng quy định tại khoản 21 Điều 4 của Luật này."
+        },
+        {
+          "clause_number": "Khoản 6",
+          "text": "6. Chính phủ quy định các nội dung sau: điều chỉnh mức tính tiền chậm nộp quy định tại điểm a khoản 2 Điều này phù hợp với tình hình kinh tế - xã hội trong từng thời kỳ, thời gian tính tiền chậm nộp, các trường hợp không tính tiền chậm nộp, chưa tính tiền chậm nộp và điều chỉnh tiền chậm nộp."
+        },
+        {
+          "clause_number": "Khoản 7",
+          "text": "7. Bộ trưởng Bộ Tài chính quy định các nội dung sau: hồ sơ, trình tự, thủ tục, thẩm quyền xử lý đối với việc chậm nộp tiền thuế, khoản thu khác, miễn tiền chậm nộp, không tính tiền chậm nộp quy định tại Điều này."
+        }
+      ],
+      "char_count": 3538
+    },
+    {
+      "article_number": "Điều 17",
+      "article_title": "Hoàn thành nghĩa vụ nộp thuế",
+      "chapter": "Chương II",
+      "chapter_title": "CÁC CHỨC NĂNG QUẢN LÝ THUẾ",
+      "section": "Mục 3",
+      "section_title": "NỘP THUẾ, KHOẢN THU KHÁC, TIỀN CHẬM NỘP, TIỀN PHẠT; GIA HẠN NỘP THUẾ, KHOẢN THU KHÁC, TIỀN CHẬM NỘP, TIỀN PHẠT; XỬ LÝ TIỀN THUẾ, KHOẢN THU KHÁC, TIỀN CHẬM NỘP, TIỀN PHẠT NỘP THỪA; XỬ LÝ CHẬM NỘP TIỀN THUẾ, KHOẢN THU KHÁC",
+      "priority": "support",
+      "topics": [
+        "hoan_thanh_nghia_vu"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 17. Hoàn thành nghĩa vụ nộp thuế\n1. Hoàn thành nghĩa vụ nộp thuế trong trường hợp giải thể, phá sản, chấm dứt hoạt động, không hoạt động tại địa chỉ đã đăng ký:\na) Việc hoàn thành nghĩa vụ nộp thuế trong trường hợp doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã giải thể được thực hiện theo quy định của pháp luật về doanh nghiệp, pháp luật về các tổ chức tín dụng, pháp luật về kinh doanh bảo hiểm, pháp luật về hợp tác xã và quy định khác của pháp luật có liên quan;\nb) Việc hoàn thành nghĩa vụ nộp thuế trong trường hợp doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã phá sản được thực hiện theo quy định của pháp luật về phục hồi, phá sản;\nc) Doanh nghiệp tư nhân, công ty trách nhiệm hữu hạn một thành viên, công ty hợp danh chấm dứt hoạt động, không hoạt động tại địa chỉ đã đăng ký chưa hoàn thành nghĩa vụ nộp thuế thì chủ sở hữu doanh nghiệp tư nhân, chủ sở hữu công ty trách nhiệm hữu hạn một thành viên, thành viên hợp danh hoàn thành nghĩa vụ nộp thuế theo quy định của pháp luật về doanh nghiệp; công ty trách nhiệm hữu hạn hai thành viên trở lên, công ty cổ phần chấm dứt hoạt động, không hoạt động tại địa chỉ đã đăng ký chưa hoàn thành nghĩa vụ nộp thuế thì cổ đông góp vốn, thành viên góp vốn chịu trách nhiệm hoàn thành nghĩa vụ nộp thuế theo quy định của pháp luật về doanh nghiệp;\nd) Hộ kinh doanh, cá nhân kinh doanh chấm dứt hoạt động, không hoạt động tại địa chỉ đã đăng ký sản xuất, kinh doanh chưa hoàn thành nghĩa vụ nộp thuế thì phần tiền thuế nợ còn lại do chủ hộ kinh doanh, cá nhân chịu trách nhiệm hoàn thành nghĩa vụ nộp thuế;\nđ) Người nộp thuế có đơn vị phụ thuộc chấm dứt hoạt động, không hoạt động tại địa chỉ đã đăng ký mà chưa hoàn thành nghĩa vụ nộp thuế thì chịu trách nhiệm hoàn thành nghĩa vụ nộp thuế của đơn vị phụ thuộc;\ne) Chủ sở hữu doanh nghiệp tư nhân, chủ sở hữu công ty trách nhiệm hữu hạn một thành viên, thành viên hợp danh, chủ hộ kinh doanh, cá nhân kinh doanh chịu trách nhiệm hoàn thành nghĩa vụ nộp thuế và các nghĩa vụ có liên quan đến hồ sơ thuế của doanh nghiệp tư nhân, công ty trách nhiệm hữu hạn một thành viên, công ty hợp danh, hộ kinh doanh, cá nhân kinh doanh không hoạt động tại địa chỉ đã đăng ký.\n2. Hoàn thành nghĩa vụ nộp thuế và các nghĩa vụ có liên quan đến hồ sơ thuế trong trường hợp tổ chức lại doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã:\na) Doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã bị chia có trách nhiệm hoàn thành nghĩa vụ nộp thuế và các nghĩa vụ có liên quan đến hồ sơ thuế trước khi thực hiện chia doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã. Trường hợp chưa hoàn thành nghĩa vụ nộp thuế thì các doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã mới được thành lập từ doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã bị chia có trách nhiệm kế thừa quyền lợi và hoàn thành nghĩa vụ nộp thuế;\nb) Doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã bị tách, bị hợp nhất, bị sáp nhập có trách nhiệm hoàn thành nghĩa vụ nộp thuế và các nghĩa vụ có liên quan đến hồ sơ thuế trước khi tách, hợp nhất, sáp nhập. Trường hợp chưa hoàn thành nghĩa vụ nộp thuế thì doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã bị tách và doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã được tách; doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã hợp nhất; doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã nhận sáp nhập có trách nhiệm kế thừa quyền lợi và hoàn thành nghĩa vụ nộp thuế;\nc) Doanh nghiệp được chuyển đổi loại hình doanh nghiệp có trách nhiệm hoàn thành nghĩa vụ nộp thuế và các nghĩa vụ có liên quan đến hồ sơ thuế trước khi chuyển đổi. Trường hợp chưa hoàn thành nghĩa vụ nộp thuế thì doanh nghiệp sau chuyển đổi có trách nhiệm kế thừa quyền lợi và hoàn thành nghĩa vụ nộp thuế;\nd) Việc tổ chức lại doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã không làm thay đổi thời hạn nộp thuế và khoản thu khác của doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã được tổ chức lại. Trường hợp doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã được tổ chức lại hoặc các doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã thành lập mới không nộp thuế và khoản thu khác đầy đủ theo thời hạn nộp thuế và khoản thu khác đã quy định thì bị xử phạt theo quy định của pháp luật.\n3. Hoàn thành nghĩa vụ nộp thuế trong trường hợp người nộp thuế là người đã chết, người bị Tòa án tuyên bố là đã chết, mất tích hoặc mất năng lực hành vi dân sự:\na) Người được thừa kế hoặc người được giao quản lý di sản thực hiện hoàn thành nghĩa vụ nộp thuế của người đã chết, người bị Tòa án tuyên bố là đã chết trong phần di sản của người đã chết, người bị Tòa án tuyên bố là đã chết để lại hoặc phần tài sản người thừa kế được chia tại thời điểm nhận thừa kế. Trong trường hợp không có người thừa kế hoặc tất cả những người thừa kế từ chối nhận di sản thừa kế thì việc hoàn thành nghĩa vụ nộp thuế của người đã chết, người bị Tòa án tuyên bố là đã chết thực hiện theo quy định của pháp luật về dân sự;\nb) Người quản lý tài sản của người mất năng lực hành vi dân sự thực hiện hoàn thành nghĩa vụ nộp thuế của người bị Tòa án tuyên bố mất năng lực hành vi dân sự trong phần tài sản của người đó;\nc) Trường hợp Tòa án ra quyết định hủy bỏ quyết định tuyên bố một người là đã chết hoặc mất năng lực hành vi dân sự thì số tiền thuế nợ đã xóa theo quy định tại Điều 21 của Luật này được phục hồi lại, nhưng không bị tính tiền chậm nộp cho thời gian bị tuyên bố là đã chết hoặc mất năng lực hành vi dân sự;\nd) Người quản lý tài sản của người bị tuyên bố mất tích thực hiện hoàn thành nghĩa vụ nộp thuế của người bị Tòa án tuyên bố mất tích bằng tài sản của người đó theo quyết định của Tòa án.\n4. Người nộp thuế có trách nhiệm hoàn thành nghĩa vụ nộp thuế trong trường hợp thay đổi địa chỉ trụ sở dẫn đến thay đổi cơ quan thuế quản lý, trừ trường hợp do thay đổi địa giới hành chính theo quy định của pháp luật.\n5. Các trường hợp phải hoàn thành nghĩa vụ nộp thuế trước khi xuất cảnh bao gồm:\na) Cá nhân kinh doanh, chủ hộ kinh doanh, cá nhân là chủ sở hữu hưởng lợi của doanh nghiệp, cá nhân là người đại diện theo pháp luật của doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã thuộc trường hợp bị cưỡng chế thi hành quyết định hành chính về quản lý thuế chưa hoàn thành nghĩa vụ nộp thuế;\nb) Cá nhân kinh doanh, chủ hộ kinh doanh, cá nhân là chủ sở hữu hưởng lợi của doanh nghiệp, cá nhân là người đại diện theo pháp luật của doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã không còn hoạt động tại địa chỉ đã đăng ký chưa hoàn thành nghĩa vụ nộp thuế;\nc) Cá nhân là người Việt Nam xuất cảnh để định cư ở nước ngoài, người Việt Nam định cư ở nước ngoài, người nước ngoài chưa hoàn thành nghĩa vụ nộp thuế.\nChính phủ quy định số tiền thuế nợ và thời gian nợ theo ngưỡng để áp dụng biện pháp tạm hoãn xuất cảnh theo quy định của pháp luật về xuất cảnh, nhập cảnh.\n6. Hoàn thành nghĩa vụ nộp thuế trong trường hợp chuyển nhượng dự án đầu tư, chuyển nhượng vốn:\na) Tổ chức được thành lập theo quy định của pháp luật Việt Nam, cá nhân cư trú tại Việt Nam thực hiện chuyển nhượng dự án đầu tư, chuyển nhượng vốn có trách nhiệm hoàn thành nghĩa vụ nộp thuế phát sinh từ hoạt động chuyển nhượng dự án đầu tư, chuyển nhượng vốn theo quy định của pháp luật về thuế;\nb) Tổ chức được thành lập theo quy định của pháp luật nước ngoài, cá nhân nước ngoài không cư trú tại Việt Nam chuyển nhượng dự án đầu tư, chuyển nhượng vốn trực tiếp hoặc gián tiếp cho tổ chức được thành lập theo quy định của pháp luật Việt Nam, cá nhân cư trú tại Việt Nam thì bên nhận chuyển nhượng có trách nhiệm xác định, kê khai, khấu trừ và nộp thay số thuế phải nộp của bên chuyển nhượng. Trường hợp cả bên chuyển nhượng và bên nhận chuyển nhượng đều là tổ chức được thành lập theo quy định của pháp luật nước ngoài, cá nhân nước ngoài không cư trú tại Việt Nam thì tổ chức được thành lập theo quy định của pháp luật Việt Nam nơi bên chuyển nhượng vốn đầu tư trực tiếp hoặc gián tiếp có trách nhiệm kê khai và nộp thay số thuế phải nộp của bên chuyển nhượng theo quy định của pháp luật về thuế.\n7. Chính phủ quy định chi tiết Điều này.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Hoàn thành nghĩa vụ nộp thuế trong trường hợp giải thể, phá sản, chấm dứt hoạt động, không hoạt động tại địa chỉ đã đăng ký:\na) Việc hoàn thành nghĩa vụ nộp thuế trong trường hợp doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã giải thể được thực hiện theo quy định của pháp luật về doanh nghiệp, pháp luật về các tổ chức tín dụng, pháp luật về kinh doanh bảo hiểm, pháp luật về hợp tác xã và quy định khác của pháp luật có liên quan;\nb) Việc hoàn thành nghĩa vụ nộp thuế trong trường hợp doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã phá sản được thực hiện theo quy định của pháp luật về phục hồi, phá sản;\nc) Doanh nghiệp tư nhân, công ty trách nhiệm hữu hạn một thành viên, công ty hợp danh chấm dứt hoạt động, không hoạt động tại địa chỉ đã đăng ký chưa hoàn thành nghĩa vụ nộp thuế thì chủ sở hữu doanh nghiệp tư nhân, chủ sở hữu công ty trách nhiệm hữu hạn một thành viên, thành viên hợp danh hoàn thành nghĩa vụ nộp thuế theo quy định của pháp luật về doanh nghiệp; công ty trách nhiệm hữu hạn hai thành viên trở lên, công ty cổ phần chấm dứt hoạt động, không hoạt động tại địa chỉ đã đăng ký chưa hoàn thành nghĩa vụ nộp thuế thì cổ đông góp vốn, thành viên góp vốn chịu trách nhiệm hoàn thành nghĩa vụ nộp thuế theo quy định của pháp luật về doanh nghiệp;\nd) Hộ kinh doanh, cá nhân kinh doanh chấm dứt hoạt động, không hoạt động tại địa chỉ đã đăng ký sản xuất, kinh doanh chưa hoàn thành nghĩa vụ nộp thuế thì phần tiền thuế nợ còn lại do chủ hộ kinh doanh, cá nhân chịu trách nhiệm hoàn thành nghĩa vụ nộp thuế;\nđ) Người nộp thuế có đơn vị phụ thuộc chấm dứt hoạt động, không hoạt động tại địa chỉ đã đăng ký mà chưa hoàn thành nghĩa vụ nộp thuế thì chịu trách nhiệm hoàn thành nghĩa vụ nộp thuế của đơn vị phụ thuộc;\ne) Chủ sở hữu doanh nghiệp tư nhân, chủ sở hữu công ty trách nhiệm hữu hạn một thành viên, thành viên hợp danh, chủ hộ kinh doanh, cá nhân kinh doanh chịu trách nhiệm hoàn thành nghĩa vụ nộp thuế và các nghĩa vụ có liên quan đến hồ sơ thuế của doanh nghiệp tư nhân, công ty trách nhiệm hữu hạn một thành viên, công ty hợp danh, hộ kinh doanh, cá nhân kinh doanh không hoạt động tại địa chỉ đã đăng ký."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Hoàn thành nghĩa vụ nộp thuế và các nghĩa vụ có liên quan đến hồ sơ thuế trong trường hợp tổ chức lại doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã:\na) Doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã bị chia có trách nhiệm hoàn thành nghĩa vụ nộp thuế và các nghĩa vụ có liên quan đến hồ sơ thuế trước khi thực hiện chia doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã. Trường hợp chưa hoàn thành nghĩa vụ nộp thuế thì các doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã mới được thành lập từ doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã bị chia có trách nhiệm kế thừa quyền lợi và hoàn thành nghĩa vụ nộp thuế;\nb) Doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã bị tách, bị hợp nhất, bị sáp nhập có trách nhiệm hoàn thành nghĩa vụ nộp thuế và các nghĩa vụ có liên quan đến hồ sơ thuế trước khi tách, hợp nhất, sáp nhập. Trường hợp chưa hoàn thành nghĩa vụ nộp thuế thì doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã bị tách và doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã được tách; doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã hợp nhất; doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã nhận sáp nhập có trách nhiệm kế thừa quyền lợi và hoàn thành nghĩa vụ nộp thuế;\nc) Doanh nghiệp được chuyển đổi loại hình doanh nghiệp có trách nhiệm hoàn thành nghĩa vụ nộp thuế và các nghĩa vụ có liên quan đến hồ sơ thuế trước khi chuyển đổi. Trường hợp chưa hoàn thành nghĩa vụ nộp thuế thì doanh nghiệp sau chuyển đổi có trách nhiệm kế thừa quyền lợi và hoàn thành nghĩa vụ nộp thuế;\nd) Việc tổ chức lại doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã không làm thay đổi thời hạn nộp thuế và khoản thu khác của doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã được tổ chức lại. Trường hợp doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã được tổ chức lại hoặc các doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã thành lập mới không nộp thuế và khoản thu khác đầy đủ theo thời hạn nộp thuế và khoản thu khác đã quy định thì bị xử phạt theo quy định của pháp luật."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Hoàn thành nghĩa vụ nộp thuế trong trường hợp người nộp thuế là người đã chết, người bị Tòa án tuyên bố là đã chết, mất tích hoặc mất năng lực hành vi dân sự:\na) Người được thừa kế hoặc người được giao quản lý di sản thực hiện hoàn thành nghĩa vụ nộp thuế của người đã chết, người bị Tòa án tuyên bố là đã chết trong phần di sản của người đã chết, người bị Tòa án tuyên bố là đã chết để lại hoặc phần tài sản người thừa kế được chia tại thời điểm nhận thừa kế. Trong trường hợp không có người thừa kế hoặc tất cả những người thừa kế từ chối nhận di sản thừa kế thì việc hoàn thành nghĩa vụ nộp thuế của người đã chết, người bị Tòa án tuyên bố là đã chết thực hiện theo quy định của pháp luật về dân sự;\nb) Người quản lý tài sản của người mất năng lực hành vi dân sự thực hiện hoàn thành nghĩa vụ nộp thuế của người bị Tòa án tuyên bố mất năng lực hành vi dân sự trong phần tài sản của người đó;\nc) Trường hợp Tòa án ra quyết định hủy bỏ quyết định tuyên bố một người là đã chết hoặc mất năng lực hành vi dân sự thì số tiền thuế nợ đã xóa theo quy định tại Điều 21 của Luật này được phục hồi lại, nhưng không bị tính tiền chậm nộp cho thời gian bị tuyên bố là đã chết hoặc mất năng lực hành vi dân sự;\nd) Người quản lý tài sản của người bị tuyên bố mất tích thực hiện hoàn thành nghĩa vụ nộp thuế của người bị Tòa án tuyên bố mất tích bằng tài sản của người đó theo quyết định của Tòa án."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Người nộp thuế có trách nhiệm hoàn thành nghĩa vụ nộp thuế trong trường hợp thay đổi địa chỉ trụ sở dẫn đến thay đổi cơ quan thuế quản lý, trừ trường hợp do thay đổi địa giới hành chính theo quy định của pháp luật."
+        },
+        {
+          "clause_number": "Khoản 5",
+          "text": "5. Các trường hợp phải hoàn thành nghĩa vụ nộp thuế trước khi xuất cảnh bao gồm:\na) Cá nhân kinh doanh, chủ hộ kinh doanh, cá nhân là chủ sở hữu hưởng lợi của doanh nghiệp, cá nhân là người đại diện theo pháp luật của doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã thuộc trường hợp bị cưỡng chế thi hành quyết định hành chính về quản lý thuế chưa hoàn thành nghĩa vụ nộp thuế;\nb) Cá nhân kinh doanh, chủ hộ kinh doanh, cá nhân là chủ sở hữu hưởng lợi của doanh nghiệp, cá nhân là người đại diện theo pháp luật của doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã không còn hoạt động tại địa chỉ đã đăng ký chưa hoàn thành nghĩa vụ nộp thuế;\nc) Cá nhân là người Việt Nam xuất cảnh để định cư ở nước ngoài, người Việt Nam định cư ở nước ngoài, người nước ngoài chưa hoàn thành nghĩa vụ nộp thuế.\nChính phủ quy định số tiền thuế nợ và thời gian nợ theo ngưỡng để áp dụng biện pháp tạm hoãn xuất cảnh theo quy định của pháp luật về xuất cảnh, nhập cảnh."
+        },
+        {
+          "clause_number": "Khoản 6",
+          "text": "6. Hoàn thành nghĩa vụ nộp thuế trong trường hợp chuyển nhượng dự án đầu tư, chuyển nhượng vốn:\na) Tổ chức được thành lập theo quy định của pháp luật Việt Nam, cá nhân cư trú tại Việt Nam thực hiện chuyển nhượng dự án đầu tư, chuyển nhượng vốn có trách nhiệm hoàn thành nghĩa vụ nộp thuế phát sinh từ hoạt động chuyển nhượng dự án đầu tư, chuyển nhượng vốn theo quy định của pháp luật về thuế;\nb) Tổ chức được thành lập theo quy định của pháp luật nước ngoài, cá nhân nước ngoài không cư trú tại Việt Nam chuyển nhượng dự án đầu tư, chuyển nhượng vốn trực tiếp hoặc gián tiếp cho tổ chức được thành lập theo quy định của pháp luật Việt Nam, cá nhân cư trú tại Việt Nam thì bên nhận chuyển nhượng có trách nhiệm xác định, kê khai, khấu trừ và nộp thay số thuế phải nộp của bên chuyển nhượng. Trường hợp cả bên chuyển nhượng và bên nhận chuyển nhượng đều là tổ chức được thành lập theo quy định của pháp luật nước ngoài, cá nhân nước ngoài không cư trú tại Việt Nam thì tổ chức được thành lập theo quy định của pháp luật Việt Nam nơi bên chuyển nhượng vốn đầu tư trực tiếp hoặc gián tiếp có trách nhiệm kê khai và nộp thay số thuế phải nộp của bên chuyển nhượng theo quy định của pháp luật về thuế."
+        },
+        {
+          "clause_number": "Khoản 7",
+          "text": "7. Chính phủ quy định chi tiết Điều này."
+        }
+      ],
+      "char_count": 7945
+    },
+    {
+      "article_number": "Điều 18",
+      "article_title": "Hoàn thuế, khoản thu khác, tiền chậm nộp, tiền phạt",
+      "chapter": "Chương II",
+      "chapter_title": "CÁC CHỨC NĂNG QUẢN LÝ THUẾ",
+      "section": "Mục 4",
+      "section_title": "HOÀN THUẾ, KHOẢN THU KHÁC, TIỀN CHẬM NỘP, TIỀN PHẠT; MIỄN THUẾ, KHOẢN THU KHÁC; GIẢM THUẾ, KHOẢN THU KHÁC; KHÔNG THU THUẾ; KHÔNG CHỊU THUẾ",
+      "priority": "support",
+      "topics": [
+        "hoan_thue"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 18. Hoàn thuế, khoản thu khác, tiền chậm nộp, tiền phạt\n1. Các trường hợp hoàn thuế, khoản thu khác, tiền chậm nộp, tiền phạt:\na) Hoàn thuế đối với tổ chức, cá nhân thuộc trường hợp hoàn thuế theo quy định của pháp luật về thuế;\nb) Hoàn trả tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa đối với tổ chức, cá nhân thuộc trường hợp hoàn trả theo quy định tại Điều 15 của Luật này;\nc) Hoàn trả cho cá nhân thuộc trường hợp hoàn thuế, khoản thu khác, tiền chậm nộp, tiền phạt theo quy định tại điểm a và điểm b khoản này là người đã chết, người bị Tòa án tuyên bố là đã chết, mất tích hoặc mất năng lực hành vi dân sự thì người được thừa kế hoặc người được Tòa án giao quản lý tài sản của người đã chết, người bị tuyên bố là đã chết, mất tích, mất năng lực hành vi dân sự được nhận tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt được hoàn theo quy định của pháp luật về dân sự.\n2. Người nộp thuế thuộc trường hợp được hoàn thuế, khoản thu khác, tiền chậm nộp, tiền phạt theo quy định tại khoản 1 Điều này (sau đây gọi là hoàn thuế) lập và gửi hồ sơ hoàn thuế cho cơ quan quản lý thuế có thẩm quyền.\n3. Cơ quan quản lý thuế phân loại hồ sơ hoàn thuế hoặc số tiền hoàn thuế để hoàn thuế trước cho người nộp thuế hoặc kiểm tra trước hoàn thuế. Quy định tại khoản này không áp dụng đối với trường hợp xử lý tiền thuế, tiền chậm nộp, tiền phạt nộp thừa của hàng hóa xuất khẩu, nhập khẩu.\n4. Cơ quan thuế triển khai việc hoàn thuế tự động trên cơ sở dữ liệu, tiêu chí quản lý rủi ro, quy trình xử lý tự động và bảo đảm an toàn thông tin. Cơ quan thuế có trách nhiệm triển khai việc hoàn thuế tự động theo từng giai đoạn, phù hợp với điều kiện thực tế, điều kiện về hạ tầng và ứng dụng công nghệ thông tin.\n5. Thẩm quyền quyết định hoàn thuế, thu hồi hoàn thuế:\na) Thủ trưởng cơ quan quản lý thuế quyết định việc hoàn thuế, trừ trường hợp quy định tại điểm b khoản này;\nb) Cơ quan thuế quyết định việc hoàn thuế đối với trường hợp hoàn thuế tự động quy định tại khoản 4 Điều này;\nc) Thủ trưởng cơ quan quản lý thuế quyết định việc thu hồi hoàn thuế đối với trường hợp đã hoàn thuế quy định tại khoản 1 và khoản 4 Điều này.\n6. Chính phủ quy định chi tiết khoản 1 Điều này và các nội dung sau: trường hợp không hoàn thuế; trường hợp hoàn thuế trước cho người nộp thuế; trường hợp kiểm tra trước hoàn thuế; thời hạn tiếp nhận, giải quyết và phản hồi thông tin hồ sơ hoàn thuế của cơ quan quản lý thuế.\n7. Bộ trưởng Bộ Tài chính quy định chi tiết các khoản 2, 3, 4 và 5 Điều này và các nội dung sau: trình tự, thủ tục hoàn thuế; trình tự, thủ tục thu hồi hoàn thuế; trách nhiệm tiếp nhận, giải quyết và phản hồi thông tin hồ sơ hoàn thuế của cơ quan quản lý thuế; bù trừ nợ qua hoàn thuế.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Các trường hợp hoàn thuế, khoản thu khác, tiền chậm nộp, tiền phạt:\na) Hoàn thuế đối với tổ chức, cá nhân thuộc trường hợp hoàn thuế theo quy định của pháp luật về thuế;\nb) Hoàn trả tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt nộp thừa đối với tổ chức, cá nhân thuộc trường hợp hoàn trả theo quy định tại Điều 15 của Luật này;\nc) Hoàn trả cho cá nhân thuộc trường hợp hoàn thuế, khoản thu khác, tiền chậm nộp, tiền phạt theo quy định tại điểm a và điểm b khoản này là người đã chết, người bị Tòa án tuyên bố là đã chết, mất tích hoặc mất năng lực hành vi dân sự thì người được thừa kế hoặc người được Tòa án giao quản lý tài sản của người đã chết, người bị tuyên bố là đã chết, mất tích, mất năng lực hành vi dân sự được nhận tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt được hoàn theo quy định của pháp luật về dân sự."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Người nộp thuế thuộc trường hợp được hoàn thuế, khoản thu khác, tiền chậm nộp, tiền phạt theo quy định tại khoản 1 Điều này (sau đây gọi là hoàn thuế) lập và gửi hồ sơ hoàn thuế cho cơ quan quản lý thuế có thẩm quyền."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Cơ quan quản lý thuế phân loại hồ sơ hoàn thuế hoặc số tiền hoàn thuế để hoàn thuế trước cho người nộp thuế hoặc kiểm tra trước hoàn thuế. Quy định tại khoản này không áp dụng đối với trường hợp xử lý tiền thuế, tiền chậm nộp, tiền phạt nộp thừa của hàng hóa xuất khẩu, nhập khẩu."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Cơ quan thuế triển khai việc hoàn thuế tự động trên cơ sở dữ liệu, tiêu chí quản lý rủi ro, quy trình xử lý tự động và bảo đảm an toàn thông tin. Cơ quan thuế có trách nhiệm triển khai việc hoàn thuế tự động theo từng giai đoạn, phù hợp với điều kiện thực tế, điều kiện về hạ tầng và ứng dụng công nghệ thông tin."
+        },
+        {
+          "clause_number": "Khoản 5",
+          "text": "5. Thẩm quyền quyết định hoàn thuế, thu hồi hoàn thuế:\na) Thủ trưởng cơ quan quản lý thuế quyết định việc hoàn thuế, trừ trường hợp quy định tại điểm b khoản này;\nb) Cơ quan thuế quyết định việc hoàn thuế đối với trường hợp hoàn thuế tự động quy định tại khoản 4 Điều này;\nc) Thủ trưởng cơ quan quản lý thuế quyết định việc thu hồi hoàn thuế đối với trường hợp đã hoàn thuế quy định tại khoản 1 và khoản 4 Điều này."
+        },
+        {
+          "clause_number": "Khoản 6",
+          "text": "6. Chính phủ quy định chi tiết khoản 1 Điều này và các nội dung sau: trường hợp không hoàn thuế; trường hợp hoàn thuế trước cho người nộp thuế; trường hợp kiểm tra trước hoàn thuế; thời hạn tiếp nhận, giải quyết và phản hồi thông tin hồ sơ hoàn thuế của cơ quan quản lý thuế."
+        },
+        {
+          "clause_number": "Khoản 7",
+          "text": "7. Bộ trưởng Bộ Tài chính quy định chi tiết các khoản 2, 3, 4 và 5 Điều này và các nội dung sau: trình tự, thủ tục hoàn thuế; trình tự, thủ tục thu hồi hoàn thuế; trách nhiệm tiếp nhận, giải quyết và phản hồi thông tin hồ sơ hoàn thuế của cơ quan quản lý thuế; bù trừ nợ qua hoàn thuế."
+        }
+      ],
+      "char_count": 2701
+    },
+    {
+      "article_number": "Điều 19",
+      "article_title": "Miễn thuế, khoản thu khác; giảm thuế, khoản thu khác; không thu thuế; không chịu thuế",
+      "chapter": "Chương II",
+      "chapter_title": "CÁC CHỨC NĂNG QUẢN LÝ THUẾ",
+      "section": "Mục 4",
+      "section_title": "HOÀN THUẾ, KHOẢN THU KHÁC, TIỀN CHẬM NỘP, TIỀN PHẠT; MIỄN THUẾ, KHOẢN THU KHÁC; GIẢM THUẾ, KHOẢN THU KHÁC; KHÔNG THU THUẾ; KHÔNG CHỊU THUẾ",
+      "priority": "support",
+      "topics": [
+        "mien_thue",
+        "giam_thue"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 19. Miễn thuế, khoản thu khác; giảm thuế, khoản thu khác; không thu thuế; không chịu thuế\n1. Các trường hợp miễn thuế, khoản thu khác; giảm thuế, khoản thu khác; không thu thuế; không chịu thuế:\na) Miễn thuế, khoản thu khác; giảm thuế, khoản thu khác; không thu thuế; không chịu thuế đối với tổ chức, cá nhân theo quy định của pháp luật về thuế, pháp luật về phí và lệ phí;\nb) Miễn thuế sử dụng đất phi nông nghiệp đối với hộ gia đình, cá nhân có số tiền thuế phải nộp hằng năm theo mức quy định của Chính phủ; miễn thuế thu nhập cá nhân đối với cá nhân có số tiền thuế phát sinh phải nộp sau quyết toán thuế thu nhập cá nhân từ tiền lương, tiền công hằng năm và các loại thuế khác theo mức quy định của Chính phủ.\n2. Người nộp thuế thuộc trường hợp được miễn thuế, khoản thu khác, giảm thuế, khoản thu khác theo quy định tại khoản 1 Điều này (sau đây gọi là miễn thuế, giảm thuế), không thu thuế, không chịu thuế lập và gửi hồ sơ cho cơ quan quản lý thuế có thẩm quyền.\n3. Cơ quan thuế triển khai việc miễn thuế, giảm thuế tự động cho người nộp thuế trên cơ sở dữ liệu, tiêu chí quản lý rủi ro, quy trình xử lý tự động và bảo đảm an toàn thông tin. Cơ quan thuế có trách nhiệm triển khai việc miễn thuế, giảm thuế tự động theo từng giai đoạn, phù hợp với điều kiện thực tế, điều kiện về hạ tầng và ứng dụng công nghệ thông tin.\n4. Thẩm quyền quyết định miễn thuế, giảm thuế, không thu thuế, không chịu thuế:\na) Thủ trưởng cơ quan quản lý thuế quyết định việc miễn thuế, giảm thuế, không thu thuế, không chịu thuế, trừ trường hợp quy định tại điểm b khoản này;\nb) Cơ quan thuế quyết định việc miễn thuế, giảm thuế đối với trường hợp miễn thuế, giảm thuế tự động quy định tại khoản 3 Điều này;\nc) Thủ trưởng cơ quan quản lý thuế quyết định việc thu hồi tiền miễn thuế, thu hồi tiền giảm thuế đối với trường hợp đã miễn thuế, giảm thuế quy định tại khoản 1 và khoản 3 Điều này.\n5. Chính phủ quy định chi tiết khoản 1 Điều này và các nội dung sau: thời hạn tiếp nhận, giải quyết hồ sơ miễn thuế, giảm thuế, không thu thuế, không chịu thuế.\n6. Bộ trưởng Bộ Tài chính quy định chi tiết các khoản 2, 3, 4 Điều này và các nội dung sau: hồ sơ miễn thuế, giảm thuế, không thu thuế, không chịu thuế; trách nhiệm tiếp nhận, giải quyết và phản hồi thông tin hồ sơ miễn thuế, giảm thuế, không thu thuế của cơ quan quản lý thuế; trình tự, thủ tục giải quyết miễn thuế, giảm thuế, không thu thuế, thu hồi tiền miễn thuế, thu hồi tiền giảm thuế.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Các trường hợp miễn thuế, khoản thu khác; giảm thuế, khoản thu khác; không thu thuế; không chịu thuế:\na) Miễn thuế, khoản thu khác; giảm thuế, khoản thu khác; không thu thuế; không chịu thuế đối với tổ chức, cá nhân theo quy định của pháp luật về thuế, pháp luật về phí và lệ phí;\nb) Miễn thuế sử dụng đất phi nông nghiệp đối với hộ gia đình, cá nhân có số tiền thuế phải nộp hằng năm theo mức quy định của Chính phủ; miễn thuế thu nhập cá nhân đối với cá nhân có số tiền thuế phát sinh phải nộp sau quyết toán thuế thu nhập cá nhân từ tiền lương, tiền công hằng năm và các loại thuế khác theo mức quy định của Chính phủ."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Người nộp thuế thuộc trường hợp được miễn thuế, khoản thu khác, giảm thuế, khoản thu khác theo quy định tại khoản 1 Điều này (sau đây gọi là miễn thuế, giảm thuế), không thu thuế, không chịu thuế lập và gửi hồ sơ cho cơ quan quản lý thuế có thẩm quyền."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Cơ quan thuế triển khai việc miễn thuế, giảm thuế tự động cho người nộp thuế trên cơ sở dữ liệu, tiêu chí quản lý rủi ro, quy trình xử lý tự động và bảo đảm an toàn thông tin. Cơ quan thuế có trách nhiệm triển khai việc miễn thuế, giảm thuế tự động theo từng giai đoạn, phù hợp với điều kiện thực tế, điều kiện về hạ tầng và ứng dụng công nghệ thông tin."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Thẩm quyền quyết định miễn thuế, giảm thuế, không thu thuế, không chịu thuế:\na) Thủ trưởng cơ quan quản lý thuế quyết định việc miễn thuế, giảm thuế, không thu thuế, không chịu thuế, trừ trường hợp quy định tại điểm b khoản này;\nb) Cơ quan thuế quyết định việc miễn thuế, giảm thuế đối với trường hợp miễn thuế, giảm thuế tự động quy định tại khoản 3 Điều này;\nc) Thủ trưởng cơ quan quản lý thuế quyết định việc thu hồi tiền miễn thuế, thu hồi tiền giảm thuế đối với trường hợp đã miễn thuế, giảm thuế quy định tại khoản 1 và khoản 3 Điều này."
+        },
+        {
+          "clause_number": "Khoản 5",
+          "text": "5. Chính phủ quy định chi tiết khoản 1 Điều này và các nội dung sau: thời hạn tiếp nhận, giải quyết hồ sơ miễn thuế, giảm thuế, không thu thuế, không chịu thuế."
+        },
+        {
+          "clause_number": "Khoản 6",
+          "text": "6. Bộ trưởng Bộ Tài chính quy định chi tiết các khoản 2, 3, 4 Điều này và các nội dung sau: hồ sơ miễn thuế, giảm thuế, không thu thuế, không chịu thuế; trách nhiệm tiếp nhận, giải quyết và phản hồi thông tin hồ sơ miễn thuế, giảm thuế, không thu thuế của cơ quan quản lý thuế; trình tự, thủ tục giải quyết miễn thuế, giảm thuế, không thu thuế, thu hồi tiền miễn thuế, thu hồi tiền giảm thuế."
+        }
+      ],
+      "char_count": 2434
+    },
+    {
+      "article_number": "Điều 26",
+      "article_title": "Hóa đơn điện tử",
+      "chapter": "Chương III",
+      "chapter_title": "HÓA ĐƠN ĐIỆN TỬ, CHỨNG TỪ ĐIỆN TỬ",
+      "priority": "support",
+      "topics": [
+        "hoa_don"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 26. Hóa đơn điện tử\n1. Hóa đơn điện tử là hóa đơn ở dạng dữ liệu điện tử do tổ chức, hộ kinh doanh, cá nhân kinh doanh bán hàng hóa, cung cấp dịch vụ lập để ghi nhận thông tin bán hàng hóa, cung cấp dịch vụ theo quy định của pháp luật về thuế và pháp luật về kế toán.\n2. Hóa đơn điện tử gồm hóa đơn điện tử có mã của cơ quan thuế, hóa đơn điện tử không có mã của cơ quan thuế, hóa đơn điện tử khởi tạo từ máy tính tiền có kết nối dữ liệu với cơ quan thuế.\n3. Đối tượng sử dụng hóa đơn điện tử:\na) Người nộp thuế sử dụng hóa đơn điện tử có mã của cơ quan thuế, hóa đơn điện tử không có mã của cơ quan thuế, hóa đơn điện tử khởi tạo từ máy tính tiền có kết nối dữ liệu với cơ quan thuế theo quy định của Chính phủ;\nb) Hộ kinh doanh, cá nhân kinh doanh không thuộc trường hợp sử dụng hóa đơn điện tử theo quy định của Chính phủ và doanh nghiệp, tổ chức kinh tế, tổ chức có nhu cầu sử dụng hóa đơn điện tử phải khai và nộp thuế trước khi được cơ quan thuế cấp hóa đơn điện tử có mã cho từng lần phát sinh giao dịch bán hàng hóa, cung cấp dịch vụ.\n4. Dịch vụ về hóa đơn điện tử gồm dịch vụ cung cấp giải pháp lập, truyền, lưu trữ hóa đơn điện tử có mã hoặc không có mã, hóa đơn điện tử khởi tạo từ máy tính tiền có kết nối dữ liệu với cơ quan thuế. Tổ chức cung cấp dịch vụ hóa đơn điện tử phải đáp ứng điều kiện kỹ thuật, nhân sự, bảo đảm an toàn thông tin, bảo mật dữ liệu theo quy định của Bộ trưởng Bộ Tài chính và có trách nhiệm phối hợp với cơ quan thuế trong việc trao đổi, cung cấp thông tin phục vụ công tác quản lý thuế.\n5. Nguyên tắc, quyền và trách nhiệm lập, quản lý, sử dụng hóa đơn điện tử:\na) Tổ chức, hộ kinh doanh, cá nhân kinh doanh phải lập hóa đơn điện tử khi bán hàng hóa, cung cấp dịch vụ để giao cho người mua theo định dạng chuẩn dữ liệu và phải ghi đầy đủ nội dung theo quy định của pháp luật về thuế và pháp luật về kế toán, bảo đảm phản ánh đầy đủ, trung thực nội dung nghiệp vụ kinh tế phát sinh và chịu trách nhiệm trước pháp luật về tính chính xác của hóa đơn đã lập, trừ trường hợp không phải sử dụng hóa đơn điện tử theo quy định của Chính phủ;\nb) Việc đăng ký, quản lý, sử dụng hóa đơn điện tử phải tuân thủ quy định của pháp luật về giao dịch điện tử, pháp luật về kế toán và pháp luật về thuế;\nc) Thời điểm lập hóa đơn điện tử thực hiện theo quy định của Chính phủ;\nd) Người nộp thuế có trách nhiệm triển khai hệ thống hạ tầng kỹ thuật đáp ứng yêu cầu kết nối, lưu trữ, bảo mật và truy xuất hóa đơn điện tử theo đúng định dạng chuẩn và quy định của pháp luật;\nđ) Dữ liệu hóa đơn điện tử được quản lý tập trung, thống nhất để xây dựng cơ sở dữ liệu về hóa đơn; được kết nối, chia sẻ với các cơ quan, tổ chức có liên quan nhằm phục vụ công tác quản lý nhà nước và bảo vệ quyền lợi người mua.\nCơ quan thuế có trách nhiệm tổ chức, xây dựng, quản lý và vận hành hệ thống dữ liệu hóa đơn điện tử. Căn cứ kết quả phân tích rủi ro, cơ quan thuế áp dụng các biện pháp quản lý phù hợp, bao gồm cả việc ngừng, tạm ngừng sử dụng hóa đơn điện tử đối với các trường hợp có rủi ro cao về thuế và hóa đơn;\ne) Tổ chức cung cấp dịch vụ hóa đơn điện tử có trách nhiệm xây dựng cơ chế kiểm tra, phát hiện, cảnh báo trong sử dụng hóa đơn điện tử và cung cấp thông tin cho cơ quan thuế;\ng) Người mua có quyền và trách nhiệm yêu cầu người bán cung cấp hóa đơn điện tử khi mua hàng hóa, dịch vụ; được hưởng các biện pháp khuyến khích theo quy định của pháp luật.\n6. Chính phủ quy định các nội dung sau: loại hóa đơn điện tử; đối tượng sử dụng; nội dung, thời điểm lập hóa đơn điện tử; trường hợp không phải sử dụng hóa đơn điện tử; trường hợp sử dụng hóa đơn điện tử được miễn phí dịch vụ; nhiệm vụ, quyền hạn, trách nhiệm của tổ chức, cá nhân trong việc quản lý, sử dụng hóa đơn điện tử.\n7. Bộ trưởng Bộ Tài chính quy định các nội dung sau: đăng ký sử dụng hóa đơn điện tử; định dạng hóa đơn điện tử; ủy nhiệm lập hóa đơn điện tử; xử lý hóa đơn điện tử đã lập; ký hiệu mẫu, ký hiệu và mẫu hóa đơn điện tử tham khảo; chuyển đổi áp dụng hóa đơn điện tử; tiêu chí xác định người nộp thuế có rủi ro cao trong đăng ký sử dụng hóa đơn điện tử; các trường hợp ngừng, tạm ngừng sử dụng hóa đơn điện tử; biện pháp khuyến khích người mua lấy hóa đơn khi mua hàng hóa, dịch vụ và thực hiện khen thưởng người tiêu dùng tố giác người bán không lập và giao hóa đơn điện tử từ nguồn kinh phí do ngân sách nhà nước bảo đảm trong dự toán chi thường xuyên hằng năm theo quy định của pháp luật.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Hóa đơn điện tử là hóa đơn ở dạng dữ liệu điện tử do tổ chức, hộ kinh doanh, cá nhân kinh doanh bán hàng hóa, cung cấp dịch vụ lập để ghi nhận thông tin bán hàng hóa, cung cấp dịch vụ theo quy định của pháp luật về thuế và pháp luật về kế toán."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Hóa đơn điện tử gồm hóa đơn điện tử có mã của cơ quan thuế, hóa đơn điện tử không có mã của cơ quan thuế, hóa đơn điện tử khởi tạo từ máy tính tiền có kết nối dữ liệu với cơ quan thuế."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Đối tượng sử dụng hóa đơn điện tử:\na) Người nộp thuế sử dụng hóa đơn điện tử có mã của cơ quan thuế, hóa đơn điện tử không có mã của cơ quan thuế, hóa đơn điện tử khởi tạo từ máy tính tiền có kết nối dữ liệu với cơ quan thuế theo quy định của Chính phủ;\nb) Hộ kinh doanh, cá nhân kinh doanh không thuộc trường hợp sử dụng hóa đơn điện tử theo quy định của Chính phủ và doanh nghiệp, tổ chức kinh tế, tổ chức có nhu cầu sử dụng hóa đơn điện tử phải khai và nộp thuế trước khi được cơ quan thuế cấp hóa đơn điện tử có mã cho từng lần phát sinh giao dịch bán hàng hóa, cung cấp dịch vụ."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Dịch vụ về hóa đơn điện tử gồm dịch vụ cung cấp giải pháp lập, truyền, lưu trữ hóa đơn điện tử có mã hoặc không có mã, hóa đơn điện tử khởi tạo từ máy tính tiền có kết nối dữ liệu với cơ quan thuế. Tổ chức cung cấp dịch vụ hóa đơn điện tử phải đáp ứng điều kiện kỹ thuật, nhân sự, bảo đảm an toàn thông tin, bảo mật dữ liệu theo quy định của Bộ trưởng Bộ Tài chính và có trách nhiệm phối hợp với cơ quan thuế trong việc trao đổi, cung cấp thông tin phục vụ công tác quản lý thuế."
+        },
+        {
+          "clause_number": "Khoản 5",
+          "text": "5. Nguyên tắc, quyền và trách nhiệm lập, quản lý, sử dụng hóa đơn điện tử:\na) Tổ chức, hộ kinh doanh, cá nhân kinh doanh phải lập hóa đơn điện tử khi bán hàng hóa, cung cấp dịch vụ để giao cho người mua theo định dạng chuẩn dữ liệu và phải ghi đầy đủ nội dung theo quy định của pháp luật về thuế và pháp luật về kế toán, bảo đảm phản ánh đầy đủ, trung thực nội dung nghiệp vụ kinh tế phát sinh và chịu trách nhiệm trước pháp luật về tính chính xác của hóa đơn đã lập, trừ trường hợp không phải sử dụng hóa đơn điện tử theo quy định của Chính phủ;\nb) Việc đăng ký, quản lý, sử dụng hóa đơn điện tử phải tuân thủ quy định của pháp luật về giao dịch điện tử, pháp luật về kế toán và pháp luật về thuế;\nc) Thời điểm lập hóa đơn điện tử thực hiện theo quy định của Chính phủ;\nd) Người nộp thuế có trách nhiệm triển khai hệ thống hạ tầng kỹ thuật đáp ứng yêu cầu kết nối, lưu trữ, bảo mật và truy xuất hóa đơn điện tử theo đúng định dạng chuẩn và quy định của pháp luật;\nđ) Dữ liệu hóa đơn điện tử được quản lý tập trung, thống nhất để xây dựng cơ sở dữ liệu về hóa đơn; được kết nối, chia sẻ với các cơ quan, tổ chức có liên quan nhằm phục vụ công tác quản lý nhà nước và bảo vệ quyền lợi người mua.\nCơ quan thuế có trách nhiệm tổ chức, xây dựng, quản lý và vận hành hệ thống dữ liệu hóa đơn điện tử. Căn cứ kết quả phân tích rủi ro, cơ quan thuế áp dụng các biện pháp quản lý phù hợp, bao gồm cả việc ngừng, tạm ngừng sử dụng hóa đơn điện tử đối với các trường hợp có rủi ro cao về thuế và hóa đơn;\ne) Tổ chức cung cấp dịch vụ hóa đơn điện tử có trách nhiệm xây dựng cơ chế kiểm tra, phát hiện, cảnh báo trong sử dụng hóa đơn điện tử và cung cấp thông tin cho cơ quan thuế;\ng) Người mua có quyền và trách nhiệm yêu cầu người bán cung cấp hóa đơn điện tử khi mua hàng hóa, dịch vụ; được hưởng các biện pháp khuyến khích theo quy định của pháp luật."
+        },
+        {
+          "clause_number": "Khoản 6",
+          "text": "6. Chính phủ quy định các nội dung sau: loại hóa đơn điện tử; đối tượng sử dụng; nội dung, thời điểm lập hóa đơn điện tử; trường hợp không phải sử dụng hóa đơn điện tử; trường hợp sử dụng hóa đơn điện tử được miễn phí dịch vụ; nhiệm vụ, quyền hạn, trách nhiệm của tổ chức, cá nhân trong việc quản lý, sử dụng hóa đơn điện tử."
+        },
+        {
+          "clause_number": "Khoản 7",
+          "text": "7. Bộ trưởng Bộ Tài chính quy định các nội dung sau: đăng ký sử dụng hóa đơn điện tử; định dạng hóa đơn điện tử; ủy nhiệm lập hóa đơn điện tử; xử lý hóa đơn điện tử đã lập; ký hiệu mẫu, ký hiệu và mẫu hóa đơn điện tử tham khảo; chuyển đổi áp dụng hóa đơn điện tử; tiêu chí xác định người nộp thuế có rủi ro cao trong đăng ký sử dụng hóa đơn điện tử; các trường hợp ngừng, tạm ngừng sử dụng hóa đơn điện tử; biện pháp khuyến khích người mua lấy hóa đơn khi mua hàng hóa, dịch vụ và thực hiện khen thưởng người tiêu dùng tố giác người bán không lập và giao hóa đơn điện tử từ nguồn kinh phí do ngân sách nhà nước bảo đảm trong dự toán chi thường xuyên hằng năm theo quy định của pháp luật."
+        }
+      ],
+      "char_count": 4388,
+      "effective_from": "2026-01-01"
+    },
+    {
+      "article_number": "Điều 27",
+      "article_title": "Chứng từ điện tử",
+      "chapter": "Chương III",
+      "chapter_title": "HÓA ĐƠN ĐIỆN TỬ, CHỨNG TỪ ĐIỆN TỬ",
+      "priority": "support",
+      "topics": [
+        "chung_tu"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 27. Chứng từ điện tử\n1. Chứng từ điện tử là chứng từ thu thuế, phí, lệ phí hoặc chứng từ khấu trừ thuế ở dạng dữ liệu điện tử do cơ quan quản lý thuế hoặc tổ chức có trách nhiệm khấu trừ thuế cấp cho người nộp thuế bằng phương tiện điện tử.\n2. Nguyên tắc lập, quản lý, sử dụng chứng từ điện tử:\na) Việc đăng ký, quản lý, sử dụng chứng từ điện tử phải tuân thủ quy định của pháp luật về giao dịch điện tử, pháp luật về kế toán và pháp luật về thuế;\nb) Tổ chức lập chứng từ điện tử phải phản ánh đầy đủ, trung thực giao dịch phát sinh và chịu trách nhiệm trước pháp luật về tính chính xác của chứng từ đã lập.\n3. Dịch vụ về chứng từ điện tử bao gồm dịch vụ cung cấp giải pháp lập, truyền, lưu trữ chứng từ điện tử. Tổ chức cung cấp dịch vụ phải đáp ứng điều kiện kỹ thuật, bảo đảm an toàn, bảo mật dữ liệu theo quy định của Bộ trưởng Bộ Tài chính.\n4. Chính phủ quy định chi tiết các nội dung sau: loại chứng từ điện tử; nội dung, thời điểm lập chứng từ điện tử; phương thức lập chứng từ điện tử, văn bản hành chính thuế điện tử; kết nối, truyền dữ liệu chứng từ điện tử; trường hợp sử dụng được miễn phí dịch vụ; nhiệm vụ, quyền hạn, trách nhiệm của tổ chức, cá nhân trong việc quản lý, sử dụng chứng từ điện tử.\n5. Bộ trưởng Bộ Tài chính quy định chi tiết các nội dung sau: việc đăng ký sử dụng chứng từ điện tử; định dạng chứng từ điện tử; xử lý chứng từ điện tử đã lập; ký hiệu mẫu, ký hiệu chứng từ điện tử và mẫu chứng từ điện tử tham khảo.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Chứng từ điện tử là chứng từ thu thuế, phí, lệ phí hoặc chứng từ khấu trừ thuế ở dạng dữ liệu điện tử do cơ quan quản lý thuế hoặc tổ chức có trách nhiệm khấu trừ thuế cấp cho người nộp thuế bằng phương tiện điện tử."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Nguyên tắc lập, quản lý, sử dụng chứng từ điện tử:\na) Việc đăng ký, quản lý, sử dụng chứng từ điện tử phải tuân thủ quy định của pháp luật về giao dịch điện tử, pháp luật về kế toán và pháp luật về thuế;\nb) Tổ chức lập chứng từ điện tử phải phản ánh đầy đủ, trung thực giao dịch phát sinh và chịu trách nhiệm trước pháp luật về tính chính xác của chứng từ đã lập."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Dịch vụ về chứng từ điện tử bao gồm dịch vụ cung cấp giải pháp lập, truyền, lưu trữ chứng từ điện tử. Tổ chức cung cấp dịch vụ phải đáp ứng điều kiện kỹ thuật, bảo đảm an toàn, bảo mật dữ liệu theo quy định của Bộ trưởng Bộ Tài chính."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Chính phủ quy định chi tiết các nội dung sau: loại chứng từ điện tử; nội dung, thời điểm lập chứng từ điện tử; phương thức lập chứng từ điện tử, văn bản hành chính thuế điện tử; kết nối, truyền dữ liệu chứng từ điện tử; trường hợp sử dụng được miễn phí dịch vụ; nhiệm vụ, quyền hạn, trách nhiệm của tổ chức, cá nhân trong việc quản lý, sử dụng chứng từ điện tử."
+        },
+        {
+          "clause_number": "Khoản 5",
+          "text": "5. Bộ trưởng Bộ Tài chính quy định chi tiết các nội dung sau: việc đăng ký sử dụng chứng từ điện tử; định dạng chứng từ điện tử; xử lý chứng từ điện tử đã lập; ký hiệu mẫu, ký hiệu chứng từ điện tử và mẫu chứng từ điện tử tham khảo."
+        }
+      ],
+      "char_count": 1448
+    },
+    {
+      "article_number": "Điều 37",
+      "article_title": "Quyền và nghĩa vụ của người nộp thuế",
+      "chapter": "Chương VI",
+      "chapter_title": "QUYỀN, NGHĨA VỤ; NHIỆM VỤ, QUYỀN HẠN CỦA BÊN LIÊN QUAN TRONG QUẢN LÝ THUẾ",
+      "priority": "support",
+      "topics": [
+        "quyen_nghia_vu",
+        "nguoi_nop_thue"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 37. Quyền và nghĩa vụ của người nộp thuế\n1. Người nộp thuế có các quyền sau:\na) Được hỗ trợ, hướng dẫn thực hiện nghĩa vụ thuế; cung cấp thông tin, tài liệu để thực hiện nghĩa vụ, quyền lợi về thuế;\nb) Được tra cứu, xem, in ​​và sử dụng chứng từ điện tử mà người nộp thuế đã gửi đến Hệ thống thông tin quản lý thuế theo quy định của Luật này và pháp luật về giao dịch điện tử; được yêu cầu tổ chức khấu trừ cấp chứng từ khấu trừ điện tử;\nc) Ký hợp đồng với đại lý thuế, đại lý làm thủ tục hải quan để thực hiện dịch vụ đại lý thuế, đại lý làm thủ tục hải quan; được ủy quyền khai thay, nộp thuế thay theo quy định của pháp luật về thuế, quản lý thuế, hải quan;\nd) Được áp dụng chế độ ưu tiên theo quy định của pháp luật về quản lý thuế, hải quan nếu đáp ứng đủ các điều kiện về chế độ ưu tiên theo quy định của pháp luật;\nđ) Được tra cứu tình hình thực hiện nghĩa vụ thuế, nhận thông báo số tiền thuế nợ qua tài khoản giao dịch điện tử do cơ quan quản lý thuế cung cấp;\ne) Được nhận thông báo, quyết định, biên bản, kết luận liên quan đến xác định nghĩa vụ thuế từ các cơ quan chức năng khi tiến hành thanh tra, kiểm tra, kiểm toán;\ng) Được giải thích về việc tính thuế, khoản thu khác, ấn định thuế, nội dung xử lý về thuế, khoản thu khác; được bảo lưu ý kiến, giải trình; được biết thời hạn giải quyết hoàn thuế, số tiền thuế không được hoàn và căn cứ pháp lý đối với số tiền thuế không được hoàn;\nh) Không phải nộp các chứng từ, tài liệu, không phải gửi các thông tin đã có sẵn trong hồ sơ thuế mà cơ quan quản lý thuế đã có, trừ trường hợp có thay đổi nội dung hoặc theo yêu cầu của cơ quan quản lý thuế để phục vụ kiểm tra thuế;\ni) Được yêu cầu xác nhận việc hoàn thành nghĩa vụ nộp thuế;\nk) Được bảo mật thông tin theo quy định tại Điều 7 của Luật này;\nl) Được khiếu nại, khởi kiện quyết định hành chính, hành vi hành chính về thuế liên quan đến quyền, lợi ích hợp pháp của người nộp thuế;\nm) Được tố cáo hành vi vi phạm pháp luật của công chức quản lý thuế, tổ chức, cá nhân khác theo quy định của pháp luật về tố cáo;\nn) Được bồi thường thiệt hại theo quy định của pháp luật về trách nhiệm bồi thường của Nhà nước nếu bị cơ quan quản lý thuế, công chức quản lý thuế gây thiệt hại trái pháp luật;\no) Không bị xử phạt vi phạm hành chính về quản lý thuế, hóa đơn, không tính tiền chậm nộp đối với trường hợp do người nộp thuế thực hiện nghĩa vụ thuế, hóa đơn theo văn bản hành chính hoặc quyết định xử lý của cơ quan quản lý thuế, cơ quan nhà nước có thẩm quyền liên quan đến nội dung xác định nghĩa vụ thuế, hóa đơn của người nộp thuế;\np) Được yêu cầu giám định hàng hóa xuất khẩu, nhập khẩu liên quan đến nghĩa vụ thuế;\nq) Được yêu cầu tra soát, điều chỉnh thông tin nếu phát hiện sai lệch trên chứng từ nộp ngân sách nhà nước hoặc dữ liệu do cơ quan quản lý thuế cung cấp;\nr) Khi cơ quan quản lý thuế kiểm tra thuế, người nộp thuế có quyền từ chối việc kiểm tra tại trụ sở người nộp thuế khi không có quyết định kiểm tra tại trụ sở người nộp thuế của cơ quan có thẩm quyền; từ chối việc kiểm tra tại trụ sở cơ quan quản lý thuế khi không có thông báo yêu cầu giải trình, bổ sung thông tin, tài liệu của cơ quan quản lý thuế; từ chối cung cấp thông tin, tài liệu không liên quan đến nội dung kiểm tra hoặc thuộc bí mật nhà nước, trừ trường hợp pháp luật có quy định khác; được giải trình về những vấn đề có liên quan đến nội dung kiểm tra và bảo lưu ý kiến; khiếu nại, khởi kiện, yêu cầu bồi thường thiệt hại theo quy định của pháp luật; tố cáo hành vi vi phạm pháp luật trong quá trình kiểm tra thuế; các quyền khác theo quy định của pháp luật về kiểm tra chuyên ngành.\n2. Người nộp thuế có nghĩa vụ sau:\na) Đăng ký thuế, sử dụng mã số thuế theo quy định;\nb) Khai chính xác, trung thực, đầy đủ và nộp hồ sơ thuế đúng hạn; chịu trách nhiệm trước pháp luật về tính chính xác, trung thực, đầy đủ của hồ sơ thuế và các tài liệu cung cấp cho cơ quan quản lý thuế trong quá trình giải quyết hồ sơ thuế;\nc) Nộp đầy đủ, đúng hạn các khoản thuế, khoản thu khác, tiền chậm nộp, tiền phạt. Trường hợp số tiền phải nộp đã được cơ quan quản lý thuế cung cấp mã định danh khoản phải nộp thì người nộp thuế nộp theo mã định danh khoản phải nộp;\nd) Tuân thủ chế độ kế toán, thống kê, sử dụng hóa đơn, chứng từ theo quy định;\nđ) Ghi chép, ghi nhận chính xác, trung thực, đầy đủ những hoạt động phát sinh nghĩa vụ thuế, khấu trừ thuế và giao dịch phải kê khai thông tin về thuế;\ne) Lập và giao hóa đơn, chứng từ cho người mua theo đúng số lượng, chủng loại, giá trị thực thanh toán khi bán hàng hóa, cung cấp dịch vụ theo quy định của pháp luật;\ng) Cung cấp chính xác, đầy đủ, kịp thời thông tin, tài liệu liên quan đến việc xác định nghĩa vụ thuế dưới dạng văn bản giấy hoặc điện tử; cung cấp thông tin cho cơ quan quản lý thuế để thực hiện trao đổi thông tin với cơ quan quản lý thuế nước ngoài theo điều ước quốc tế, thỏa thuận quốc tế về thuế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên hoặc là bên ký kết; giải thích việc tính thuế, khoản thu khác, khai thuế, khoản thu khác, nộp thuế, khoản thu khác theo yêu cầu của cơ quan quản lý thuế;\nh) Chấp hành quyết định, thông báo, yêu cầu của cơ quan quản lý thuế và công chức quản lý thuế theo quy định của pháp luật;\ni) Chịu trách nhiệm thực hiện nghĩa vụ thuế, khoản thu khác theo quy định của pháp luật bao gồm cả trong trường hợp người đại diện theo pháp luật hoặc đại diện theo ủy quyền thay mặt người nộp thuế thực hiện thủ tục về thuế, khoản thu khác sai quy định;\nk) Vận hành hạ tầng kỹ thuật để thực hiện giao dịch điện tử, kết nối thông tin nghĩa vụ thuế với cơ quan quản lý thuế;\nl) Sử dụng đúng mục đích các hàng hóa, dịch vụ miễn thuế, khoản thu khác, không chịu thuế theo kê khai; nếu thay đổi mục đích, phải kê khai lại và nộp tiền thuế, khoản thu khác và các khoản phát sinh theo quy định của pháp luật;\nm) Người nộp thuế có giao dịch liên kết phải lập, lưu trữ, kê khai, cung cấp hồ sơ về giao dịch liên kết và các bên liên kết của người nộp thuế, kể cả bên liên kết ở nước ngoài;\nn) Người nộp thuế là doanh nghiệp xã hội có trách nhiệm kê khai chính xác, trung thực và đầy đủ các khoản thu từ hoạt động hợp tác, tài trợ và hợp đồng kinh tế với tổ chức, cá nhân nước ngoài sử dụng cho mục đích xã hội, môi trường theo quy định của pháp luật về thuế và pháp luật có liên quan;\no) Người nộp thuế phải nộp số tiền thuế, khoản thu khác ấn định theo quyết định xử lý về thuế, khoản thu khác của cơ quan quản lý thuế. Trường hợp không đồng ý với số tiền thuế, khoản thu khác do cơ quan quản lý thuế ấn định thì người nộp thuế vẫn phải nộp số tiền thuế, khoản thu khác đó, đồng thời có quyền đề nghị cơ quan quản lý thuế giải thích hoặc khiếu nại, khởi kiện về việc ấn định thuế. Người nộp thuế có trách nhiệm cung cấp các hồ sơ, tài liệu để chứng minh cho việc khiếu nại, khởi kiện;\np) Khi cơ quan quản lý thuế kiểm tra thuế, người nộp thuế có nghĩa vụ chấp hành quyết định kiểm tra thuế tại trụ sở người nộp thuế của cơ quan quản lý thuế; chấp hành thông báo yêu cầu giải trình, bổ sung thông tin, tài liệu của cơ quan quản lý thuế; cung cấp kịp thời, đầy đủ, chính xác, trung thực các thông tin, tài liệu liên quan đến nội dung kiểm tra thuế; ký biên bản kiểm tra thuế trong thời hạn quy định của pháp luật; chấp hành kết luận, quyết định xử lý kết quả kiểm tra thuế.\n3. Bộ trưởng Bộ Tài chính quy định chi tiết thủ tục tra soát, điều chỉnh thông tin, xác nhận hoàn thành nghĩa vụ nộp thuế theo yêu cầu của người nộp thuế.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Người nộp thuế có các quyền sau:\na) Được hỗ trợ, hướng dẫn thực hiện nghĩa vụ thuế; cung cấp thông tin, tài liệu để thực hiện nghĩa vụ, quyền lợi về thuế;\nb) Được tra cứu, xem, in ​​và sử dụng chứng từ điện tử mà người nộp thuế đã gửi đến Hệ thống thông tin quản lý thuế theo quy định của Luật này và pháp luật về giao dịch điện tử; được yêu cầu tổ chức khấu trừ cấp chứng từ khấu trừ điện tử;\nc) Ký hợp đồng với đại lý thuế, đại lý làm thủ tục hải quan để thực hiện dịch vụ đại lý thuế, đại lý làm thủ tục hải quan; được ủy quyền khai thay, nộp thuế thay theo quy định của pháp luật về thuế, quản lý thuế, hải quan;\nd) Được áp dụng chế độ ưu tiên theo quy định của pháp luật về quản lý thuế, hải quan nếu đáp ứng đủ các điều kiện về chế độ ưu tiên theo quy định của pháp luật;\nđ) Được tra cứu tình hình thực hiện nghĩa vụ thuế, nhận thông báo số tiền thuế nợ qua tài khoản giao dịch điện tử do cơ quan quản lý thuế cung cấp;\ne) Được nhận thông báo, quyết định, biên bản, kết luận liên quan đến xác định nghĩa vụ thuế từ các cơ quan chức năng khi tiến hành thanh tra, kiểm tra, kiểm toán;\ng) Được giải thích về việc tính thuế, khoản thu khác, ấn định thuế, nội dung xử lý về thuế, khoản thu khác; được bảo lưu ý kiến, giải trình; được biết thời hạn giải quyết hoàn thuế, số tiền thuế không được hoàn và căn cứ pháp lý đối với số tiền thuế không được hoàn;\nh) Không phải nộp các chứng từ, tài liệu, không phải gửi các thông tin đã có sẵn trong hồ sơ thuế mà cơ quan quản lý thuế đã có, trừ trường hợp có thay đổi nội dung hoặc theo yêu cầu của cơ quan quản lý thuế để phục vụ kiểm tra thuế;\ni) Được yêu cầu xác nhận việc hoàn thành nghĩa vụ nộp thuế;\nk) Được bảo mật thông tin theo quy định tại Điều 7 của Luật này;\nl) Được khiếu nại, khởi kiện quyết định hành chính, hành vi hành chính về thuế liên quan đến quyền, lợi ích hợp pháp của người nộp thuế;\nm) Được tố cáo hành vi vi phạm pháp luật của công chức quản lý thuế, tổ chức, cá nhân khác theo quy định của pháp luật về tố cáo;\nn) Được bồi thường thiệt hại theo quy định của pháp luật về trách nhiệm bồi thường của Nhà nước nếu bị cơ quan quản lý thuế, công chức quản lý thuế gây thiệt hại trái pháp luật;\no) Không bị xử phạt vi phạm hành chính về quản lý thuế, hóa đơn, không tính tiền chậm nộp đối với trường hợp do người nộp thuế thực hiện nghĩa vụ thuế, hóa đơn theo văn bản hành chính hoặc quyết định xử lý của cơ quan quản lý thuế, cơ quan nhà nước có thẩm quyền liên quan đến nội dung xác định nghĩa vụ thuế, hóa đơn của người nộp thuế;\np) Được yêu cầu giám định hàng hóa xuất khẩu, nhập khẩu liên quan đến nghĩa vụ thuế;\nq) Được yêu cầu tra soát, điều chỉnh thông tin nếu phát hiện sai lệch trên chứng từ nộp ngân sách nhà nước hoặc dữ liệu do cơ quan quản lý thuế cung cấp;\nr) Khi cơ quan quản lý thuế kiểm tra thuế, người nộp thuế có quyền từ chối việc kiểm tra tại trụ sở người nộp thuế khi không có quyết định kiểm tra tại trụ sở người nộp thuế của cơ quan có thẩm quyền; từ chối việc kiểm tra tại trụ sở cơ quan quản lý thuế khi không có thông báo yêu cầu giải trình, bổ sung thông tin, tài liệu của cơ quan quản lý thuế; từ chối cung cấp thông tin, tài liệu không liên quan đến nội dung kiểm tra hoặc thuộc bí mật nhà nước, trừ trường hợp pháp luật có quy định khác; được giải trình về những vấn đề có liên quan đến nội dung kiểm tra và bảo lưu ý kiến; khiếu nại, khởi kiện, yêu cầu bồi thường thiệt hại theo quy định của pháp luật; tố cáo hành vi vi phạm pháp luật trong quá trình kiểm tra thuế; các quyền khác theo quy định của pháp luật về kiểm tra chuyên ngành."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Người nộp thuế có nghĩa vụ sau:\na) Đăng ký thuế, sử dụng mã số thuế theo quy định;\nb) Khai chính xác, trung thực, đầy đủ và nộp hồ sơ thuế đúng hạn; chịu trách nhiệm trước pháp luật về tính chính xác, trung thực, đầy đủ của hồ sơ thuế và các tài liệu cung cấp cho cơ quan quản lý thuế trong quá trình giải quyết hồ sơ thuế;\nc) Nộp đầy đủ, đúng hạn các khoản thuế, khoản thu khác, tiền chậm nộp, tiền phạt. Trường hợp số tiền phải nộp đã được cơ quan quản lý thuế cung cấp mã định danh khoản phải nộp thì người nộp thuế nộp theo mã định danh khoản phải nộp;\nd) Tuân thủ chế độ kế toán, thống kê, sử dụng hóa đơn, chứng từ theo quy định;\nđ) Ghi chép, ghi nhận chính xác, trung thực, đầy đủ những hoạt động phát sinh nghĩa vụ thuế, khấu trừ thuế và giao dịch phải kê khai thông tin về thuế;\ne) Lập và giao hóa đơn, chứng từ cho người mua theo đúng số lượng, chủng loại, giá trị thực thanh toán khi bán hàng hóa, cung cấp dịch vụ theo quy định của pháp luật;\ng) Cung cấp chính xác, đầy đủ, kịp thời thông tin, tài liệu liên quan đến việc xác định nghĩa vụ thuế dưới dạng văn bản giấy hoặc điện tử; cung cấp thông tin cho cơ quan quản lý thuế để thực hiện trao đổi thông tin với cơ quan quản lý thuế nước ngoài theo điều ước quốc tế, thỏa thuận quốc tế về thuế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên hoặc là bên ký kết; giải thích việc tính thuế, khoản thu khác, khai thuế, khoản thu khác, nộp thuế, khoản thu khác theo yêu cầu của cơ quan quản lý thuế;\nh) Chấp hành quyết định, thông báo, yêu cầu của cơ quan quản lý thuế và công chức quản lý thuế theo quy định của pháp luật;\ni) Chịu trách nhiệm thực hiện nghĩa vụ thuế, khoản thu khác theo quy định của pháp luật bao gồm cả trong trường hợp người đại diện theo pháp luật hoặc đại diện theo ủy quyền thay mặt người nộp thuế thực hiện thủ tục về thuế, khoản thu khác sai quy định;\nk) Vận hành hạ tầng kỹ thuật để thực hiện giao dịch điện tử, kết nối thông tin nghĩa vụ thuế với cơ quan quản lý thuế;\nl) Sử dụng đúng mục đích các hàng hóa, dịch vụ miễn thuế, khoản thu khác, không chịu thuế theo kê khai; nếu thay đổi mục đích, phải kê khai lại và nộp tiền thuế, khoản thu khác và các khoản phát sinh theo quy định của pháp luật;\nm) Người nộp thuế có giao dịch liên kết phải lập, lưu trữ, kê khai, cung cấp hồ sơ về giao dịch liên kết và các bên liên kết của người nộp thuế, kể cả bên liên kết ở nước ngoài;\nn) Người nộp thuế là doanh nghiệp xã hội có trách nhiệm kê khai chính xác, trung thực và đầy đủ các khoản thu từ hoạt động hợp tác, tài trợ và hợp đồng kinh tế với tổ chức, cá nhân nước ngoài sử dụng cho mục đích xã hội, môi trường theo quy định của pháp luật về thuế và pháp luật có liên quan;\no) Người nộp thuế phải nộp số tiền thuế, khoản thu khác ấn định theo quyết định xử lý về thuế, khoản thu khác của cơ quan quản lý thuế. Trường hợp không đồng ý với số tiền thuế, khoản thu khác do cơ quan quản lý thuế ấn định thì người nộp thuế vẫn phải nộp số tiền thuế, khoản thu khác đó, đồng thời có quyền đề nghị cơ quan quản lý thuế giải thích hoặc khiếu nại, khởi kiện về việc ấn định thuế. Người nộp thuế có trách nhiệm cung cấp các hồ sơ, tài liệu để chứng minh cho việc khiếu nại, khởi kiện;\np) Khi cơ quan quản lý thuế kiểm tra thuế, người nộp thuế có nghĩa vụ chấp hành quyết định kiểm tra thuế tại trụ sở người nộp thuế của cơ quan quản lý thuế; chấp hành thông báo yêu cầu giải trình, bổ sung thông tin, tài liệu của cơ quan quản lý thuế; cung cấp kịp thời, đầy đủ, chính xác, trung thực các thông tin, tài liệu liên quan đến nội dung kiểm tra thuế; ký biên bản kiểm tra thuế trong thời hạn quy định của pháp luật; chấp hành kết luận, quyết định xử lý kết quả kiểm tra thuế."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Bộ trưởng Bộ Tài chính quy định chi tiết thủ tục tra soát, điều chỉnh thông tin, xác nhận hoàn thành nghĩa vụ nộp thuế theo yêu cầu của người nộp thuế."
+        }
+      ],
+      "char_count": 7397
+    },
+    {
+      "article_number": "Điều 45",
+      "article_title": "Hành vi vi phạm trong lĩnh vực quản lý thuế",
+      "chapter": "Chương VIII",
+      "chapter_title": "XỬ LÝ VI PHẠM HÀNH CHÍNH VỀ QUẢN LÝ THUẾ VÀ CƯỠNG CHẾ THI HÀNH QUYẾT ĐỊNH HÀNH CHÍNH VỀ QUẢN LÝ THUẾ",
+      "section": "Mục 1",
+      "section_title": "XỬ LÝ VI PHẠM HÀNH CHÍNH VỀ QUẢN LÝ THUẾ",
+      "priority": "support",
+      "topics": [
+        "xu_ly_vi_pham"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 45. Hành vi vi phạm trong lĩnh vực quản lý thuế\n1. Hành vi vi phạm thủ tục thuế, hóa đơn, chứng từ điện tử.\n2. Hành vi khai sai căn cứ tính thuế hoặc xác định sai trường hợp được miễn, giảm, hoàn thuế hoặc sử dụng hóa đơn, chứng từ không hợp pháp không thuộc lỗi của người mua dẫn đến thiếu số tiền thuế phải nộp hoặc làm tăng số thuế được miễn, giảm, hoàn nhưng các nghiệp vụ kinh tế này đã được ghi nhận, phản ánh đầy đủ trên hệ thống sổ kế toán.\n3. Người nộp thuế khai sai dẫn đến thiếu số tiền thuế phải nộp hoặc tăng số tiền thuế được miễn, giảm, hoàn, không thu đối với hàng hóa xuất khẩu, nhập khẩu nhưng không thuộc các trường hợp quy định tại điểm e, điểm g khoản 4 Điều này và điểm b khoản 2 Điều 44 của Luật này thì ngoài việc nộp đủ số tiền thuế, tiền chậm nộp, người nộp thuế còn bị xử phạt vi phạm hành chính về quản lý thuế trong trường hợp sau đây:\na) Người nộp thuế tự phát hiện và khai bổ sung sau thời điểm cơ quan hải quan thông báo việc kiểm tra trực tiếp hồ sơ hải quan đối với hàng hóa đang làm thủ tục hải quan hoặc sau thời hạn 60 ngày kể từ ngày thông quan và trước thời điểm quyết định kiểm tra sau thông quan, thanh tra, kiểm tra đối với hàng hóa đã thông quan;\nb) Cơ quan hải quan phát hiện trong quá trình làm thủ tục hải quan; phát hiện khi kiểm tra sau thông quan, thanh tra, kiểm tra đối với hàng hóa đã thông quan và cá nhân, tổ chức vi phạm đã tự nguyện khắc phục hậu quả bằng cách nộp đủ số tiền thuế phải nộp theo quy định;\nc) Trường hợp không thuộc điểm a và điểm b khoản này mà người nộp thuế tự nguyện nộp đủ số tiền thuế phải nộp theo quy định.\n4. Hành vi trốn thuế:\na) Không nộp hồ sơ đăng ký thuế; không nộp hồ sơ khai thuế; nộp hồ sơ khai thuế sau 90 ngày kể từ ngày hết thời hạn nộp hồ sơ khai thuế hoặc ngày hết thời hạn gia hạn nộp hồ sơ khai thuế theo quy định của Luật này dẫn đến thiếu số tiền thuế phải nộp hoặc tăng số tiền thuế được miễn, giảm, hoàn;\nb) Không ghi chép, ghi nhận trong sổ kế toán các khoản thu liên quan đến việc xác định số tiền thuế phải nộp;\nc) Không lập hóa đơn và không kê khai thuế khi bán hàng hóa, dịch vụ theo quy định của pháp luật hoặc ghi giá trị trên hóa đơn bán hàng thấp hơn giá trị thanh toán thực tế của hàng hóa, dịch vụ đã bán để khai thuế;\nd) Sử dụng hóa đơn, chứng từ không hợp pháp, sử dụng không hợp pháp hóa đơn, chứng từ để hạch toán hàng hóa, dịch vụ mua vào trong hoạt động phát sinh nghĩa vụ thuế làm giảm số tiền thuế phải nộp hoặc làm tăng số tiền thuế được miễn, số tiền thuế được giảm hoặc tăng số tiền thuế được khấu trừ, số tiền thuế được hoàn, số tiền thuế không phải nộp;\nđ) Sử dụng chứng từ, tài liệu không phản ánh đúng bản chất giao dịch hoặc giá trị giao dịch thực tế để xác định sai số tiền thuế phải nộp, số tiền thuế được miễn, số tiền thuế được giảm, số tiền thuế được hoàn, số tiền thuế không phải nộp;\ne) Khai sai với thực tế hàng hóa xuất khẩu, nhập khẩu mà cá nhân, tổ chức vi phạm không tự nguyện khắc phục hậu quả bằng cách nộp đủ số tiền thuế phải nộp theo quy định;\ng) Cố ý không kê khai hoặc khai sai về thuế đối với hàng hóa xuất khẩu, nhập khẩu;\nh) Cấu kết với người gửi hàng để nhập khẩu hàng hóa nhằm mục đích trốn thuế;\ni) Sử dụng hàng hóa thuộc đối tượng không chịu thuế, miễn thuế, xét miễn thuế không đúng mục đích quy định mà không khai báo việc chuyển đổi mục đích sử dụng với cơ quan quản lý thuế;\nk) Người nộp thuế có hoạt động kinh doanh trong thời gian ngừng, tạm ngừng hoạt động kinh doanh nhưng không thông báo với cơ quan quản lý thuế;\nl) Người nộp thuế không bị xử phạt về hành vi trốn thuế mà bị xử phạt về hành vi vi phạm thủ tục thuế đối với trường hợp sau đây: không nộp hồ sơ đăng ký thuế; không nộp hồ sơ khai thuế; nộp hồ sơ khai thuế sau 90 ngày kể từ ngày hết thời hạn nộp hồ sơ khai thuế hoặc hết thời hạn gia hạn nộp hồ sơ khai thuế nhưng không phát sinh số tiền thuế phải nộp; nộp hồ sơ khai thuế sau 90 ngày kể từ ngày hết thời hạn nộp hồ sơ khai thuế hoặc hết thời hạn gia hạn nộp hồ sơ khai thuế có phát sinh số tiền thuế phải nộp và người nộp thuế đã nộp đủ số tiền thuế, tiền chậm nộp vào ngân sách nhà nước trước thời điểm cơ quan thuế công bố quyết định kiểm tra thuế hoặc trước thời điểm cơ quan thuế lập biên bản về hành vi chậm nộp hồ sơ khai thuế.\n5. Chính phủ quy định chi tiết Điều này.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Hành vi vi phạm thủ tục thuế, hóa đơn, chứng từ điện tử."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Hành vi khai sai căn cứ tính thuế hoặc xác định sai trường hợp được miễn, giảm, hoàn thuế hoặc sử dụng hóa đơn, chứng từ không hợp pháp không thuộc lỗi của người mua dẫn đến thiếu số tiền thuế phải nộp hoặc làm tăng số thuế được miễn, giảm, hoàn nhưng các nghiệp vụ kinh tế này đã được ghi nhận, phản ánh đầy đủ trên hệ thống sổ kế toán."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Người nộp thuế khai sai dẫn đến thiếu số tiền thuế phải nộp hoặc tăng số tiền thuế được miễn, giảm, hoàn, không thu đối với hàng hóa xuất khẩu, nhập khẩu nhưng không thuộc các trường hợp quy định tại điểm e, điểm g khoản 4 Điều này và điểm b khoản 2 Điều 44 của Luật này thì ngoài việc nộp đủ số tiền thuế, tiền chậm nộp, người nộp thuế còn bị xử phạt vi phạm hành chính về quản lý thuế trong trường hợp sau đây:\na) Người nộp thuế tự phát hiện và khai bổ sung sau thời điểm cơ quan hải quan thông báo việc kiểm tra trực tiếp hồ sơ hải quan đối với hàng hóa đang làm thủ tục hải quan hoặc sau thời hạn 60 ngày kể từ ngày thông quan và trước thời điểm quyết định kiểm tra sau thông quan, thanh tra, kiểm tra đối với hàng hóa đã thông quan;\nb) Cơ quan hải quan phát hiện trong quá trình làm thủ tục hải quan; phát hiện khi kiểm tra sau thông quan, thanh tra, kiểm tra đối với hàng hóa đã thông quan và cá nhân, tổ chức vi phạm đã tự nguyện khắc phục hậu quả bằng cách nộp đủ số tiền thuế phải nộp theo quy định;\nc) Trường hợp không thuộc điểm a và điểm b khoản này mà người nộp thuế tự nguyện nộp đủ số tiền thuế phải nộp theo quy định."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Hành vi trốn thuế:\na) Không nộp hồ sơ đăng ký thuế; không nộp hồ sơ khai thuế; nộp hồ sơ khai thuế sau 90 ngày kể từ ngày hết thời hạn nộp hồ sơ khai thuế hoặc ngày hết thời hạn gia hạn nộp hồ sơ khai thuế theo quy định của Luật này dẫn đến thiếu số tiền thuế phải nộp hoặc tăng số tiền thuế được miễn, giảm, hoàn;\nb) Không ghi chép, ghi nhận trong sổ kế toán các khoản thu liên quan đến việc xác định số tiền thuế phải nộp;\nc) Không lập hóa đơn và không kê khai thuế khi bán hàng hóa, dịch vụ theo quy định của pháp luật hoặc ghi giá trị trên hóa đơn bán hàng thấp hơn giá trị thanh toán thực tế của hàng hóa, dịch vụ đã bán để khai thuế;\nd) Sử dụng hóa đơn, chứng từ không hợp pháp, sử dụng không hợp pháp hóa đơn, chứng từ để hạch toán hàng hóa, dịch vụ mua vào trong hoạt động phát sinh nghĩa vụ thuế làm giảm số tiền thuế phải nộp hoặc làm tăng số tiền thuế được miễn, số tiền thuế được giảm hoặc tăng số tiền thuế được khấu trừ, số tiền thuế được hoàn, số tiền thuế không phải nộp;\nđ) Sử dụng chứng từ, tài liệu không phản ánh đúng bản chất giao dịch hoặc giá trị giao dịch thực tế để xác định sai số tiền thuế phải nộp, số tiền thuế được miễn, số tiền thuế được giảm, số tiền thuế được hoàn, số tiền thuế không phải nộp;\ne) Khai sai với thực tế hàng hóa xuất khẩu, nhập khẩu mà cá nhân, tổ chức vi phạm không tự nguyện khắc phục hậu quả bằng cách nộp đủ số tiền thuế phải nộp theo quy định;\ng) Cố ý không kê khai hoặc khai sai về thuế đối với hàng hóa xuất khẩu, nhập khẩu;\nh) Cấu kết với người gửi hàng để nhập khẩu hàng hóa nhằm mục đích trốn thuế;\ni) Sử dụng hàng hóa thuộc đối tượng không chịu thuế, miễn thuế, xét miễn thuế không đúng mục đích quy định mà không khai báo việc chuyển đổi mục đích sử dụng với cơ quan quản lý thuế;\nk) Người nộp thuế có hoạt động kinh doanh trong thời gian ngừng, tạm ngừng hoạt động kinh doanh nhưng không thông báo với cơ quan quản lý thuế;\nl) Người nộp thuế không bị xử phạt về hành vi trốn thuế mà bị xử phạt về hành vi vi phạm thủ tục thuế đối với trường hợp sau đây: không nộp hồ sơ đăng ký thuế; không nộp hồ sơ khai thuế; nộp hồ sơ khai thuế sau 90 ngày kể từ ngày hết thời hạn nộp hồ sơ khai thuế hoặc hết thời hạn gia hạn nộp hồ sơ khai thuế nhưng không phát sinh số tiền thuế phải nộp; nộp hồ sơ khai thuế sau 90 ngày kể từ ngày hết thời hạn nộp hồ sơ khai thuế hoặc hết thời hạn gia hạn nộp hồ sơ khai thuế có phát sinh số tiền thuế phải nộp và người nộp thuế đã nộp đủ số tiền thuế, tiền chậm nộp vào ngân sách nhà nước trước thời điểm cơ quan thuế công bố quyết định kiểm tra thuế hoặc trước thời điểm cơ quan thuế lập biên bản về hành vi chậm nộp hồ sơ khai thuế."
+        },
+        {
+          "clause_number": "Khoản 5",
+          "text": "5. Chính phủ quy định chi tiết Điều này."
+        }
+      ],
+      "char_count": 4256
+    },
+    {
+      "article_number": "Điều 52",
+      "article_title": "Điều khoản thi hành",
+      "chapter": "Chương IX",
+      "chapter_title": "ĐIỀU KHOẢN THI HÀNH",
+      "priority": "support",
+      "topics": [
+        "hieu_luc"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 52. Điều khoản thi hành\n1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026, trừ quy định tại khoản 2 Điều này.\n2. Quy định tại Điều 13 và việc sử dụng hóa đơn điện tử của hộ kinh doanh, cá nhân kinh doanh quy định tại Điều 26 của Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.\n3. Luật Quản lý thuế số 38/2019/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 56/2024/QH15 (sau đây gọi là Luật Quản lý thuế số 38/2019/QH14) hết hiệu lực thi hành kể từ ngày Luật này có hiệu lực thi hành, trừ quy định tại khoản 1 và khoản 3 Điều 53 của Luật này; riêng quy định tại Điều 51 của Luật Quản lý thuế số 38/2019/QH14 hết hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2026.\n4. Cơ quan thuế có trách nhiệm tổ chức xây dựng, nâng cấp và hoàn thiện hệ thống thông tin phục vụ việc thực hiện đầy đủ các giao dịch điện tử trong quản lý thuế. Việc áp dụng toàn bộ các hình thức giao dịch điện tử trong lĩnh vực quản lý thuế được thực hiện theo lộ trình do Bộ trưởng Bộ Tài chính quy định, bảo đảm hoàn thành trước ngày 01 tháng 01 năm 2027.\n5. Chính phủ quy định chi tiết các điều, khoản được giao tại Luật này và hướng dẫn thực hiện Luật này theo chức năng, nhiệm vụ đảm bảo yêu cầu quản lý; quy định về quản lý thuế đối với các giao dịch liên kết của những doanh nghiệp có quan hệ liên kết; quy định việc xử phạt vi phạm hành chính về phí, lệ phí trong lĩnh vực quản lý thuế.",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026, trừ quy định tại khoản 2 Điều này."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Quy định tại Điều 13 và việc sử dụng hóa đơn điện tử của hộ kinh doanh, cá nhân kinh doanh quy định tại Điều 26 của Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Luật Quản lý thuế số 38/2019/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 56/2024/QH15 (sau đây gọi là Luật Quản lý thuế số 38/2019/QH14) hết hiệu lực thi hành kể từ ngày Luật này có hiệu lực thi hành, trừ quy định tại khoản 1 và khoản 3 Điều 53 của Luật này; riêng quy định tại Điều 51 của Luật Quản lý thuế số 38/2019/QH14 hết hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2026."
+        },
+        {
+          "clause_number": "Khoản 4",
+          "text": "4. Cơ quan thuế có trách nhiệm tổ chức xây dựng, nâng cấp và hoàn thiện hệ thống thông tin phục vụ việc thực hiện đầy đủ các giao dịch điện tử trong quản lý thuế. Việc áp dụng toàn bộ các hình thức giao dịch điện tử trong lĩnh vực quản lý thuế được thực hiện theo lộ trình do Bộ trưởng Bộ Tài chính quy định, bảo đảm hoàn thành trước ngày 01 tháng 01 năm 2027."
+        },
+        {
+          "clause_number": "Khoản 5",
+          "text": "5. Chính phủ quy định chi tiết các điều, khoản được giao tại Luật này và hướng dẫn thực hiện Luật này theo chức năng, nhiệm vụ đảm bảo yêu cầu quản lý; quy định về quản lý thuế đối với các giao dịch liên kết của những doanh nghiệp có quan hệ liên kết; quy định việc xử phạt vi phạm hành chính về phí, lệ phí trong lĩnh vực quản lý thuế."
+        }
+      ],
+      "char_count": 1405
+    },
+    {
+      "article_number": "Điều 53",
+      "article_title": "Điều khoản chuyển tiếp",
+      "chapter": "Chương IX",
+      "chapter_title": "ĐIỀU KHOẢN THI HÀNH",
+      "priority": "support",
+      "topics": [
+        "chuyen_tiep"
+      ],
+      "is_active": true,
+      "amended_by": null,
+      "version": 1,
+      "content": "Điều 53. Điều khoản chuyển tiếp\n1. Các khoản thuế được miễn, giảm, không thu theo quy định của pháp luật tương ứng từng thời kỳ, phát sinh trước ngày 01 tháng 7 năm 2026 thì tiếp tục xử lý theo quy định của Luật Quản lý thuế số 38/2019/QH14.\n2. Các khoản tiền thuế nợ đến hết ngày 30 tháng 6 năm 2026 thì được xử lý theo quy định của Luật này.\n3. Các cuộc kiểm tra có quyết định kiểm tra được ban hành trước ngày Luật này có hiệu lực thi hành nhưng chưa ban hành kết luận hoặc quyết định xử lý thì tiếp tục thực hiện theo quy định của Luật Quản lý thuế số 38/2019/QH14.\nLuật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, Kỳ họp thứ 10 thông qua ngày 10 tháng 12 năm 2025.\nCHỦ TỊCH QUỐC HỘI\n(Đã ký)\nTrần Thanh Mẫn",
+      "clauses": [
+        {
+          "clause_number": "Khoản 1",
+          "text": "1. Các khoản thuế được miễn, giảm, không thu theo quy định của pháp luật tương ứng từng thời kỳ, phát sinh trước ngày 01 tháng 7 năm 2026 thì tiếp tục xử lý theo quy định của Luật Quản lý thuế số 38/2019/QH14."
+        },
+        {
+          "clause_number": "Khoản 2",
+          "text": "2. Các khoản tiền thuế nợ đến hết ngày 30 tháng 6 năm 2026 thì được xử lý theo quy định của Luật này."
+        },
+        {
+          "clause_number": "Khoản 3",
+          "text": "3. Các cuộc kiểm tra có quyết định kiểm tra được ban hành trước ngày Luật này có hiệu lực thi hành nhưng chưa ban hành kết luận hoặc quyết định xử lý thì tiếp tục thực hiện theo quy định của Luật Quản lý thuế số 38/2019/QH14.\nLuật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, Kỳ họp thứ 10 thông qua ngày 10 tháng 12 năm 2025.\nCHỦ TỊCH QUỐC HỘI\n(Đã ký)\nTrần Thanh Mẫn"
+        }
+      ],
+      "char_count": 733
+    }
+  ]
+}

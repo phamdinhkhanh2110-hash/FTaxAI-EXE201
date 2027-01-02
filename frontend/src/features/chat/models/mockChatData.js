@@ -1,11 +1,13 @@
 /**
- * Mock data tĩnh cho tính năng Trò chuyện (Chat)
+ * Dữ liệu tĩnh cho tính năng Trò chuyện (Chat).
+ * mockCurrentUser, mockQuickPrompts... vẫn đang dùng; mockConversations, mockCitations KHÔNG còn dùng
+ * (dữ liệu thật lấy từ backend qua chatService), giữ lại làm dữ liệu mẫu tham khảo.
  * Tách biệt hoàn toàn khỏi View để tuân thủ kiến trúc MVC + Service Pattern.
  */
 
 export const mockCurrentUser = {
-  name: 'Nguyễn Minh Anh',
-  initials: 'MA',
+  name: 'Khách',
+  initials: 'K',
   plan: 'Gói Miễn phí',
   avatarUrl: null,
 };
@@ -67,15 +69,14 @@ export const mockSidebarNav = {
 };
 
 export const mockQuickPrompts = [
-  { id: 'qp-1', label: 'Tính thuế TNCN', icon: 'Calculator', prompt: 'Lập bảng tính thuế thu nhập cá nhân chi tiết theo lương gross' },
-  { id: 'qp-2', label: 'Quyết toán thuế', icon: 'FileText', prompt: 'Thủ tục và hồ sơ tự quyết toán thuế TNCN cho cá nhân có 2 nguồn thu nhập' },
-  { id: 'qp-3', label: 'Hóa đơn điện tử', icon: 'FileCheck2', prompt: 'Quy trình xử lý hóa đơn điện tử viết sai tên người mua hoặc MST' },
-  { id: 'qp-4', label: 'Thuế hộ kinh doanh', icon: 'Store', prompt: 'Biểu thuế khoán và ngưỡng doanh thu phải đóng thuế hộ kinh doanh cá thể' },
+  { id: 'qp-1', label: 'Ngưỡng doanh thu', icon: 'Store', prompt: 'Bán tạp hóa doanh thu bao nhiêu thì phải nộp thuế?' },
+  { id: 'qp-2', label: 'Bán hàng online', icon: 'FileCheck2', prompt: 'Bán hàng online trên Shopee, TikTok có phải nộp thuế không?' },
+  { id: 'qp-3', label: 'Khai thuế', icon: 'FileText', prompt: 'Hộ kinh doanh khai thuế theo quý hay theo tháng?' },
+  { id: 'qp-4', label: 'Tính thuế', icon: 'Calculator', prompt: 'Quán ăn doanh thu 1,5 tỷ một năm thì nộp bao nhiêu thuế?' },
 ];
 
-export const mockTaxProfileNotice = {
-  text: 'Hồ sơ thuế đã sẵn sàng – FTaxAI sẽ tính theo 1 người phụ thuộc, nơi làm việc Hà Nội',
-};
+// Chưa có hồ sơ thuế của người dùng → không hiển thị
+export const mockTaxProfileNotice = null;
 
 export const mockCitations = [
   {
@@ -209,10 +210,11 @@ export const mockConversations = {
   },
 };
 
+// Nội dung mặc định; khi backend trả lỗi 429, description được thay bằng thông báo của backend
 export const mockQuotaWarning = {
-  title: 'Bạn đã dùng hết 10 lượt Chuyên sâu hôm nay',
-  description: 'Các câu trả lời tiếp theo dùng chế độ Nhanh đến 00:00. Nâng cấp Plus để dùng Chuyên sâu không giới hạn.',
+  title: 'Bạn đã dùng hết lượt hỏi hôm nay',
+  description: 'Vui lòng quay lại vào ngày mai.',
   actionLabel: 'Nâng cấp',
 };
 
-export const mockDisclaimer = 'FTaxAI có thể mắc lỗi. Hãy kiểm tra thông tin quan trọng với cơ quan thuế hoặc chuyên gia tư vấn.';
+export const mockDisclaimer = 'FTaxAI có thể mắc lỗi. Thông tin chỉ mang tính tham khảo, hãy kiểm tra lại với cơ quan thuế hoặc kế toán.';

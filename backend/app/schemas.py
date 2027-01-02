@@ -12,6 +12,8 @@ class Citation(BaseModel):
     doc_number: str                 # 68/2026/NĐ-CP
     article_number: str             # Điều 8
     article_title: str | None
+    excerpt: str = ""               # đoạn đầu nội dung điều luật, để frontend hiện trong bảng trích dẫn
+    source_url: str | None = None   # link văn bản gốc (nếu file JSON có)
 
 
 class MessageOut(BaseModel):

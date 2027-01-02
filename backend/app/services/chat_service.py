@@ -34,6 +34,7 @@ def answer(db: Session, history: list[dict], question: str) -> ChatResult:
     # tìm theo câu hỏi + câu hỏi trước đó (để hiểu câu hỏi nối tiếp như "còn dịch vụ thì sao?")
     prev_user = next((m["content"] for m in reversed(history) if m["role"] == "user"), "")
     articles = rag_service.search(db, f"{question} {prev_user}".strip(), top_k=5)
+    articles = rag_service.with_references(db, articles)       # thêm điều luật được dẫn chiếu tới
     context = rag_service.format_context(articles)
 
     messages = [{"role": m["role"], "content": m["content"]} for m in history[-HISTORY_TURNS * 2:]]
@@ -49,7 +50,18 @@ def answer(db: Session, history: list[dict], question: str) -> ChatResult:
         tout += resp.usage.output_tokens
         if resp.stop_reason != "tool_use":
             text = "".join(b.text for b in resp.content if b.type == "text").strip()
-            return ChatResult(text, articles, tool_results or None, tin, tout)
+            if resp.stop_reason == "max_tokens":
+                # câu trả lời bị cắt vì chạm MAX_TOKENS: cho Claude viết tiếp thêm 1 lần
+                log.warning("Câu trả lời chạm max_tokens (%s), đang viết tiếp", settings.MAX_TOKENS)
+                more = client().messages.create(model=settings.MODEL_NAME, max_tokens=settings.MAX_TOKENS,
+                                                system=system, tools=TOOLS,
+                                                messages=messages + [{"role": "assistant", "content": text}])
+                tin += more.usage.input_tokens
+                tout += more.usage.output_tokens
+                text += "".join(b.text for b in more.content if b.type == "text")
+                if more.stop_reason == "max_tokens":
+                    text = text.rstrip() + "\n\n_(Câu trả lời dài, mình tạm dừng ở đây. Bạn hỏi tiếp phần cần rõ hơn nhé.)_"
+            return ChatResult(text.strip(), articles, tool_results or None, tin, tout)
         messages.append({"role": "assistant", "content": resp.content})
         results = []
         for b in resp.content:
